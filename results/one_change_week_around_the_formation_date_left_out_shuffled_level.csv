@@ -1,0 +1,342 @@
+check,setting,main_run_value,check_value,pair,window,start,end,size,accuracy,auc,samples,tolerance,departs
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-01-25,2019-02-14,25,0.5004000000000001,0.49951999999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,before,2019-01-25,2019-02-14,25,0.5044,0.49616,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benjamin Netanyahu,before,2019-01-25,2019-02-14,25,0.5124,0.50608,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe kahalon,before,2019-01-25,2019-02-14,25,0.4929999999999999,0.4863199999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-25,2019-02-14,25,0.513,0.51568,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-25,2019-02-14,25,0.48480000000000006,0.48664,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.498,0.49504000000000015,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Naftali Bennett,before,2019-01-25,2019-02-14,25,0.4938,0.47912,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Naftali Bennett,before,2019-01-25,2019-02-14,25,0.4966,0.49608000000000013,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Naftali Bennett,before,2019-01-25,2019-02-14,25,0.5018000000000001,0.49463999999999997,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Naftali Bennett,before,2019-01-25,2019-02-14,25,0.507,0.5050399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.5004,0.49560000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe kahalon,before,2019-01-25,2019-02-14,25,0.5062,0.50752,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Avigdor Liberman,before,2019-01-25,2019-02-14,25,0.5069999999999999,0.51008,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Feiglin,before,2019-01-25,2019-02-14,25,0.48960000000000004,0.48672,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.49119999999999997,0.4875200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe kahalon,before,2019-01-25,2019-02-14,25,0.5064,0.50904,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Moshe kahalon,before,2019-01-25,2019-02-14,25,0.5112,0.51712,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.49379999999999996,0.4893600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Feiglin,before,2019-01-25,2019-02-14,25,0.5126,0.51952,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.5056,0.51408,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-25,2019-02-14,25,0.4795999999999999,0.47824,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benny Gantz,before,2019-01-25,2019-02-14,25,0.502,0.5109600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-14,25,0.49660000000000004,0.49616,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Yair Lapid,before,2019-01-25,2019-02-14,25,0.494,0.49583999999999995,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-14,25,0.48879999999999996,0.48168,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-01-11,2019-02-14,25,0.5046,0.50672,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5076,0.51264,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,before,2019-01-11,2019-02-14,25,0.48540000000000005,0.47456000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benjamin Netanyahu,before,2019-01-11,2019-02-14,25,0.48419999999999985,0.47720000000000007,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe kahalon,before,2019-01-11,2019-02-14,25,0.503,0.50704,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-11,2019-02-14,25,0.48279999999999995,0.48004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-11,2019-02-14,25,0.5008,0.49800000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.5071999999999999,0.5011999999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5098,0.5061599999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Ayelet Shaked,before,2019-01-11,2019-02-14,25,0.4885999999999999,0.49272,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5052,0.50664,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Moshe kahalon,before,2019-01-11,2019-02-14,25,0.5062,0.5096,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5002,0.5092,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Ayelet Shaked,before,2019-01-11,2019-02-14,25,0.5074000000000001,0.51424,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5001999999999999,0.502,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Moshe Feiglin,before,2019-01-11,2019-02-14,25,0.49319999999999986,0.49800000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.5036,0.50032,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.506,0.50904,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe kahalon,before,2019-01-11,2019-02-14,25,0.49759999999999993,0.50408,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Avigdor Liberman,before,2019-01-11,2019-02-14,25,0.4967999999999999,0.4943199999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Feiglin,before,2019-01-11,2019-02-14,25,0.513,0.5110399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.5047999999999999,0.49704,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe kahalon,before,2019-01-11,2019-02-14,25,0.49339999999999995,0.486,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Moshe kahalon,before,2019-01-11,2019-02-14,25,0.5118,0.5144,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.5004,0.49416,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Feiglin,before,2019-01-11,2019-02-14,25,0.496,0.49855999999999995,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.5037999999999999,0.5064,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-11,2019-02-14,25,0.49979999999999997,0.49559999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benny Gantz,before,2019-01-11,2019-02-14,25,0.4919999999999999,0.48535999999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-11,2019-02-14,25,0.507,0.51656,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Yair Lapid,before,2019-01-11,2019-02-14,25,0.4935999999999999,0.49184,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,before,2019-01-11,2019-02-14,25,0.5036,0.5037600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-11,2019-02-14,25,0.49540000000000006,0.4916000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Naftali Bennett,before,2019-06-14,2019-07-22,25,0.4952,0.47784000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,before,2019-06-14,2019-07-22,25,0.489,0.48463999999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,before,2019-06-14,2019-07-22,25,0.49760000000000004,0.50064,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-22,25,0.5028,0.49904000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-14,2019-07-22,25,0.4984,0.5057600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,before,2019-06-14,2019-07-22,25,0.5158,0.52112,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,before,2019-06-14,2019-07-22,25,0.47979999999999995,0.46368000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-22,25,0.4962,0.50144,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,before,2019-06-14,2019-07-22,25,0.4968,0.4956799999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Bezazel Smotrich,before,2019-06-14,2019-07-22,25,0.486,0.4764800000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-06-14,2019-07-22,25,0.5096,0.5110399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-22,25,0.4756,0.47312,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-14,2019-07-22,25,0.49939999999999996,0.49216,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Nitzan Horowitz,before,2019-11-29,2020-01-06,19,0.49249999999999994,0.503375,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,before,2019-11-29,2020-01-06,19,0.49742857142857133,0.5155416666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,before,2019-11-29,2020-01-06,19,0.5026071428571428,0.512125,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.4840714285714286,0.49054166666666665,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,before,2019-11-29,2020-01-06,19,0.4966428571428571,0.5020000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,before,2019-11-29,2020-01-06,19,0.5063928571428571,0.5084166666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.5013928571428571,0.505375,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-11-29,2020-01-06,19,0.48525000000000007,0.49125,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,before,2019-11-29,2020-01-06,19,0.5076785714285713,0.4976666666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,before,2019-11-29,2020-01-06,19,0.49714285714285716,0.5062916666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,before,2019-11-29,2020-01-06,19,0.5114285714285715,0.5222083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.48403571428571435,0.48108333333333325,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Benny Gantz,before,2019-11-29,2020-01-06,19,0.49264285714285705,0.49891666666666656,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Yair Lapid,before,2019-11-29,2020-01-06,19,0.49949999999999994,0.49183333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.5029999999999999,0.5071666666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Avigdor Liberman,before,2019-11-29,2020-01-06,19,0.50125,0.501,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.4802142857142857,0.4880833333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Orly Levy-Abkasis - Yair Lapid,before,2019-11-29,2020-01-06,19,0.4922857142857142,0.49058333333333337,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.5048928571428571,0.5087083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.4934642857142857,0.4976250000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Itzik Shmuli,before,2019-11-29,2020-01-06,19,0.49257142857142855,0.49637499999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Yair Lapid,before,2019-11-29,2020-01-06,19,0.5002857142857143,0.5057916666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.49542857142857144,0.5074583333333332,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Itzik Shmuli,before,2019-11-29,2020-01-06,19,0.5056071428571428,0.509125,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Nitzan Horowitz,before,2019-11-29,2020-01-06,19,0.4910357142857143,0.4910833333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Yair Lapid,before,2019-11-29,2020-01-06,19,0.4879642857142855,0.4963333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-11-29,2020-01-06,19,0.4919642857142857,0.484125,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Nitzan Horowitz,before,2019-11-29,2020-01-06,19,0.508357142857143,0.5120416666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,before,2019-11-29,2020-01-06,19,0.5012142857142856,0.511625,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-11-29,2020-01-06,19,0.4926785714285713,0.4935833333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,19,0.4949285714285715,0.49912500000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-11-29,2020-01-06,19,0.5106071428571428,0.52675,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.4857857142857142,0.4957083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Itzik Shmuli,before,2019-11-29,2020-01-06,19,0.49789285714285714,0.488375,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.48625,0.4960833333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Orly Levy-Abkasis,before,2019-11-29,2020-01-06,19,0.49410714285714286,0.504125,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Nitzan Horowitz,before,2019-11-29,2020-01-06,25,0.5144000000000001,0.5196000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,before,2019-11-29,2020-01-06,25,0.5032,0.5136,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,before,2019-11-29,2020-01-06,25,0.49040000000000006,0.48800000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,25,0.5052,0.50936,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,before,2019-11-29,2020-01-06,25,0.48779999999999996,0.4832,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,before,2019-11-29,2020-01-06,25,0.49759999999999993,0.4993599999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,25,0.5004,0.50384,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-11-29,2020-01-06,25,0.5002,0.50088,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,before,2019-11-29,2020-01-06,25,0.5093999999999999,0.52112,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,before,2019-11-29,2020-01-06,25,0.4852,0.49216,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,before,2019-11-29,2020-01-06,25,0.49520000000000003,0.49440000000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,25,0.5009999999999999,0.5050399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Itzik Shmuli,before,2019-11-29,2020-01-06,25,0.5004,0.506,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Yair Lapid,before,2019-11-29,2020-01-06,25,0.4902,0.48784,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,25,0.5025999999999999,0.5047200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Itzik Shmuli,before,2019-11-29,2020-01-06,25,0.4879999999999999,0.48856,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Nitzan Horowitz,before,2019-11-29,2020-01-06,25,0.5005999999999999,0.5033599999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Yair Lapid,before,2019-11-29,2020-01-06,25,0.49700000000000005,0.4960000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-11-29,2020-01-06,25,0.49599999999999994,0.4868,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Nitzan Horowitz,before,2019-11-29,2020-01-06,25,0.49660000000000004,0.49504000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,before,2019-11-29,2020-01-06,25,0.48160000000000003,0.47328000000000003,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-11-29,2020-01-06,25,0.5015999999999999,0.49736,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-06,25,0.5004,0.4956000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-11-29,2020-01-06,25,0.5087999999999999,0.50872,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Rafi Peretz,before,2019-12-01,2020-01-08,25,0.4842000000000001,0.48208,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,before,2019-12-01,2020-01-08,25,0.5018,0.48775999999999997,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,before,2019-12-01,2020-01-08,25,0.4943999999999999,0.49520000000000003,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,25,0.5124,0.514,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,before,2019-12-01,2020-01-08,25,0.49059999999999987,0.4995200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,before,2019-12-01,2020-01-08,25,0.5022000000000001,0.49672000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,25,0.48440000000000005,0.48272,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-01,2020-01-08,25,0.4967999999999999,0.51104,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,before,2019-12-01,2020-01-08,25,0.503,0.4977600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,before,2019-12-01,2020-01-08,25,0.49560000000000004,0.48511999999999994,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,before,2019-12-01,2020-01-08,25,0.5036,0.5092,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,25,0.5006,0.50752,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,before,2019-12-01,2020-01-08,25,0.49160000000000004,0.49048,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Miri Regev,before,2019-12-01,2020-01-08,25,0.5037999999999998,0.50984,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,before,2019-12-01,2020-01-08,25,0.4917999999999999,0.48647999999999997,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Naftali Bennett,before,2019-12-01,2020-01-08,25,0.5065999999999999,0.5075999999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Rafi Peretz,before,2019-12-01,2020-01-08,25,0.49579999999999996,0.50464,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Rafi Peretz,before,2019-12-01,2020-01-08,25,0.494,0.4848000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,before,2019-12-01,2020-01-08,25,0.49300000000000005,0.49048,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-12-01,2020-01-08,25,0.5074,0.5048,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,25,0.5056,0.5113599999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-01,2020-01-08,25,0.5084000000000001,0.5141600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,before,2019-12-01,2020-01-08,25,0.5054000000000001,0.50704,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Bezazel Smotrich,before,2019-12-01,2020-01-08,18,0.5057142857142857,0.5214583333333332,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,before,2019-12-01,2020-01-08,18,0.49692857142857144,0.50575,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,before,2019-12-01,2020-01-08,18,0.49435714285714283,0.5079583333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,18,0.49924999999999997,0.5095416666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,before,2019-12-01,2020-01-08,18,0.4853214285714285,0.49612500000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,before,2019-12-01,2020-01-08,18,0.5040357142857141,0.5133333333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,18,0.5058214285714286,0.5236666666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-01,2020-01-08,18,0.5100714285714286,0.5199166666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,before,2019-12-01,2020-01-08,18,0.4777142857142858,0.48462500000000014,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,before,2019-12-01,2020-01-08,18,0.5005714285714287,0.504375,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,before,2019-12-01,2020-01-08,18,0.48117857142857146,0.4884166666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,18,0.4786071428571428,0.4887083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,before,2019-12-01,2020-01-08,18,0.4968214285714286,0.49491666666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Miri Regev,before,2019-12-01,2020-01-08,18,0.48164285714285704,0.49737499999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,before,2019-12-01,2020-01-08,18,0.49696428571428575,0.5085416666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Naftali Bennett,before,2019-12-01,2020-01-08,18,0.5094642857142857,0.5159583333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Rafi Peretz,before,2019-12-01,2020-01-08,18,0.5004642857142857,0.51275,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Rafi Peretz,before,2019-12-01,2020-01-08,18,0.48957142857142855,0.4964166666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Bezazel Smotrich,before,2019-12-01,2020-01-08,18,0.49328571428571427,0.5075,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Miri Regev,before,2019-12-01,2020-01-08,18,0.5115357142857143,0.5301666666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,before,2019-12-01,2020-01-08,18,0.4963571428571429,0.5057499999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,before,2019-12-01,2020-01-08,18,0.5005,0.51525,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-08,18,0.4925357142857142,0.5029583333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-01,2020-01-08,18,0.50225,0.5107083333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,before,2019-12-01,2020-01-08,18,0.48099999999999987,0.48499999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Rafi Peretz,before,2019-12-01,2020-01-08,18,0.47760714285714284,0.4773333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Naftali Bennett - Rafi Peretz,before,2019-12-01,2020-01-08,25,0.5184,0.52896,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Naftali Bennett,before,2019-12-01,2020-01-08,18,0.5056428571428572,0.5236666666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2019-02-28,2019-04-07,25,0.5066,0.5101600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.5110000000000001,0.5051200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benjamin Netanyahu,after,2019-02-28,2019-04-07,25,0.5062,0.50552,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe kahalon,after,2019-02-28,2019-04-07,25,0.4916,0.4896000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2019-02-28,2019-04-07,25,0.5068,0.50728,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Feiglin,after,2019-02-28,2019-04-07,25,0.4898,0.48968000000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.509,0.5144,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.49839999999999995,0.49976000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.5045999999999999,0.50048,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.4785999999999999,0.47479999999999994,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.502,0.5047200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Naftali Bennett - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.4962,0.4810400000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe kahalon,after,2019-02-28,2019-04-07,25,0.502,0.49688000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Avigdor Liberman,after,2019-02-28,2019-04-07,25,0.5034000000000001,0.5084000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Feiglin,after,2019-02-28,2019-04-07,25,0.49920000000000014,0.49024,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.5024000000000001,0.50456,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe kahalon,after,2019-02-28,2019-04-07,25,0.4864,0.47664000000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Moshe kahalon,after,2019-02-28,2019-04-07,25,0.504,0.50408,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe kahalon - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.503,0.49816000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Feiglin,after,2019-02-28,2019-04-07,25,0.4948,0.4966400000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.5067999999999999,0.5088000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Feiglin - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.5065999999999999,0.5037600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Benny Gantz,after,2019-02-28,2019-04-07,25,0.49459999999999993,0.50136,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Moshe Bogie Ya'alon,after,2019-02-28,2019-04-07,25,0.49839999999999995,0.5050399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Yair Lapid,after,2019-02-28,2019-04-07,25,0.49560000000000004,0.4920800000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2019-02-28,2019-04-07,25,0.49180000000000007,0.4898400000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2019-02-28,2019-04-07,25,0.49239999999999995,0.49312,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,after,2019-02-28,2019-04-07,25,0.512,0.5110399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avi Gabbay - Ayelet Shaked,after,2019-02-28,2019-04-07,25,0.5020000000000001,0.496,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Moshe kahalon,after,2019-02-28,2019-04-07,25,0.5151999999999999,0.5138400000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Ayelet Shaked,after,2019-02-28,2019-04-07,25,0.4979999999999999,0.49143999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Moshe Feiglin,after,2019-02-28,2019-04-07,25,0.51,0.5035200000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Orly Levy-Abkasis,after,2019-02-28,2019-04-07,25,0.5056,0.5071999999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,after,2019-02-28,2019-04-07,25,0.48040000000000005,0.47832,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Naftali Bennett,after,2019-08-05,2019-09-12,25,0.503,0.50312,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,after,2019-08-05,2019-09-12,25,0.5059999999999999,0.49983999999999995,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,after,2019-08-05,2019-09-12,25,0.4876,0.48288,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-08-05,2019-09-12,25,0.49579999999999996,0.49736,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2019-08-05,2019-09-12,25,0.5152,0.51856,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,after,2019-08-05,2019-09-12,25,0.5054,0.50272,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,after,2019-08-05,2019-09-12,25,0.4988,0.50856,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-08-05,2019-09-12,25,0.4932000000000001,0.49152000000000007,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,after,2019-08-05,2019-09-12,25,0.5155999999999998,0.52288,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Bezazel Smotrich,after,2019-08-05,2019-09-12,25,0.5092,0.5104,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2019-08-05,2019-09-12,25,0.49999999999999994,0.49391999999999997,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2019-08-05,2019-09-12,25,0.49579999999999996,0.4942399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2019-08-05,2019-09-12,25,0.49779999999999985,0.49784,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Nitzan Horowitz,after,2020-01-20,2020-02-27,19,0.4802142857142857,0.47741666666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,after,2020-01-20,2020-02-27,19,0.4955357142857143,0.49412500000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,after,2020-01-20,2020-02-27,19,0.4884285714285713,0.48558333333333337,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.4862857142857143,0.48920833333333325,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,after,2020-01-20,2020-02-27,19,0.5041785714285713,0.5017083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,after,2020-01-20,2020-02-27,19,0.5071428571428569,0.5052083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.5097499999999999,0.5023333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-20,2020-02-27,19,0.49074999999999996,0.492875,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,after,2020-01-20,2020-02-27,19,0.5047142857142857,0.5219166666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,after,2020-01-20,2020-02-27,19,0.49064285714285716,0.5004583333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,after,2020-01-20,2020-02-27,19,0.4917142857142857,0.49037499999999995,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.49217857142857147,0.5038750000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Benny Gantz,after,2020-01-20,2020-02-27,19,0.4949285714285715,0.49487500000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Yair Lapid,after,2020-01-20,2020-02-27,19,0.488,0.48604166666666665,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.49803571428571425,0.5063333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Avigdor Liberman,after,2020-01-20,2020-02-27,19,0.5029285714285714,0.5143749999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.5059285714285714,0.5071249999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Orly Levy-Abkasis - Yair Lapid,after,2020-01-20,2020-02-27,19,0.4903214285714286,0.48437500000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.5035000000000001,0.49516666666666675,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.5015714285714286,0.5058750000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Itzik Shmuli,after,2020-01-20,2020-02-27,19,0.488,0.4999166666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Yair Lapid,after,2020-01-20,2020-02-27,19,0.48264285714285715,0.4860416666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.49110714285714296,0.4767916666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Itzik Shmuli,after,2020-01-20,2020-02-27,19,0.4895357142857143,0.4788333333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Nitzan Horowitz,after,2020-01-20,2020-02-27,19,0.49578571428571416,0.4983333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Yair Lapid,after,2020-01-20,2020-02-27,19,0.5105714285714286,0.52575,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-20,2020-02-27,19,0.5069285714285714,0.5018750000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Nitzan Horowitz,after,2020-01-20,2020-02-27,19,0.5053928571428572,0.5177499999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,after,2020-01-20,2020-02-27,19,0.4992499999999999,0.5042083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2020-01-20,2020-02-27,19,0.49371428571428566,0.49254166666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,19,0.5022142857142857,0.499625,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-20,2020-02-27,19,0.49814285714285716,0.49616666666666676,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.4846071428571428,0.49554166666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Amir Peretz - Itzik Shmuli,after,2020-01-20,2020-02-27,19,0.48714285714285716,0.48287499999999994,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.5004642857142858,0.5061250000000002,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Orly Levy-Abkasis,after,2020-01-20,2020-02-27,19,0.4840714285714286,0.48825,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Nitzan Horowitz,after,2020-01-20,2020-02-27,25,0.5094000000000001,0.5115199999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,after,2020-01-20,2020-02-27,25,0.5131999999999999,0.5246399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,after,2020-01-20,2020-02-27,25,0.5024000000000001,0.50864,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,25,0.5214,0.5141600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,after,2020-01-20,2020-02-27,25,0.5008,0.49288000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,after,2020-01-20,2020-02-27,25,0.48619999999999997,0.48032,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,25,0.5016,0.5024,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-20,2020-02-27,25,0.501,0.4904800000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,after,2020-01-20,2020-02-27,25,0.5054000000000001,0.5089600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,after,2020-01-20,2020-02-27,25,0.5131999999999999,0.5148,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,after,2020-01-20,2020-02-27,25,0.495,0.49095999999999995,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,25,0.4936,0.49664,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Itzik Shmuli,after,2020-01-20,2020-02-27,25,0.4936,0.50752,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Yair Lapid,after,2020-01-20,2020-02-27,25,0.4918,0.49256,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,25,0.5,0.49887999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Itzik Shmuli,after,2020-01-20,2020-02-27,25,0.48779999999999984,0.48416,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Nitzan Horowitz,after,2020-01-20,2020-02-27,25,0.504,0.50648,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Nitzan Horowitz - Yair Lapid,after,2020-01-20,2020-02-27,25,0.5118,0.5159999999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-20,2020-02-27,25,0.5097999999999999,0.50544,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Nitzan Horowitz,after,2020-01-20,2020-02-27,25,0.5015999999999999,0.49688000000000004,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,after,2020-01-20,2020-02-27,25,0.49440000000000006,0.49864,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2020-01-20,2020-02-27,25,0.499,0.49640000000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-20,2020-02-27,25,0.4953999999999999,0.50048,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-20,2020-02-27,25,0.502,0.49296,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Rafi Peretz,after,2020-01-22,2020-02-29,25,0.5226000000000001,0.5243199999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,after,2020-01-22,2020-02-29,25,0.4865999999999999,0.47840000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,after,2020-01-22,2020-02-29,25,0.49920000000000003,0.5004000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,25,0.4914,0.49816000000000005,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,after,2020-01-22,2020-02-29,25,0.5132,0.5150399999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,after,2020-01-22,2020-02-29,25,0.4824,0.4664000000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,25,0.4871999999999999,0.49279999999999996,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-22,2020-02-29,25,0.5024000000000001,0.50072,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,after,2020-01-22,2020-02-29,25,0.49800000000000005,0.49815999999999994,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,after,2020-01-22,2020-02-29,25,0.48440000000000005,0.47792000000000007,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,after,2020-01-22,2020-02-29,25,0.5068,0.5036,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,25,0.49139999999999995,0.4832800000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,after,2020-01-22,2020-02-29,25,0.49940000000000007,0.49959999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Miri Regev,after,2020-01-22,2020-02-29,25,0.49939999999999996,0.49912000000000006,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,after,2020-01-22,2020-02-29,25,0.4854,0.47983999999999993,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Naftali Bennett,after,2020-01-22,2020-02-29,25,0.4968000000000001,0.4876,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Rafi Peretz,after,2020-01-22,2020-02-29,25,0.49319999999999986,0.50104,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Rafi Peretz,after,2020-01-22,2020-02-29,25,0.4962,0.5085599999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,after,2020-01-22,2020-02-29,25,0.5004,0.5005600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2020-01-22,2020-02-29,25,0.504,0.50456,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,25,0.5161999999999999,0.52656,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-22,2020-02-29,25,0.4894,0.48504,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,after,2020-01-22,2020-02-29,25,0.505,0.50248,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Bezazel Smotrich,after,2020-01-22,2020-02-29,18,0.49510714285714286,0.5038333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Benny Gantz,after,2020-01-22,2020-02-29,18,0.48714285714285716,0.5049166666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Yair Lapid,after,2020-01-22,2020-02-29,18,0.49592857142857133,0.5065416666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,18,0.5083928571428572,0.5108333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Miri Regev,after,2020-01-22,2020-02-29,18,0.49307142857142866,0.5164583333333335,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Yair Lapid,after,2020-01-22,2020-02-29,18,0.49332142857142847,0.49041666666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,18,0.5037499999999999,0.5207916666666665,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-22,2020-02-29,18,0.49410714285714286,0.494375,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Miri Regev,after,2020-01-22,2020-02-29,18,0.4749642857142857,0.48958333333333337,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Benny Gantz,after,2020-01-22,2020-02-29,18,0.4941785714285713,0.5127916666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Yair Lapid,after,2020-01-22,2020-02-29,18,0.49739285714285714,0.5077916666666666,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,18,0.49896428571428575,0.5237083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Benjamin Netanyahu,after,2020-01-22,2020-02-29,18,0.4880714285714285,0.48666666666666664,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Miri Regev,after,2020-01-22,2020-02-29,18,0.4981428571428571,0.5225833333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Naftali Bennett,after,2020-01-22,2020-02-29,18,0.48674999999999996,0.48512500000000003,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Naftali Bennett,after,2020-01-22,2020-02-29,18,0.4817857142857143,0.4787916666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Rafi Peretz,after,2020-01-22,2020-02-29,18,0.5036428571428571,0.51475,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Miri Regev - Rafi Peretz,after,2020-01-22,2020-02-29,18,0.4908928571428571,0.4998333333333334,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Bezazel Smotrich,after,2020-01-22,2020-02-29,18,0.502,0.5332083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Miri Regev,after,2020-01-22,2020-02-29,18,0.4977857142857143,0.5073333333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benjamin Netanyahu - Miri Regev,after,2020-01-22,2020-02-29,18,0.48639285714285707,0.49720833333333336,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Yair Lapid,after,2020-01-22,2020-02-29,18,0.5057499999999999,0.523625,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-22,2020-02-29,18,0.4806428571428571,0.4928333333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-22,2020-02-29,18,0.4926428571428571,0.5057083333333333,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Ayelet Shaked - Naftali Bennett,after,2020-01-22,2020-02-29,18,0.4883571428571428,0.5011249999999999,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Rafi Peretz,after,2020-01-22,2020-02-29,18,0.4867857142857143,0.4920416666666667,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Naftali Bennett - Rafi Peretz,after,2020-01-22,2020-02-29,25,0.5228,0.5181600000000001,100,0.05,False
+week around the formation date left out,days_left_out,0,7,Bezazel Smotrich - Naftali Bennett,after,2020-01-22,2020-02-29,18,0.5065714285714286,0.5266666666666667,100,0.05,False

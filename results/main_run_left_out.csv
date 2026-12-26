@@ -1,0 +1,301 @@
+case,level,left_out,low,high,width,pairs,place,direction,verdict_changes
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Avi Gabbay,-0.010680000000000004,0.0158,0.026480000000000004,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Avi Gabbay,-0.38496,0.06068000000000001,0.44564000000000004,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Avi Gabbay,-0.08988000000000002,0.06144000000000002,0.15132000000000004,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Avi Gabbay,-0.08804000000000003,0.048280000000000024,0.13632000000000005,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Avigdor Liberman,-0.013159999999999998,0.015440000000000008,0.028600000000000007,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Avigdor Liberman,-0.37668,0.07264000000000007,0.44932000000000005,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Avigdor Liberman,-0.09252000000000003,0.033600000000000116,0.12612000000000015,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Avigdor Liberman,-0.09160000000000004,0.012520000000000012,0.10412000000000006,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Ayelet Shaked,-0.010540000000000004,0.01918,0.029720000000000003,28,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Ayelet Shaked,-0.38442000000000004,0.06046000000000001,0.44488000000000005,28,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Ayelet Shaked,-0.07576000000000002,0.06128000000000002,0.13704000000000005,28,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Ayelet Shaked,-0.08778000000000002,0.04786000000000002,0.13564000000000004,28,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Benjamin Netanyahu,-0.01352,0.019239999999999997,0.03276,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Benjamin Netanyahu,-0.37884,0.07264000000000007,0.4514800000000001,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Benjamin Netanyahu,-0.09252000000000003,0.06144000000000002,0.15396000000000004,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Benjamin Netanyahu,-0.09004000000000002,0.048280000000000024,0.13832000000000005,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Moshe Feiglin,-0.01352,0.019239999999999997,0.03276,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Moshe Feiglin,-0.05904,0.07264000000000007,0.13168000000000007,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Moshe Feiglin,-0.0858,0.06144000000000002,0.14724000000000004,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Moshe Feiglin,-0.08468000000000003,0.048280000000000024,0.13296000000000005,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Moshe kahalon,-0.012840000000000006,0.018520000000000005,0.03136000000000001,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Moshe kahalon,-0.37668,0.047120000000000016,0.4238,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Moshe kahalon,-0.060399999999999995,0.06144000000000002,0.12184000000000002,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Moshe kahalon,-0.05996000000000001,0.048280000000000024,0.10824000000000003,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Naftali Bennett,-0.012780000000000005,0.018440000000000005,0.03122000000000001,28,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Naftali Bennett,-0.38442000000000004,0.05294000000000001,0.43736,28,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Naftali Bennett,-0.09174000000000003,0.014580000000000008,0.10632000000000004,28,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Naftali Bennett,-0.09110000000000004,0.01882000000000001,0.10992000000000005,28,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Orly Levy-Abkasis,-0.012840000000000006,0.016120000000000002,0.028960000000000007,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Orly Levy-Abkasis,-0.38496,0.06556000000000008,0.4505200000000001,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Orly Levy-Abkasis,-0.09252000000000003,0.014640000000000009,0.10716000000000005,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Orly Levy-Abkasis,-0.09160000000000004,0.01396000000000001,0.10556000000000006,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,shuffled,Tamar Zandberg,-0.013159999999999998,0.01876,0.03192,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,non_text,Tamar Zandberg,-0.37668,0.07264000000000007,0.44932000000000005,27,inside,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,baseline,Tamar Zandberg,-0.09252000000000003,0.02920000000000008,0.1217200000000001,27,below,convergence,False
+Blue and White: Benny Gantz - Yair Lapid,proposed,Tamar Zandberg,-0.09160000000000004,0.03472000000000005,0.1263200000000001,27,below,convergence,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Avi Gabbay,-0.00851999999999999,0.01952,0.02803999999999999,27,below,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Avi Gabbay,-0.38628,0.061080000000000016,0.44736000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Avi Gabbay,-0.0928,0.036040000000000016,0.12884,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Avi Gabbay,-0.08356000000000002,0.05016000000000002,0.13372000000000003,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Avigdor Liberman,-0.01439999999999999,0.018320000000000006,0.03272,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Avigdor Liberman,-0.38436000000000003,0.07215999999999999,0.45652000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Avigdor Liberman,-0.08872000000000001,0.025000000000000057,0.11372000000000007,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Avigdor Liberman,-0.11184000000000004,-0.006639999999999997,0.10520000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Ayelet Shaked,-0.009779999999999997,0.02011999999999999,0.029899999999999986,28,below,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Ayelet Shaked,-0.38616,0.06654,0.4527,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Ayelet Shaked,-0.08118000000000002,0.03568000000000001,0.11686000000000002,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Ayelet Shaked,-0.08282000000000002,0.04982000000000002,0.13264000000000004,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Benjamin Netanyahu,-0.009839999999999996,0.018719999999999997,0.028559999999999995,27,below,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Benjamin Netanyahu,-0.38484,0.07215999999999999,0.457,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Benjamin Netanyahu,-0.0928,0.036040000000000016,0.12884,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Benjamin Netanyahu,-0.11184000000000004,0.05016000000000002,0.16200000000000006,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Moshe Feiglin,-0.01439999999999999,0.01952,0.03391999999999999,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Moshe Feiglin,-0.06139999999999999,0.07215999999999999,0.13355999999999998,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Moshe Feiglin,-0.07780000000000002,0.036040000000000016,0.11384000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Moshe Feiglin,-0.09504000000000003,0.05016000000000002,0.14520000000000005,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Moshe kahalon,-0.01043999999999999,0.020159999999999987,0.030599999999999974,27,below,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Moshe kahalon,-0.38436000000000003,0.03788,0.42224000000000006,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Moshe kahalon,-0.06896000000000002,0.036040000000000016,0.10500000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Moshe kahalon,-0.07568000000000001,0.05016000000000002,0.12584000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Naftali Bennett,-0.01349999999999999,0.01944,0.03293999999999999,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Naftali Bennett,-0.38616,0.06654,0.4527,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Naftali Bennett,-0.0924,0.013540000000000009,0.10594,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Naftali Bennett,-0.11028000000000003,0.021300000000000024,0.13158000000000006,28,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Orly Levy-Abkasis,-0.010079999999999999,0.01828,0.02836,27,below,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Orly Levy-Abkasis,-0.38628,0.05232000000000006,0.4386000000000001,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Orly Levy-Abkasis,-0.0928,0.013920000000000014,0.10672000000000001,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Orly Levy-Abkasis,-0.11184000000000004,0.0016800000000000504,0.11352000000000009,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,shuffled,Tamar Zandberg,-0.01439999999999999,0.020159999999999987,0.03455999999999998,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,non_text,Tamar Zandberg,-0.38436000000000003,0.07215999999999999,0.45652000000000004,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,baseline,Tamar Zandberg,-0.0928,0.010000000000000075,0.10280000000000007,27,inside,none,False
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,proposed,Tamar Zandberg,-0.11184000000000004,0.04196000000000004,0.15380000000000008,27,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,shuffled,Avigdor Liberman,-0.033421428571428574,0.017264285714285718,0.05068571428571429,3,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,non_text,Avigdor Liberman,-0.003721428571428578,0.03462142857142858,0.03834285714285716,3,below,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,baseline,Avigdor Liberman,-0.05428571428571429,-0.0005714285714285782,0.053714285714285714,3,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,proposed,Avigdor Liberman,-0.04041428571428572,-0.009242857142857129,0.031171428571428593,3,above,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,shuffled,Benjamin Netanyahu,0.0006928571428571348,0.010007142857142859,0.009314285714285723,3,below,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,non_text,Benjamin Netanyahu,-0.1188,-0.04574285714285714,0.07305714285714286,3,above,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,baseline,Benjamin Netanyahu,-0.045507142857142864,0.03992142857142858,0.08542857142857144,3,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,proposed,Benjamin Netanyahu,-0.017392857142857147,0.04554999999999999,0.06294285714285713,3,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,shuffled,Benny Gantz,-0.011207142857142858,0.017350000000000004,0.028557142857142864,5,below,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,non_text,Benny Gantz,-0.10022857142857143,0.02552857142857144,0.12575714285714287,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,baseline,Benny Gantz,-0.05799285714285715,-0.01055,0.04744285714285715,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,proposed,Benny Gantz,-0.03876428571428572,0.033499999999999995,0.07226428571428573,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,shuffled,Moshe Bogie Ya'alon,-0.022907142857142862,0.020192857142857144,0.043100000000000006,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,non_text,Moshe Bogie Ya'alon,-0.11445714285714287,-0.0027357142857142875,0.11172142857142858,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,baseline,Moshe Bogie Ya'alon,-0.03643571428571429,0.03677857142857143,0.07321428571428572,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,proposed,Moshe Bogie Ya'alon,-0.03876428571428572,0.018650000000000007,0.05741428571428573,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,shuffled,Yair Lapid,-0.029521428571428573,0.00677142857142857,0.03629285714285714,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,non_text,Yair Lapid,-0.11325714285714286,0.024542857142857144,0.1378,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,baseline,Yair Lapid,-0.05799285714285715,0.032707142857142865,0.09070000000000002,5,inside,none,False
+Democratic Camp: Ehud Barak - Tamar Zandberg,proposed,Yair Lapid,-0.01401428571428571,0.0406,0.054614285714285705,5,inside,none,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,shuffled,Avigdor Liberman,-0.002461111111111109,0.004916666666666668,0.0073777777777777765,3,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,non_text,Avigdor Liberman,0.012344444444444443,0.05216666666666668,0.03982222222222224,3,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,baseline,Avigdor Liberman,-0.03783888888888889,0.014961111111111106,0.05279999999999999,3,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,proposed,Avigdor Liberman,-0.023416666666666655,-0.009816666666666658,0.013599999999999998,3,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,shuffled,Benjamin Netanyahu,-0.023161111111111115,0.013727777777777781,0.036888888888888895,3,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,non_text,Benjamin Netanyahu,-0.14064444444444446,-0.040466666666666665,0.1001777777777778,3,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,baseline,Benjamin Netanyahu,-0.03953333333333332,0.030511111111111114,0.07004444444444444,3,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,proposed,Benjamin Netanyahu,-0.003155555555555541,0.003911111111111113,0.007066666666666653,3,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,shuffled,Benny Gantz,-0.02085,0.003833333333333335,0.024683333333333335,5,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,non_text,Benny Gantz,-0.10483333333333333,0.0423888888888889,0.14722222222222223,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,baseline,Benny Gantz,-0.04904999999999999,0.021616666666666663,0.07066666666666666,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,proposed,Benny Gantz,-0.018699999999999987,0.015844444444444446,0.03454444444444443,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,shuffled,Moshe Bogie Ya'alon,-0.010783333333333332,0.01261666666666667,0.023400000000000004,5,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,non_text,Moshe Bogie Ya'alon,-0.13598333333333334,0.0127,0.14868333333333333,5,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,baseline,Moshe Bogie Ya'alon,-0.001005555555555553,0.030683333333333337,0.03168888888888889,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,proposed,Moshe Bogie Ya'alon,-0.021333333333333326,0.015111111111111115,0.03644444444444444,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,shuffled,Yair Lapid,-0.01771666666666667,0.014783333333333336,0.0325,5,inside,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,non_text,Yair Lapid,-0.11881666666666668,0.04203333333333334,0.16085000000000002,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,baseline,Yair Lapid,-0.04904999999999999,0.030683333333333337,0.07973333333333332,5,below,convergence,False
+Yamina: Ayelet Shaked - Bezazel Smotrich,proposed,Yair Lapid,-0.012449999999999994,0.015844444444444446,0.02829444444444444,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,shuffled,Avigdor Liberman,-0.0186,0.003960000000000008,0.022560000000000007,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,non_text,Avigdor Liberman,-0.007599999999999997,0.07415999999999998,0.08175999999999997,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,baseline,Avigdor Liberman,-0.018359999999999998,0.0178,0.03616,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,proposed,Avigdor Liberman,-0.01471999999999999,0.0011200000000000012,0.015839999999999993,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,shuffled,Benjamin Netanyahu,-0.023959999999999995,0.008519999999999995,0.03247999999999999,3,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,non_text,Benjamin Netanyahu,-0.14632,-0.035919999999999994,0.11040000000000001,3,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,baseline,Benjamin Netanyahu,-0.0162,0.03548,0.05168,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,proposed,Benjamin Netanyahu,0.0006800000000000031,0.041800000000000004,0.041120000000000004,3,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,shuffled,Benny Gantz,-0.027159999999999997,0.008840000000000002,0.036,5,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,non_text,Benny Gantz,-0.08303999999999999,0.05032,0.13335999999999998,5,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,baseline,Benny Gantz,-0.024720000000000002,0.031040000000000015,0.05576000000000002,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,proposed,Benny Gantz,-0.006639999999999995,0.05044000000000001,0.057080000000000006,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,shuffled,Moshe Bogie Ya'alon,-0.014599999999999995,0.010759999999999999,0.025359999999999994,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,non_text,Moshe Bogie Ya'alon,-0.13283999999999999,-0.000800000000000003,0.13204,5,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,baseline,Moshe Bogie Ya'alon,0.010440000000000015,0.03868000000000001,0.028239999999999998,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,proposed,Moshe Bogie Ya'alon,-0.014639999999999992,0.03364000000000002,0.04828000000000001,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,shuffled,Yair Lapid,-0.019159999999999993,0.010759999999999999,0.029919999999999992,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,non_text,Yair Lapid,-0.12347999999999999,0.05711999999999999,0.18059999999999998,5,inside,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,baseline,Yair Lapid,-0.024720000000000002,0.03868000000000001,0.06340000000000001,5,below,convergence,False
+Yamina: Bezazel Smotrich - Naftali Bennett,proposed,Yair Lapid,-0.009359999999999993,0.05044000000000001,0.059800000000000006,5,below,convergence,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Avigdor Liberman,-0.01359999999999999,6.666666666666952e-05,0.01366666666666666,6,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Avigdor Liberman,-0.1676111111111111,-0.08556666666666665,0.08204444444444445,6,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Avigdor Liberman,-0.028222222222222235,0.013522222222222232,0.041744444444444466,6,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Avigdor Liberman,-0.08780000000000002,-0.0019333333333333381,0.08586666666666667,6,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Benjamin Netanyahu,-0.0075422222222222175,0.004368888888888889,0.011911111111111107,7,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Benjamin Netanyahu,-0.1324844444444444,-0.056355555555555534,0.07612888888888887,7,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Benjamin Netanyahu,-0.04694666666666668,0.01712888888888891,0.06407555555555558,7,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Benjamin Netanyahu,-0.037928888888888894,0.011262222222222212,0.0491911111111111,7,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Benny Gantz,-0.006982222222222221,0.0014511111111111129,0.008433333333333334,8,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Benny Gantz,-0.16597111111111112,-0.06362222222222223,0.10234888888888889,8,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Benny Gantz,-0.04794222222222222,0.0153688888888889,0.06331111111111112,8,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Benny Gantz,-0.06968222222222223,0.009157777777777768,0.07884,8,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Miri Regev,-0.014204444444444438,0.004368888888888889,0.018573333333333327,7,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Miri Regev,-0.13728444444444443,-0.05652888888888886,0.08075555555555558,7,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Miri Regev,-0.04367555555555556,-0.0032177777777777604,0.0404577777777778,7,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Miri Regev,-0.08713333333333334,0.011262222222222212,0.09839555555555556,7,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Moshe Bogie Ya'alon,-0.014308888888888881,0.003915555555555553,0.018224444444444435,8,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Moshe Bogie Ya'alon,-0.11037333333333331,-0.08562444444444443,0.024748888888888876,8,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Moshe Bogie Ya'alon,-0.04794222222222222,-0.00605777777777779,0.04188444444444443,8,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Moshe Bogie Ya'alon,-0.05253111111111112,0.01071333333333332,0.06324444444444444,8,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,shuffled,Yair Lapid,-0.014308888888888881,0.002811111111111113,0.017119999999999996,8,below,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,non_text,Yair Lapid,-0.16597111111111112,-0.06825777777777779,0.09771333333333333,8,above,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,baseline,Yair Lapid,-0.04794222222222222,0.0153688888888889,0.06331111111111112,8,inside,none,False
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,proposed,Yair Lapid,-0.08646666666666668,-0.004777777777777787,0.0816888888888889,8,inside,none,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Avigdor Liberman,-0.005874999999999998,0.026861111111111106,0.032736111111111105,6,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Avigdor Liberman,-0.16309722222222223,-0.07941666666666666,0.08368055555555556,6,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Avigdor Liberman,-0.022277777777777775,0.00997222222222222,0.032249999999999994,6,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Avigdor Liberman,-0.08336111111111111,-0.016055555555555556,0.06730555555555555,6,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Benjamin Netanyahu,-0.008133333333333327,0.011322222222222223,0.019455555555555552,7,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Benjamin Netanyahu,-0.14773888888888886,-0.05412222222222221,0.09361666666666665,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Benjamin Netanyahu,-0.05307777777777778,0.014583333333333327,0.0676611111111111,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Benjamin Netanyahu,-0.04229444444444445,0.0031388888888888994,0.045433333333333346,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Benny Gantz,-0.0036666666666666657,0.028502777777777773,0.03216944444444444,8,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Benny Gantz,-0.1528138888888889,-0.05975833333333335,0.09305555555555553,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Benny Gantz,-0.05340277777777778,0.013277777777777763,0.06668055555555555,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Benny Gantz,-0.06817777777777777,-0.006697222222222235,0.06148055555555553,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Miri Regev,-0.003549999999999998,0.028688888888888885,0.032238888888888886,7,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Miri Regev,-0.12942222222222222,-0.0574222222222222,0.07200000000000001,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Miri Regev,-0.05528333333333332,0.00016111111111110667,0.05544444444444443,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Miri Regev,-0.08002777777777777,0.0031388888888888994,0.08316666666666667,7,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Moshe Bogie Ya'alon,-0.007891666666666661,0.028502777777777773,0.03639444444444444,8,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Moshe Bogie Ya'alon,-0.1214861111111111,-0.08051666666666667,0.04096944444444443,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Moshe Bogie Ya'alon,-0.05509444444444444,-0.004922222222222226,0.050172222222222215,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Moshe Bogie Ya'alon,-0.05218888888888889,0.0016250000000000032,0.05381388888888889,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,shuffled,Yair Lapid,-0.003672222222222221,0.025124999999999998,0.028797222222222217,8,inside,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,non_text,Yair Lapid,-0.1528138888888889,-0.07228055555555557,0.08053333333333332,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,baseline,Yair Lapid,-0.05509444444444444,0.013277777777777763,0.0683722222222222,8,above,divergence,False
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,proposed,Yair Lapid,-0.07669444444444444,-0.011822222222222217,0.06487222222222222,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Avigdor Liberman,-0.0308,0.009799999999999993,0.0406,6,inside,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Avigdor Liberman,-0.1734,-0.0738,0.0996,6,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Avigdor Liberman,-0.04080000000000002,0.016200000000000016,0.05700000000000004,6,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Avigdor Liberman,-0.08680000000000002,-0.011700000000000002,0.07510000000000001,6,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Benjamin Netanyahu,-0.015479999999999997,0.011519999999999997,0.026999999999999996,7,below,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Benjamin Netanyahu,-0.15272,-0.057559999999999986,0.09516000000000001,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Benjamin Netanyahu,-0.03960000000000001,0.018760000000000034,0.058360000000000044,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Benjamin Netanyahu,-0.030720000000000004,0.0056400000000000035,0.03636000000000001,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Benny Gantz,-0.023159999999999986,0.01729999999999999,0.040459999999999975,8,inside,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Benny Gantz,-0.17044,-0.060520000000000004,0.10992,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Benny Gantz,-0.04164,0.015520000000000013,0.057160000000000016,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Benny Gantz,-0.05994000000000001,-0.009580000000000005,0.05036,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Miri Regev,-0.030760000000000003,0.01799999999999999,0.04876,7,inside,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Miri Regev,-0.1348,-0.06283999999999998,0.07196000000000002,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Miri Regev,-0.04472000000000002,-0.008839999999999985,0.03588000000000003,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Miri Regev,-0.08352000000000001,0.0056400000000000035,0.08916000000000002,7,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Moshe Bogie Ya'alon,-0.018000000000000006,0.01729999999999999,0.0353,8,below,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Moshe Bogie Ya'alon,-0.12,-0.07556,0.04443999999999999,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Moshe Bogie Ya'alon,-0.044440000000000014,-0.019800000000000012,0.024640000000000002,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Moshe Bogie Ya'alon,-0.05010000000000001,0.005580000000000002,0.055680000000000014,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,shuffled,Yair Lapid,-0.03072,0.0027399999999999994,0.033460000000000004,8,inside,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,non_text,Yair Lapid,-0.17044,-0.06752,0.10292000000000001,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,baseline,Yair Lapid,-0.044440000000000014,0.015520000000000013,0.05996000000000003,8,above,divergence,False
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,proposed,Yair Lapid,-0.08024000000000002,-0.0018399999999999922,0.07840000000000003,8,above,divergence,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Avigdor Liberman,-0.0187,0.004299999999999996,0.022999999999999996,6,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Avigdor Liberman,-0.1869,-0.07059999999999998,0.11630000000000003,6,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Avigdor Liberman,-0.022900000000000007,0.025299999999999993,0.0482,6,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Avigdor Liberman,-0.052900000000000016,-0.0027999999999999935,0.05010000000000002,6,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Benjamin Netanyahu,-0.014320000000000006,0.013080000000000003,0.027400000000000008,7,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Benjamin Netanyahu,-0.145,-0.06644,0.07855999999999999,7,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Benjamin Netanyahu,-0.01431999999999999,0.02428000000000001,0.0386,7,below,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Benjamin Netanyahu,-0.019319999999999997,0.02876,0.04808,7,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Benny Gantz,-0.017920000000000002,0.01256,0.03048,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Benny Gantz,-0.18350000000000002,-0.06417999999999999,0.11932000000000004,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Benny Gantz,-0.019900000000000008,0.02156,0.04146000000000001,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Benny Gantz,-0.04200000000000001,0.015059999999999997,0.05706000000000001,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Miri Regev,-0.02272,-0.0002399999999999937,0.022480000000000007,7,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Miri Regev,-0.13148,-0.06344,0.06804000000000002,7,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Miri Regev,-0.01204000000000001,0.0043599999999999976,0.01640000000000001,7,below,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Miri Regev,-0.05116000000000001,0.02876,0.07992000000000002,7,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Moshe Bogie Ya'alon,-0.013319999999999999,0.0069600000000000035,0.020280000000000003,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Moshe Bogie Ya'alon,-0.10356,-0.06989999999999999,0.03366000000000001,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Moshe Bogie Ya'alon,-0.015980000000000005,0.011019999999999993,0.026999999999999996,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Moshe Bogie Ya'alon,-0.03580000000000001,0.02641999999999999,0.06222,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,shuffled,Yair Lapid,-0.02254,0.01256,0.0351,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,non_text,Yair Lapid,-0.18350000000000002,-0.06880000000000001,0.11470000000000001,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,baseline,Yair Lapid,-0.008820000000000001,0.02156,0.03038,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,proposed,Yair Lapid,-0.04942000000000001,0.022080000000000002,0.07150000000000001,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Avigdor Liberman,-0.02230555555555556,0.008472222222222225,0.030777777777777786,6,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Avigdor Liberman,-0.1573611111111111,-0.07623611111111112,0.08112499999999997,6,above,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Avigdor Liberman,-0.028944444444444446,0.016375000000000008,0.045319444444444454,6,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Avigdor Liberman,-0.05779166666666665,-0.004000000000000002,0.05379166666666665,6,inside,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Benjamin Netanyahu,-0.017561111111111118,0.012238888888888888,0.029800000000000007,7,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Benjamin Netanyahu,-0.13394444444444442,-0.05726111111111111,0.07668333333333331,7,above,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Benjamin Netanyahu,-0.022572222222222216,0.019738888888888896,0.04231111111111111,7,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Benjamin Netanyahu,-0.025238888888888887,0.02002777777777777,0.045266666666666656,7,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Benny Gantz,-0.020961111111111114,0.009397222222222217,0.03035833333333333,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Benny Gantz,-0.1540611111111111,-0.06188611111111111,0.09217499999999998,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Benny Gantz,-0.02866666666666667,0.017963888888888883,0.04663055555555555,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Benny Gantz,-0.05058888888888887,0.019694444444444438,0.07028333333333331,8,inside,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Miri Regev,-0.02025000000000001,0.0063388888888888896,0.0265888888888889,7,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Miri Regev,-0.11976111111111108,-0.058377777777777765,0.06138333333333332,7,above,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Miri Regev,-0.025233333333333337,0.00647222222222223,0.03170555555555557,7,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Miri Regev,-0.05540555555555554,0.014144444444444439,0.06954999999999997,7,inside,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Moshe Bogie Ya'alon,-0.019347222222222234,0.01206111111111111,0.031408333333333344,8,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Moshe Bogie Ya'alon,-0.10398611111111108,-0.058091666666666666,0.04589444444444442,8,above,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Moshe Bogie Ya'alon,-0.02866666666666667,0.003652777777777781,0.03231944444444445,8,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Moshe Bogie Ya'alon,-0.04018333333333332,0.019694444444444438,0.05987777777777776,8,below,convergence,True
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,shuffled,Yair Lapid,-0.017330555555555564,0.01206111111111111,0.029391666666666674,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,non_text,Yair Lapid,-0.1540611111111111,-0.058091666666666666,0.09596944444444443,8,above,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,baseline,Yair Lapid,-0.019469444444444442,0.017963888888888883,0.037433333333333325,8,below,none,False
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,proposed,Yair Lapid,-0.05301944444444443,0.01183055555555555,0.06484999999999998,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Avigdor Liberman,-0.0187,0.004299999999999996,0.022999999999999996,6,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Avigdor Liberman,-0.1869,-0.07059999999999998,0.11630000000000003,6,above,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Avigdor Liberman,-0.022900000000000007,0.025299999999999993,0.0482,6,below,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Avigdor Liberman,-0.052900000000000016,-0.0027999999999999935,0.05010000000000002,6,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Benjamin Netanyahu,-0.014320000000000006,0.013080000000000003,0.027400000000000008,7,inside,convergence,True
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Benjamin Netanyahu,-0.145,-0.06644,0.07855999999999999,7,above,convergence,True
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Benjamin Netanyahu,-0.01431999999999999,0.02428000000000001,0.0386,7,below,convergence,True
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Benjamin Netanyahu,-0.019319999999999997,0.02876,0.04808,7,below,convergence,True
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Benny Gantz,-0.017920000000000002,0.01256,0.03048,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Benny Gantz,-0.18350000000000002,-0.06417999999999999,0.11932000000000004,8,above,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Benny Gantz,-0.019900000000000008,0.02156,0.04146000000000001,8,below,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Benny Gantz,-0.04200000000000001,0.015059999999999997,0.05706000000000001,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Miri Regev,-0.02272,-0.0002399999999999937,0.022480000000000007,7,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Miri Regev,-0.13148,-0.06344,0.06804000000000002,7,above,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Miri Regev,-0.01204000000000001,0.0043599999999999976,0.01640000000000001,7,below,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Miri Regev,-0.05116000000000001,0.02876,0.07992000000000002,7,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Moshe Bogie Ya'alon,-0.013319999999999999,0.0069600000000000035,0.020280000000000003,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Moshe Bogie Ya'alon,-0.10356,-0.06989999999999999,0.03366000000000001,8,above,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Moshe Bogie Ya'alon,-0.015980000000000005,0.011019999999999993,0.026999999999999996,8,below,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Moshe Bogie Ya'alon,-0.03580000000000001,0.02641999999999999,0.06222,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,shuffled,Yair Lapid,-0.02254,0.01256,0.0351,8,inside,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,non_text,Yair Lapid,-0.18350000000000002,-0.06880000000000001,0.11470000000000001,8,above,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,baseline,Yair Lapid,-0.008820000000000001,0.02156,0.03038,8,below,none,False
+Yamina re-formed: Naftali Bennett - Rafi Peretz,proposed,Yair Lapid,-0.04942000000000001,0.022080000000000002,0.07150000000000001,8,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Avigdor Liberman,-0.02230555555555556,0.008472222222222225,0.030777777777777786,6,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Avigdor Liberman,-0.1573611111111111,-0.07623611111111112,0.08112499999999997,6,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Avigdor Liberman,-0.028944444444444446,0.016375000000000008,0.045319444444444454,6,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Avigdor Liberman,-0.05779166666666665,-0.004000000000000002,0.05379166666666665,6,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Benjamin Netanyahu,-0.017561111111111118,0.012238888888888888,0.029800000000000007,7,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Benjamin Netanyahu,-0.13394444444444442,-0.05726111111111111,0.07668333333333331,7,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Benjamin Netanyahu,-0.022572222222222216,0.019738888888888896,0.04231111111111111,7,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Benjamin Netanyahu,-0.025238888888888887,0.02002777777777777,0.045266666666666656,7,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Benny Gantz,-0.020961111111111114,0.009397222222222217,0.03035833333333333,8,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Benny Gantz,-0.1540611111111111,-0.06188611111111111,0.09217499999999998,8,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Benny Gantz,-0.02866666666666667,0.017963888888888883,0.04663055555555555,8,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Benny Gantz,-0.05058888888888887,0.019694444444444438,0.07028333333333331,8,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Miri Regev,-0.02025000000000001,0.0063388888888888896,0.0265888888888889,7,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Miri Regev,-0.11976111111111108,-0.058377777777777765,0.06138333333333332,7,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Miri Regev,-0.025233333333333337,0.00647222222222223,0.03170555555555557,7,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Miri Regev,-0.05540555555555554,0.014144444444444439,0.06954999999999997,7,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Moshe Bogie Ya'alon,-0.019347222222222234,0.01206111111111111,0.031408333333333344,8,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Moshe Bogie Ya'alon,-0.10398611111111108,-0.058091666666666666,0.04589444444444442,8,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Moshe Bogie Ya'alon,-0.02866666666666667,0.003652777777777781,0.03231944444444445,8,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Moshe Bogie Ya'alon,-0.04018333333333332,0.019694444444444438,0.05987777777777776,8,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,shuffled,Yair Lapid,-0.017330555555555564,0.01206111111111111,0.029391666666666674,8,inside,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,non_text,Yair Lapid,-0.1540611111111111,-0.058091666666666666,0.09596944444444443,8,above,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,baseline,Yair Lapid,-0.019469444444444442,0.017963888888888883,0.037433333333333325,8,below,none,False
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,proposed,Yair Lapid,-0.05301944444444443,0.01183055555555555,0.06484999999999998,8,above,none,False

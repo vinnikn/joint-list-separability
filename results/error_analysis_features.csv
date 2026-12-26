@@ -1,0 +1,961 @@
+﻿joint_list,pair,window,politician,rank,feature,weight,in_fits,own_posts,own_posts_with_it,other_posts,other_posts_with_it,example_words
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,1,[h,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,2,[ha,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,3,[has,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,4,[hash,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,5,ag,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,6,ag],0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,7,ag]␣,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,8,as,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,9,ash,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,10,asht,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,11,ashta,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,12,g],0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,13,g]␣,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,14,has,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,15,hash,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,16,hasht,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,17,ht,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,18,hta,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,19,htag,0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Benny Gantz,20,htag],0.957,1.0,59,51,35,0,[hashtag] | ‏[hashtag]
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,1,␣כ,0.533,1.0,35,25,59,9,כל | כי | כדי | כבר | כך
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,2,ו␣,0.489,1.0,35,27,59,15,אנחנו | שלנו | לו | עכשיו | שלו
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,3,␣ע,0.446,1.0,35,28,59,15,על | עכשיו | עם | עוד | עד
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,4,זה␣,0.442,1.0,35,14,59,2,זה | שזה | הזה | כזה | מזה
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,5,רו,0.436,1.0,35,20,59,7,רוצה | רוצים | האחרון | רוב | אמרו
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,6,␣על,0.43,1.0,35,16,59,5,"על | עליזה | עלינו | עלינו,"
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,7,␣זה␣,0.422,1.0,35,12,59,0,זה
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,8,␣על␣,0.417,1.0,35,13,59,4,על
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,9,על␣,0.413,1.0,35,13,59,4,על | ומעל | מעל
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,10,זה,0.413,1.0,35,18,59,4,זה | הזה. | שזה | הזה | הזה?
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,11,כל,0.411,1.0,35,18,59,2,כל | בכל | שכל | יוכלו | הכל
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,12,א␣,0.405,1.0,35,23,59,10,לא | הוא | היא | שהוא | אמא
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,13,כל␣,0.402,1.0,35,16,59,0,כל | בכל | שכל | הכל | יוכל
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,14,יו,0.392,1.0,35,25,59,15,יותר | היום | עכשיו | יודעים | יוכלו
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,15,הז,0.388,1.0,35,17,59,1,הזמן | הזה. | הזו | הזו. | להזכיר
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,16,על,0.386,1.0,35,18,59,7,על | אעלה | התעללות | והעלינו | ומעל
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,17,␣הז,0.38,1.0,35,16,59,1,הזמן | הזה. | הזו | הזו. | הזאת
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,18,␣מה,0.373,1.0,35,11,59,0,מה | מהעיר | מהארון | מהארץ | מהבוקר
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,19,␣זה,0.364,1.0,35,13,59,2,"זה | זה, | זה."
+Blue and White,Benny Gantz - Yair Lapid,before,Yair Lapid,20,␣ש,0.358,1.0,35,28,59,24,של | שלנו | שלו | שלו. | שלנו.
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,1,␣ב,0.354,1.0,135,96,91,59,בכנס | בן | בתולדות | בימים | בישראל
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,2,",␣",0.297,1.0,135,83,91,49,"[politician], | הממשלה, | [party], | יחד, | שלנו,"
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,3,rty]␣,0.293,1.0,135,31,91,14,[party]
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,4,ty]␣,0.293,1.0,135,31,91,14,[party]
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,5,y]␣,0.293,1.0,135,31,91,14,[party]
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,6,pa,0.272,1.0,135,41,91,21,"[party] | [party], | [party]. | [party]"", | [party]:"
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,7,וני,0.272,0.998,135,24,91,11,האחרונים | הביטחונית | קיצוניים. | אמונים | אמונים.
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,8,ת␣,0.264,1.0,135,98,91,69,את | מפלגת | לראשות | מדינת | השחיתות
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,9,ראש,0.263,0.998,135,25,91,15,לראשות | ראש | ראשי | בראש | בראשות
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,10,art,0.261,1.0,135,41,91,21,"[party] | [party], | [party]. | restart | [party]"","
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,11,שות␣,0.258,0.9,135,17,91,4,לראשות | לעשות | בראשות | בהחדשות | חורשות
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,12,ביט,0.252,0.862,135,17,91,4,הביטחון | בביטחון | הביטחונית | ביטחון | בביטול
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,13,ביטח,0.249,0.772,135,16,91,2,הביטחון | בביטחון | הביטחונית | ביטחון | ביטחוני?
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,14,ביטחו,0.249,0.772,135,16,91,2,הביטחון | בביטחון | הביטחונית | ביטחון | ביטחוני?
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,15,יטח,0.249,0.772,135,16,91,2,הביטחון | בביטחון | הביטחונית | ביטחון | ביטחוני?
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,16,יטחו,0.249,0.772,135,16,91,2,הביטחון | בביטחון | הביטחונית | ביטחון | ביטחוני?
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,17,␣[pa,0.244,1.0,135,39,91,21,"[party] | [party], | [party]. | [party]"", | [party]:"
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,18,␣[par,0.244,1.0,135,39,91,21,"[party] | [party], | [party]. | [party]"", | [party]:"
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,19,[pa,0.244,1.0,135,39,91,21,"[party] | [party], | [party]. | [party]"", | [party]:"
+Blue and White,Benny Gantz - Yair Lapid,after,Benny Gantz,20,[par,0.244,1.0,135,39,91,21,"[party] | [party], | [party]. | [party]"", | [party]:"
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,1,גי,0.53,1.0,91,35,135,16,הגיע | גיל | להגיד | ולהגיד | להגיע
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,2,שה,0.39,1.0,91,35,135,18,משהו | שהוא | עושה | נעשה | שהילדים
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,3,␣מה,0.361,0.992,91,21,135,10,"מה | מהיום | מהלידה | מה, | מהבחירות"
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,4,הגי,0.357,0.984,91,21,135,4,הגיע | להגיד | ולהגיד | להגיע | הגיב
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,5,הג,0.357,1.0,91,32,135,16,הגיע | להגיד | הגרעין | הגדולה | הגולן.
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,6,יב,0.355,1.0,91,35,135,25,חייב | למסיבת | איבד | איבדה | חייבים
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,7,זה,0.353,1.0,91,31,135,11,"זה | זה. | הזה | זה, | מזה"
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,8,יל,0.351,1.0,91,34,135,20,בשביל | הילדים | גיל | מיליון | מיליארד
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,9,ר.,0.346,0.97,91,19,135,4,יותר. | ביותר. | אחר. | אפשר. | בדיור.
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,10,␣הג,0.322,0.998,91,25,135,9,"הגיע | הגרעין | הגדולה | הגולן. | הגדול"""
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,11,גיע,0.317,0.986,91,22,135,7,הגיע | להגיע | מגיע | הגיעה | הפגיעה
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,12,יע,0.315,1.0,91,31,135,16,הגיע | להגיע | להצביע | מגיע | מכריע
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,13,ר.␣,0.315,0.964,91,18,135,4,יותר. | ביותר. | אחר. | אפשר. | בדיור.
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,14,מה,0.31,1.0,91,33,135,22,מה | למה | כמה | חומה | מהיום
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,15,!␣,0.309,0.912,91,10,135,8,תבחרו! | [politician]! | effort! | victory! | אמיתיים!
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,16,␣ז,0.307,1.0,91,27,135,14,זה | זה. | זו | זמן | זאת
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,17,או␣,0.303,0.92,91,13,135,6,או | בואו | קראו | שתקראו
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,18,ן␣,0.291,1.0,91,51,135,45,הזמן | אין | הן | מיליון | בבטחון
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,19,ו␣,0.285,1.0,91,62,135,62,אנחנו | או | שאנחנו | לנו | אותו
+Blue and White,Benny Gantz - Yair Lapid,after,Yair Lapid,20,גיע␣,0.284,0.958,91,17,135,3,הגיע | להגיע | מגיע | ומגיע | שהגיע
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,1,!␣,0.467,1.0,55,28,53,4,אחרת! | באחריות! | לנצח! | ברוך! | עינינו!
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,2,תי␣,0.442,1.0,55,32,53,10,הבטחתי | שאמרתי | אותי | איתי | החלטתי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,3,אי,0.41,1.0,55,41,53,21,אין | אישית | איום | אישי | אינו
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,4,␣ו,0.391,1.0,55,50,53,30,ולא | וגם | ורק | ואת | ועד
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,5,␣בא,0.391,1.0,55,27,53,7,"באופן | באחריות | באחריות! | באחריות, | באמצעות"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,6,␣ול,0.391,1.0,55,28,53,8,"ולא | ולכן | ולעשות | ולפעול, | ולתת"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,7,י␣,0.39,1.0,55,52,53,35,אני | כדי | כי | מי | אחרי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,8,ריו,0.387,1.0,55,22,53,0,"אחריות | אחריות, | באחריות | באחריות! | אחריו"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,9,אחריו,0.379,1.0,55,21,53,0,"אחריות | אחריות, | באחריות | באחריות! | אחריו"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,10,חריו,0.379,1.0,55,21,53,0,"אחריות | אחריות, | באחריות | באחריות! | אחריו"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,11,ריות,0.378,1.0,55,21,53,0,"אחריות | אחריות, | באחריות | באחריות! | אחריות."
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,12,חריות,0.369,1.0,55,20,53,0,"אחריות | אחריות, | באחריות | באחריות! | אחריות."
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,13,ח␣,0.364,1.0,55,31,53,9,ברוח | להבטיח | אזרח | כוח | לנצח
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,14,תי,0.357,1.0,55,38,53,20,הבטחתי | שאמרתי | אותי | איתי | החלטתי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,15,מנ,0.357,1.0,55,28,53,11,מוזמנים | מנהיגות | ההזדמנות | הזדמנות | המנהיגות
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,16,תכ,0.346,1.0,55,18,53,3,"תכנית | אתכם | תכנון | איתכם | אתכם,"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,17,טח,0.338,1.0,55,23,53,5,ביטחון | הבטחתי | הביטחון | בטחון | הביטחוני
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,18,שר,0.315,1.0,55,38,53,17,ישראל | ישראל. | בישראל | כשר | אשר
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,19,טי,0.312,1.0,55,30,53,13,אלטרנטיבה | הפוליטי | להבטיח | האלטרנטיבה | הפוליטית
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Moshe Bogie Ya'alon,20,אחרי,0.3,1.0,55,25,53,6,"אחרי | אחריות | אחריות, | באחריות | באחריות!"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,1,?␣,0.356,0.994,53,12,55,3,שאלה? | אותם? | אמיתיים? | בבית? | בג״ץ?
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,2,וא␣,0.302,1.0,53,17,55,12,הוא | שהוא | לשנוא | אבוא | ושהוא
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,3,זה␣,0.289,1.0,53,19,55,18,זה | שזה | הזה | התיזה | כזה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,4,הוא␣,0.285,1.0,53,13,55,9,הוא | שהוא | ושהוא | כשהוא
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,5,כי␣,0.282,1.0,53,17,55,13,כי | הכי | הערכי | ונכי | לכי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,6,יך,0.281,1.0,53,16,55,9,צריך | איך | ואיך | נמשיך | אחריך
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,7,הוא,0.281,1.0,53,13,55,9,הוא | שהוא | ושהוא | כשהוא
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,8,␣יו,0.273,1.0,53,18,55,11,יותר | יודעים | יוכלו | יום | יוכל
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,9,␣אב,0.272,1.0,53,13,55,7,"אבל | אביב, | אבא | אביב | אבדן"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,10,␣זה␣,0.272,1.0,53,13,55,8,זה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,11,שנות.,0.268,0.902,53,8,55,0,לשנות.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,12,ה␣,0.262,1.0,53,42,55,51,זה | היה | מה | הממשלה | המדינה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,13,נות.,0.26,0.982,53,11,55,2,לשנות. | הרבנות. | לגזענות. | לציונות.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,14,נות.␣,0.26,0.982,53,11,55,2,לשנות. | הרבנות. | לגזענות. | לציונות.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,15,␣בשב,0.257,0.932,53,7,55,3,בשביל | בשבת | בשבת. | בשבט | בשבע
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,16,␣לשנ,0.257,0.986,53,10,55,2,לשנות. | לשנוא | לשנות | לשנאה.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,17,לשנ,0.257,0.986,53,10,55,2,לשנות. | לשנוא | לשנות | לשנאה.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,18,שלה,0.255,1.0,53,16,55,9,"הממשלה | שלהם | ממשלה | בממשלה | בממשלה,"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,19,אלה,0.252,0.986,53,10,55,4,"האלה | שאלה? | אלה | דניאלה, | האלה."
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,before,Yair Lapid,20,לו,0.252,1.0,53,30,55,31,לו | שלו | שלו. | יוכלו | אצלו
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,1,!␣,0.557,1.0,90,47,91,10,[party]! | אחרת! | אותך! | המדינה! | לנצח!
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,2,יי,0.459,1.0,90,56,91,27,"בדבריי | חייב | דתיים, | חייבים | לדבריי"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,3,␣ו,0.409,1.0,90,70,91,41,ולא | ואני | ואת | וזה | וכל
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,4,מנ,0.388,1.0,90,35,91,11,מנהיגות | למנהיגות | מוזמנים | המנהיגות | מנוסה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,5,רת,0.377,1.0,90,41,91,18,אחרת! | שאמרתי | בחרתם | לשרת | אחרת
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,6,ות␣,0.371,1.0,90,66,91,45,מנהיגות | אחריות | בתולדות | הבחירות | הצוללות
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,7,מנה,0.352,0.98,90,19,91,2,מנהיגות | למנהיגות | המנהיגות | הזמנה | ומנהיגי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,8,יט,0.346,1.0,90,37,91,17,הביטחון | ביטחון | הביטחונית | הפוליטית | אוניברסיטת
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,9,צפ,0.335,1.0,90,23,91,3,צפו | צפו: | לצפות | לצפות: | לצפייה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,10,ha,0.333,0.892,90,14,91,1,[hashtag] | haifa | have | [hashtag]! | ashamed?!
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,11,וני,0.325,1.0,90,29,91,11,"הביטחונית | קיצוניים. | אוניברסיטת | באוניברסיטת | ביטחוני,"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,12,..,0.315,0.97,90,18,91,6,... | ...אנחנו | ...יחד | ...כהניסטים! | [politician]...
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,13,ער,0.314,1.0,90,34,91,15,"הערב | הערכים | ערבים, | ערכים | בערוץ"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,14,␣ק,0.311,1.0,90,33,91,19,קבינט | קודם | קורא | קיבלתם | קיצוניים.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,15,נהי,0.311,0.972,90,19,91,2,מנהיגות | למנהיגות | המנהיגות | נהיה | ומנהיגי
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,16,as,0.311,0.806,90,12,91,0,[hashtag] | as | [hashtag]! | ashamed?! | ashamed?!?
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,17,צפו,0.305,1.0,90,21,91,2,צפו | צפו: | לצפות | לצפות:
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,18,תי,0.301,1.0,90,42,91,22,"אותי | הממלכתי | שאמרתי | דתיים, | הדתית"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,19,␣צפ,0.299,0.966,90,18,91,0,צפו | צפו:
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Moshe Bogie Ya'alon,20,␣צפו,0.299,0.966,90,18,91,0,צפו | צפו:
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,1,.␣,0.3,1.0,91,82,90,76,ישראל. | [party]. | זה. | יותר. | המדינה.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,2,גי,0.295,1.0,91,35,90,27,הגיע | גיל | להגיד | ולהגיד | להגיע
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,3,עי,0.279,1.0,91,31,90,24,העיתונאים | יודעים | הגרעין | צעירים | הבעיה
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,4,יל,0.276,1.0,91,34,90,28,בשביל | הילדים | גיל | מיליון | מיליארד
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,5,יל␣,0.275,0.99,91,16,90,7,בשביל | גיל | מפעיל | אתחיל | התחיל
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,6,שים,0.264,1.0,91,20,90,13,"אנשים | האנשים | עושים | הקשים | אנשים,"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,7,שים␣,0.256,1.0,91,19,90,11,אנשים | האנשים | עושים | הקשים | באנשים
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,8,כם,0.256,0.998,91,17,90,9,לכם | שלכם | שלכם. | אתכם. | בשבילכם.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,9,ר.␣,0.25,0.984,91,18,90,8,יותר. | ביותר. | אחר. | אפשר. | בדיור.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,10,ר.,0.248,0.99,91,19,90,9,יותר. | ביותר. | אחר. | אפשר. | בדיור.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,11,נשים,0.24,0.94,91,15,90,3,"אנשים | האנשים | אנשים, | אנשים. | באנשים"
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,12,שלה,0.239,0.992,91,18,90,8,הממשלה | ממשלה | בממשלה | שלהם | שלהם.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,13,␣שק,0.238,0.932,91,13,90,4,שקל | שקרים | שקר | שקולה | שקולה.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,14,␣לכ,0.232,0.998,91,21,90,11,לכם | לכל | לכנסת | לכנסת. | לכבוד
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,15,שה,0.228,1.0,91,35,90,31,משהו | שהוא | עושה | נעשה | שהילדים
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,16,נשים␣,0.227,0.896,91,14,90,2,אנשים | האנשים | באנשים | הנשים | ואנשים
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,17,מפ,0.227,1.0,91,24,90,19,מפלגת | מפני | במפגש | המפלגה | מפעיל
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,18,הג,0.225,1.0,91,32,90,25,הגיע | להגיד | הגרעין | הגדולה | הגולן.
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,19,יק,0.223,1.0,91,23,90,16,לפוליטיקאים | מספיק | מספיק. | אולימפיקס | ביקור
+Blue and White,Moshe Bogie Ya'alon - Yair Lapid,after,Yair Lapid,20,קר␣,0.221,0.966,91,16,90,5,יוקר | ביוקר | הבוקר | בבוקר | משקר
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,1,␣והפ,0.323,0.946,111,31,36,0,והפיצו. | והפיצו: | והפיצו | והפוליטית. | והפיצו!
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,2,והפ,0.323,0.946,111,31,36,0,והפיצו. | והפיצו: | והפיצו | והפוליטית. | והפיצו!
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,3,פיצ,0.32,0.938,111,30,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,4,?␣,0.32,0.95,111,27,36,3,[politician]? | 0? | on? | tv?? | you?
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,5,תפו␣,0.316,0.986,111,34,36,2,שתפו | השתתפו | ישתתפו
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,6,הפיצ,0.313,0.938,111,30,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,7,הפיצו,0.313,0.938,111,30,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,8,פיצו,0.313,0.938,111,30,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,9,␣שתפ,0.313,0.988,111,33,36,2,שתפו | שתפו.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,10,␣שתפו,0.313,0.988,111,33,36,2,שתפו | שתפו.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,11,שתפ,0.313,0.988,111,33,36,2,שתפו | שתפו.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,12,שתפו,0.313,0.988,111,33,36,2,שתפו | שתפו.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,13,הפי,0.312,0.996,111,35,36,4,והפיצו. | והפיצו: | והפיצו | הפייסבוק | הפיטורין.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,14,␣והפי,0.305,0.924,111,29,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,15,והפי,0.305,0.924,111,29,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,16,והפיצ,0.305,0.924,111,29,36,0,והפיצו. | והפיצו: | והפיצו | והפיצו! | והפיצו.550
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,17,שתפו␣,0.297,0.986,111,32,36,2,שתפו
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,18,an,0.255,1.0,111,63,36,16,"[politician] | [politician], | [politician]. | [politician]? | and"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,19,␣שת,0.25,1.0,111,39,36,7,שתפו | שתביא | שתגביל | שתהיה | שתורתם
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Ehud Barak,20,it,0.243,1.0,111,60,36,16,"[politician] | [politician], | [politician]. | [politician]? | [politician]!"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,1,יחד␣,0.321,1.0,36,15,111,1,יחד | ביחד
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,2,מאל,0.314,1.0,36,18,111,2,"השמאל | שמאל | בשמאל | ה-״שמאל, | השמאל,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,3,וע,0.314,1.0,36,29,111,25,השבוע | ועידת | ועכשיו | ועל | הועידה
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,4,שמאל,0.311,1.0,36,17,111,2,"השמאל | שמאל | בשמאל | ה-״שמאל, | השמאל,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,5,␣שלנ,0.305,0.998,36,16,111,3,"שלנו | שלנו. | שלנו, | שלנו.... | שלנו:"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,6,␣שלנו,0.305,0.998,36,16,111,3,"שלנו | שלנו. | שלנו, | שלנו.... | שלנו:"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,7,שלנ,0.305,0.998,36,16,111,3,"שלנו | שלנו. | שלנו, | שלנו.... | שלנו:"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,8,שלנו,0.305,0.998,36,16,111,3,"שלנו | שלנו. | שלנו, | שלנו.... | שלנו:"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,9,␣יחד␣,0.299,0.992,36,12,111,1,יחד
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,10,שמ,0.298,1.0,36,25,111,22,השמאל | שמאל | בשמאל | לשמור | שמדובר
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,11,נצח,0.298,1.0,36,17,111,8,ננצח! | מנצחים | ננצח. | ומנצח! | ומנצחת.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,12,תמ,0.298,1.0,36,22,111,17,אתמול | התמיכה | תמיד | תמיכה | תמשיך
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,13,נצ,0.295,1.0,36,18,111,12,ננצח! | מנצחים | ננצח. | ומנצח! | ומנצחת.
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,14,␣עו,0.295,1.0,36,18,111,11,"עוד | עולם. | עומד | עור | עו""ד"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,15,שמא,0.295,1.0,36,17,111,3,"השמאל | שמאל | בשמאל | ה-״שמאל, | השמאל,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,16,יחד,0.293,1.0,36,16,111,7,"יחד | ביחד | יחד! | יחד, | יחד."
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,17,מפ,0.291,1.0,36,19,111,11,"המפלגה | מפלגת | מפלגה | במפלגת | המפלגה,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,18,מא,0.285,1.0,36,27,111,26,השמאל | שמאל | מאז | המאבק | בשמאל
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,19,עו,0.283,1.0,36,24,111,24,עוד | ועוד | מעולם | עולם. | עומד
+Democratic Camp,Ehud Barak - Tamar Zandberg,before,Tamar Zandberg,20,␣[pa,0.281,1.0,36,24,111,18,"[party] | [party]. | [party], | [party]! | [party]:"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,1,פו␣,0.441,0.992,141,47,18,0,שתפו | הצטרפו | צפו | אפו | זויפו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,2,הפי,0.377,0.982,141,43,18,0,והפיצו: | והפיצו. | והפיצו | הפיגוע | הפייק
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,3, -␣,0.375,1.0,141,63,18,5, - | -- | אחת-
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,4,␣-,0.371,1.0,141,63,18,5, - | --
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,5,␣-␣,0.37,1.0,141,63,18,5, -
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,6,צפ,0.343,0.942,141,35,18,0,"צפו, | צפו | בצפון | בתצפית | הצפון"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,7,␣והפי,0.334,0.96,141,37,18,0,והפיצו: | והפיצו. | והפיצו | והפיכתה
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,8,והפי,0.334,0.96,141,37,18,0,והפיצו: | והפיצו. | והפיצו | והפיכתה
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,9,שתפו␣,0.333,0.948,141,38,18,0,שתפו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,10,תפו␣,0.333,0.948,141,38,18,0,שתפו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,11,הפיצ,0.332,0.944,141,37,18,0,והפיצו: | והפיצו. | והפיצו | הפיצו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,12,הפיצו,0.332,0.944,141,37,18,0,והפיצו: | והפיצו. | והפיצו | הפיצו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,13,פיצו,0.332,0.944,141,37,18,0,והפיצו: | והפיצו. | והפיצו | הפיצו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,14,צפו,0.328,0.924,141,34,18,0,"צפו, | צפו | בצפון | הצפון"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,15,והפיצ,0.325,0.942,141,36,18,0,והפיצו: | והפיצו. | והפיצו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,16,␣צפ,0.311,0.908,141,32,18,0,"צפו, | צפו"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,17,␣צפו,0.311,0.908,141,32,18,0,"צפו, | צפו"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,18,פיצ,0.302,0.98,141,37,18,1,והפיצו: | והפיצו. | והפיצו | הפיצו
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,19,"פו,",0.292,0.884,141,31,18,0,"צפו, | חלפו, | שתפו,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Ehud Barak,20,"פו,␣",0.292,0.884,141,31,18,0,"צפו, | חלפו, | שתפו,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,1,␣בר,0.419,1.0,18,12,141,14,"ברור: | ברורה, | בר-און | בראשות | ברגע"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,2,ופ,0.398,1.0,18,11,141,23,האופוזיציה | אופיר | באופן | ההומופוב | הופך
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,3,יע,0.394,1.0,18,12,141,25,היערות | יערות | (רביעי) | בשיעורים | הגיע
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,4,ביע,0.381,1.0,18,5,141,6,(רביעי) | הצביע. | הצביעו | ומצביעים | יצביע
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,5,␣ا,0.349,0.978,18,4,141,0,التي | اليوم | اقل. | اكثر | الدولة
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,6,יעו,0.34,1.0,18,7,141,5,בשיעורים | הצביעו | השיעור | וסיעות | לסיעות
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,7,ال,0.338,0.978,18,4,141,0,التي | اليوم | الدولة | الذي | الكنيست
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,8,␣ال,0.331,0.978,18,4,141,0,التي | اليوم | الدولة | الذي | الكنيست
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,9,הש,0.318,1.0,18,15,141,44,השנה. | השעה. | בהשתתפות | השאירה | השבוע.
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,10,שים,0.309,1.0,18,8,141,11,"הנשים | ונשים | נשים | נשים. | אדישים,"
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,11,יון␣,0.304,1.0,18,8,141,7,דיון | בדיון | הדמיון | השוויון | והשוויון
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,12,פש,0.297,1.0,18,7,141,17,אפשר | ...פשוט | האפשרות | האפשרות. | החופש
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,13,היא,0.294,1.0,18,10,141,7,היא | להיאבק | והיא | שהיא
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,14,ة␣,0.294,0.978,18,4,141,0,الدولة | أيديولوجية | إرهابيّة | التابعة | التربية
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,15,␣היא,0.285,1.0,18,9,141,5,היא
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,16,␣היא␣,0.285,1.0,18,9,141,5,היא
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,17,יון,0.284,1.0,18,8,141,11,דיון | בדיון | ברשיון. | הדמיון | השוויון
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,18,היא␣,0.283,1.0,18,9,141,6,היא | והיא | שהיא
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,19,צבי,0.281,0.992,18,4,141,6,הצביע. | הצביעו | ומצביעים | יצביע | מצביעות
+Democratic Camp,Ehud Barak - Tamar Zandberg,after,Tamar Zandberg,20,צביע,0.281,0.992,18,4,141,6,הצביע. | הצביעו | ומצביעים | יצביע | מצביעות
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,1,תפ,0.383,1.0,21,8,36,10,"התפוצות. | להתפקדות: | בהשתתפות | בתפוצות | המשותפת,"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,2,פו␣,0.382,1.0,21,6,36,4,הצטרפו | צפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,3,תפו,0.346,0.97,21,3,36,2,התפוצות. | בהשתתפות | בתפוצות | התפוצות | ושתפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,4,ימין,0.345,0.998,21,5,36,4,"ימין | הימין, | בימין. | הימין | הימין.🇮🇱"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,5,דו,0.344,1.0,21,14,36,21,אחדות | יהדות | להתפקדות: | מדובר | במוסדות
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,6,פל,0.331,1.0,21,8,36,7,"המופלאות, | הפלסטינית | לטפל | מפלגה | מפלגה,"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,7,טרפו␣,0.33,0.982,21,4,36,0,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,8,רפו␣,0.33,0.982,21,4,36,0,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,9,ם.,0.328,1.0,21,12,36,19,שלום. | בחלוצים. | בעולם. | גדולים. | דונמים.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,10,:␣,0.324,1.0,21,7,36,6,להתפקדות: | : | אומרת: | בתמונה: | המלא:
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,11,מין,0.318,1.0,21,5,36,5,"ימין | הימין, | בימין. | הימין | הימין.🇮🇱"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,12,דות,0.315,1.0,21,7,36,7,אחדות | יהדות | להתפקדות: | במוסדות | הידידות
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,13,בוק,0.308,0.984,21,3,36,3,בפייסבוק | הבוקר. | הפייסבוק.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,14,␣הצ,0.301,1.0,21,10,36,15,הצטרפו | הצהרה | הצום | הציבורי | הציבורי.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,15,ות,0.298,1.0,21,17,36,32,אחדות | התפוצות. | יהדות | להתפקדות: | לעשות
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,16,רב␣,0.296,1.0,21,4,36,2,הערב | הרב | ערב
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,17,␣הצט,0.295,0.988,21,4,36,1,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,18,␣הצטר,0.295,0.988,21,4,36,1,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,19,הצט,0.295,0.988,21,4,36,1,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,20,הצטר,0.295,0.988,21,4,36,1,הצטרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,1,␣‏,0.616,1.0,36,13,21,0,"‏תודה | ‏איילת, | ‏אם | ‏בתאום | ‏משרד"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,2,גי,0.43,1.0,36,19,21,2,להגיע | יגיע | סוגיה | אגיע | אידיאולוגיה
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,3,ור,0.402,1.0,36,29,21,7,התחבורה | הציבורית | לתחבורה | גורמי | ציבורית
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,4,␣מת,0.398,1.0,36,14,21,0,מתל | מתאים | מתאפשר. | מתבייש | מתביישים.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,5,שמ,0.389,1.0,36,19,21,3,השמאל | לשמור | שמימין | שמאל. | בחשמל.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,6,מת,0.382,1.0,36,25,21,5,באמת | הקמת | ומתן | מתל | אמת
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,7,יע,0.371,1.0,36,19,21,2,להגיע | הנסיעה | יגיע | להביע | נסיעה
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,8,אה,0.37,0.988,36,10,21,0,הבאה | אהוד | במאה | האהבה | הבאה.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,9,ל.,0.364,1.0,36,19,21,1,ישראל. | בצלאל. | שמאל. | אתמול. | בחשמל.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,10,לו␣,0.356,1.0,36,15,21,0,לו | אלו | שלו | הוזלו | הללו
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,11,תחב,0.355,0.998,36,13,21,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,12,בור,0.355,1.0,36,20,21,3,התחבורה | הציבורית | לתחבורה | ציבורית | תחבורה
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,13, -␣,0.352,0.998,36,10,21,1, - | [politician]- | אמש- | אסרף- | בליטשטיין-
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,14,ל.␣,0.351,1.0,36,18,21,1,ישראל. | בצלאל. | שמאל. | אתמול. | בחשמל.
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,15,␣לנ,0.35,1.0,36,17,21,1,"לנו | לנגד | לנהגים | לנהל | לנהריה,דרך"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,16,לנ,0.344,1.0,36,21,21,4,"לנו | כולנו | כולנו. | שלנו. | ובלנ""ד"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,17,חבור,0.34,0.994,36,12,21,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,18,תחבו,0.337,0.994,36,12,21,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,19,תחבור,0.337,0.994,36,12,21,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,20,אחי,0.336,0.888,36,6,21,0,"אחינו | אחי, | אחי. | באחיו"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,1,יד,0.346,1.0,110,61,57,17,בשידור | לשידור | להגיד | היחידה | תלמידי
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,2,ליי,0.297,0.976,110,29,57,3,"לייב | אליי | אליי. | העלייה | לייב,"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,3,דור␣,0.278,0.78,110,18,57,0,בשידור | לשידור | שידור | הדור | הסידור
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,4,לכל,0.272,0.964,110,23,57,3,לכל | כלכלה | לכלכלה | הכלכלה | הכלכלית
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,5,שיד,0.267,0.742,110,17,57,0,בשידור | לשידור | שידור | שידענו | שידרש.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,6,ידור,0.258,0.734,110,16,57,0,בשידור | לשידור | שידור | הסידור
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,7,ידור␣,0.258,0.734,110,16,57,0,בשידור | לשידור | שידור | הסידור
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,8,דור,0.255,0.968,110,22,57,5,בשידור | לשידור | שידור | במהדורה. | במהדורת
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,9,שידו,0.248,0.692,110,15,57,0,בשידור | לשידור | שידור
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,10,שידור,0.248,0.692,110,15,57,0,בשידור | לשידור | שידור
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,11,יום,0.242,0.998,110,40,57,9,היום | ביום | יום | סיום | בסיום
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,12,␣ל,0.241,1.0,110,94,57,44,לא | לכל | לי | לנו | להיות
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,13,ידו,0.234,0.996,110,26,57,7,בשידור | לשידור | קידום | שידור | ...ועידודן
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,14,גו,0.228,1.0,110,41,57,14,בתגובה | בגוש | רגולציה | גולני | גוריון
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,15,פו␣,0.223,0.998,110,26,57,6,צפו | הצטרפו | בסופו | ושתפו | יישרפו
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,16,pa,0.217,1.0,110,42,57,14,"[party] | [party]. | [party], | [party]! | paying."
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,17,␣לי,0.213,1.0,110,44,57,14,"לי | לייב | ליד | ליום | לייב,"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,18,יום␣,0.213,0.998,110,38,57,9,היום | ביום | יום | סיום | בסיום
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,19,לכ,0.213,1.0,110,52,57,20,לכל | שלכם | כלכלה | הולכים | לכלכלה
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,20,␣ליי,0.211,0.836,110,18,57,1,"לייב | לייב, | לייצר | לייב. | לייחס"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,1,␣‏,0.336,0.964,57,14,110,2,"‏""וזכרת | ‏[party] | ‏בדקות | ‏בוקר | ‏בשלוש"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,2,פו.,0.324,0.962,57,10,110,6,צפו. | הצטרפו. | שתפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,3,פו.␣,0.324,0.962,57,10,110,6,צפו. | הצטרפו. | שתפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,4,␣אח,0.28,1.0,57,25,110,28,אחרי | אחד | אחר | אחריות | אחוז
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,5,␣יש,0.27,1.0,57,28,110,36,"ישראל | ישראל. | יש | ישראל, | ישראל!"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,6,␣ישרא,0.269,1.0,57,24,110,26,"ישראל | ישראל. | ישראל, | ישראל! | ישראל-"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,7,␣צפו.,0.265,0.574,57,6,110,0,צפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,8,צפו.,0.265,0.574,57,6,110,0,צפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,9,צפו.␣,0.265,0.574,57,6,110,0,צפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,10,␣ישר,0.257,1.0,57,24,110,27,"ישראל | ישראל. | ישראל, | ישראל! | ישראל-"
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,11,ו.␣,0.232,1.0,57,23,110,30,צפו. | שלנו. | בו. | הזו. | הצטרפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,12,!␣,0.231,1.0,57,19,110,24,ישראל! | !! | [party]! | אותי! | אישיות!
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,13,תק,0.23,1.0,57,21,110,18,יתקיים | בתקופה | בתקציב | בתקציר | הותקפה.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,14,␣אחר,0.229,1.0,57,17,110,16,אחרי | אחר | אחריות | אחר. | אחראית
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,15,אח,0.228,1.0,57,29,110,41,אחרי | אחד | אחר | אחריות | אחוז
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,16,ו.,0.217,1.0,57,23,110,31,צפו. | שלנו. | בו. | הזו. | הצטרפו.
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,17,דינת,0.206,0.982,57,11,110,11,מדינת | במדינת | ומדינת | ‏מדינת
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,18,דינת␣,0.206,0.982,57,11,110,11,מדינת | במדינת | ומדינת | ‏מדינת
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,19,מדינת,0.206,0.982,57,11,110,11,מדינת | במדינת | ומדינת | ‏מדינת
+Yamina,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,20,מד,0.197,1.0,57,24,110,33,מדינת | במדינת | מדינה | מדי | עומדת
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,1,בור,0.473,1.0,36,20,64,8,התחבורה | הציבורית | לתחבורה | ציבורית | תחבורה
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,2,ד␣,0.384,1.0,36,28,64,27,משרד | עוד | אחד | עד | ביחד
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,3,הא,0.382,1.0,36,23,64,23,הארצית | האוטובוסים | האחרונים | האחריות | הארץ
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,4,חבו,0.379,1.0,36,12,64,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,5,חבור,0.379,1.0,36,12,64,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,6,תחבו,0.375,1.0,36,12,64,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,7,תחבור,0.375,1.0,36,12,64,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,8,תחב,0.374,1.0,36,13,64,1,"התחבורה | לתחבורה | תחבורה | התחבורה, | התחבורתי"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,9,מת,0.367,1.0,36,25,64,17,באמת | הקמת | ומתן | מתל | אמת
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,10,בורי,0.361,1.0,36,14,64,0,"הציבורית | ציבורית | הציבורית, | הציבורית. | ציבורית."
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,11,יבו,0.357,1.0,36,17,64,8,"הציבורית | ציבורית | הציבורית, | הציבורית. | חיבור"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,12,חבורה,0.356,1.0,36,12,64,0,"התחבורה | לתחבורה | תחבורה | התחבורה, | *התחבורה"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,13,יבורי,0.354,1.0,36,13,64,0,"הציבורית | ציבורית | הציבורית, | הציבורית. | ציבורית."
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,14,כב,0.35,1.0,36,16,64,9,כבר | רכבת | הרכבת | כביש | לרכבת
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,15,רה␣,0.345,1.0,36,18,64,14,התחבורה | לתחבורה | תחבורה | המטרה | *התחבורה
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,16,בורה,0.342,1.0,36,12,64,1,"התחבורה | לתחבורה | תחבורה | התחבורה, | *התחבורה"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,17,יב,0.339,1.0,36,24,64,24,"הציבורית | אביב | חייבים | ציבורית | הציבורית,"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,18,עה,0.338,1.0,36,15,64,9,התנועה | שעה | הנסיעה | השעה | נסיעה
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,19,>>,0.329,0.998,36,8,64,1,>>> | >>>...
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,20,יבור,0.317,1.0,36,15,64,5,"הציבורית | ציבורית | הציבורית, | הציבורית. | חיבור"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,1,:␣,0.522,1.0,64,34,36,6,[party]: | אחת: | בתמונה: | לי: | תמונה:
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,2,*␣,0.515,1.0,64,22,36,1,** | *כל* | *גידול* | *הכפילה* | *לא*
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,3,␣**,0.476,0.996,64,19,36,0,** | **...
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,4,**,0.476,0.996,64,19,36,0,** | **...
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,5,␣**␣,0.465,0.996,64,19,36,0,**
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,6,**␣,0.465,0.996,64,19,36,0,**
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,7,␣*,0.422,1.0,64,21,36,4,** | **... | *כל* | *אלכס | *בקצרה*:
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,8,!␣,0.4,1.0,64,27,36,8,מוזמנים! | תודה! | [party]! | [politician]! | can!
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,9,␣״,0.362,0.988,64,14,36,1,״אז | ״אתה | ״ההתכנסות״ | ״זה | ״ילד
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,10,ה״,0.321,0.828,64,9,36,0,בצה״ל. | צה״ל | וצה״ל | יצוקה״. | לצה״ל!
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,11,צט,0.302,0.958,64,11,36,1,הצטרפו | הצטרף | הצטרפו! | להצטרף | מצטער
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,12,הצט,0.294,0.932,64,10,36,1,הצטרפו | הצטרף | הצטרפו! | להצטרף | ‫הצטרפו
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,13,הצטר,0.294,0.932,64,10,36,1,הצטרפו | הצטרף | הצטרפו! | להצטרף | ‫הצטרפו
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,14,צטר,0.294,0.932,64,10,36,1,הצטרפו | הצטרף | הצטרפו! | להצטרף | ‫הצטרפו
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,15,פל,0.277,1.0,64,24,36,7,הפלסטינים | המופלא | מפלגת | נפל | נפלו
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,16,רפו,0.273,0.934,64,10,36,1,הצטרפו | רפורמה | הצטרפו! | רפורמה? | שהרפורמה
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,17,␣אי,0.268,1.0,64,30,36,14,"אין | איזה | אינה | אינם | אישי,"
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,18,דים,0.261,1.0,64,24,36,11,הוועדים | החרדים | יהודים | ילדים | הילדים
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,19,״␣,0.257,0.91,64,10,36,0,[politician]״ | איתן״ | וההסתדרות״ | לשילוב״ | מוכה״
+Yamina,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,20,״ל,0.251,0.892,64,8,36,1,בצה״ל. | ז״ל | צה״ל | וצה״ל | ז״ל.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,1,␣צפ,0.44,0.936,57,9,71,0,צפו. | צפו | צפו!
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,2,␣צפו,0.44,0.936,57,9,71,0,צפו. | צפו | צפו!
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,3,פו.,0.41,0.968,57,10,71,1,צפו. | הצטרפו. | שתפו.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,4,פו.␣,0.41,0.968,57,10,71,1,צפו. | הצטרפו. | שתפו.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,5,␣צפו.,0.351,0.776,57,6,71,0,צפו.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,6,צפו.,0.351,0.776,57,6,71,0,צפו.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,7,צפו.␣,0.351,0.776,57,6,71,0,צפו.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,8,צפו,0.338,1.0,57,13,71,6,"צפו. | בצפון, | לצפות | צפו | בצפון"
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,9,צפ,0.33,1.0,57,14,71,7,"צפו. | בצפון, | לצפות | צפו | בצפון"
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,10,בל,0.3,1.0,57,24,71,17,אבל | בלי | בלב | בלתי | ובלי
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,11,וב,0.299,1.0,57,35,71,32,טוב | חשוב | ובעזרת | ובעיקר | טובה
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,12,␣אח,0.285,1.0,57,25,71,19,אחרי | אחד | אחר | אחריות | אחוז
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,13,␣הר,0.281,1.0,57,22,71,15,הרבה | הראשונה | הרב | הריבונות | הרכבת
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,14,בים␣,0.276,1.0,57,14,71,7,רבים | אוהבים | החשובים | המתיישבים | חשובים
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,15,␣אחר,0.275,1.0,57,17,71,8,אחרי | אחר | אחריות | אחר. | אחראית
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,16,בו,0.271,1.0,57,37,71,35,השבוע | התחבורה | בו | בוצע | ההתיישבות
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,17,בד,0.264,1.0,57,20,71,11,"בדיוק | עובדים | אבדה | בדבריי, | בדווים"
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,18,בים,0.258,1.0,57,14,71,8,רבים | אוהבים | החשובים | המתיישבים | חשובים
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,19,רה,0.257,1.0,57,25,71,18,התחבורה | בצורה | ההצהרה | יקרה. | אברהם
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,20,␣פר,0.248,0.944,57,10,71,1,פרס | פרוייקטים | פרויקט | פרופסור | פרטנר
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,1,␣״,0.376,1.0,71,18,57,3,״ | ״תוקפניות״ | ״. | ״אסור | ״אפילו
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,2,״␣,0.348,1.0,71,18,57,2,״ | [politician]״ | כספים״ | ״תוקפניות״ | אדם״
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,3,״ל,0.34,0.958,71,14,57,0,ז״ל | צה״ל | בחו״ל | בצה״ל—למען | ונח״ל
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,4,␣**,0.284,0.884,71,11,57,0,** | **... | **ללימוד | **נכתב | **‏
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,5,**,0.284,0.884,71,11,57,0,** | **... | **ללימוד | **נכתב | **‏
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,6,ה״,0.283,0.954,71,13,57,1,"צה״ל | ארה״ב, | בארה״ב. | בצה״ל—למען | דקה״?"
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,7,י␣,0.279,1.0,71,60,57,41,אני | לפני | כדי | כי | לי
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,8,לכל,0.274,0.98,71,16,57,3,לכל | הכלכלית | וכלכלה | ולכל | כלכלה
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,9,␣בר,0.269,1.0,71,22,57,11,בראשות | ברוך. | בריסון | ברמת | ברעננה.
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,10,אד,0.268,0.996,71,19,57,6,מאד | אדם | מאד. | אדון | אדירה
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,11,:␣,0.267,1.0,71,29,57,12,[politician]: | בתמונה: | 13: | אֶת: | אָמֵן:
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,12,יר,0.266,1.0,71,41,57,23,בבחירות | להכיר | איראן | בירושלים | דביר
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,13,␣**␣,0.261,0.884,71,11,57,0,**
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,14,**␣,0.261,0.884,71,11,57,0,**
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,15,ני␣,0.25,1.0,71,38,57,19,אני | לפני | ואני | ציוני | שאני
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,16,גו,0.248,1.0,71,23,57,14,בתגובה | לפגוע | בגוש | מתגובת | אוגוסט
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,17,גא,0.247,0.94,71,9,57,3,גאה | בגאולה. | גאה! | גאווה | גאים
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,18,␣‫,0.244,0.554,71,6,57,0,‫- | ‫[party]!‬ | ‫איראן | ‫אנשים | ‫אפילו
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,19,חמ,0.241,0.986,71,15,57,3,חמאס | חמש | במלחמה | החמור | המלחמה
+Yamina,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,20,בתי,0.232,0.974,71,13,57,2,בתי | השבתי | חשבתי | אהבתי. | אכזבתי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,1,כם,0.405,1.0,23,11,34,4,"אתכם, | אתכם. | שלכם | אתכם | לכם"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,2,␣[s,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,3,␣[sl,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,4,␣[slo,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,5,[s,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,6,[sl,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,7,[slo,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,8,[slog,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,9,ga,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,10,gan,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,11,gan],0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,12,lo,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,13,log,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,14,loga,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,15,logan,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,16,og,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,17,oga,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,18,ogan,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,19,ogan],0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Amir Peretz,20,sl,0.35,1.0,23,13,34,0,"[slogan]. | [slogan] | [slogan],"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,1,שמאל,0.434,1.0,34,14,23,3,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,2,מאל,0.407,1.0,34,14,23,4,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,3,שמא,0.389,1.0,34,14,23,4,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,4,␣שמאל,0.377,1.0,34,10,23,0,שמאל | שמאל. | שמאלי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,5,מאל␣,0.356,1.0,34,11,23,2,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,6,שמאל␣,0.356,1.0,34,11,23,2,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,7,משפט,0.349,1.0,34,12,23,2,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,8,שפט,0.349,1.0,34,12,23,2,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,9,פט,0.337,1.0,34,12,23,3,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,10,␣אין,0.325,1.0,34,12,23,1,אין | אין!
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,11,␣שמא,0.323,1.0,34,10,23,1,שמאל | שמאל. | שמאלי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,12,משפט␣,0.318,0.994,34,8,23,0,המשפט | ממשפט | והמשפט | למשפט | שהמשפט
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,13,פט␣,0.318,0.994,34,8,23,0,המשפט | ממשפט | והמשפט | למשפט | שהמשפט
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,14,שפט␣,0.318,0.994,34,8,23,0,המשפט | ממשפט | והמשפט | למשפט | שהמשפט
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,15,כנס,0.293,1.0,34,13,23,4,הכנסת | לכנסת | בכנס | בכנסת | בכנסת.
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,16,המשפט,0.292,0.996,34,8,23,1,"המשפט | המשפטי | המשפט, | המשפטים, | המשפטים."
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,17,␣אין␣,0.292,1.0,34,12,23,1,אין
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,18,פע,0.275,1.0,34,16,23,8,בפעם | פעולה | פעל | המפעילות | הפעילים
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,19,דתי,0.275,0.982,34,7,23,0,"דתית. | הדתית | בדתיים, | דתיים, | דתית,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,before,Nitzan Horowitz,20,פי,0.271,1.0,34,26,23,11,אלפי | אפילו | בכפיה | הקמפיין | מספיק
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,1,קשי,0.348,1.0,30,9,65,2,"לקשישים | מבקשים | הקשישים | הקשישים, | והקשישות"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,2,תקו,0.34,1.0,30,17,65,10,שתקום | ותקווה. | ותקווה | תקום | בתקווה
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,3,␣ות,0.333,1.0,30,18,65,7,ותקווה. | ותקווה | ותדאג | ותהפוך | ותורמים
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,4,אמת␣,0.331,1.0,30,18,65,7,אמת | באמת | האמת | והאמת | לאמת
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,5,␣ותקו,0.328,1.0,30,12,65,1,"ותקווה. | ותקווה | ותקוה. | ותקווה,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,6,ותקו,0.328,1.0,30,12,65,1,"ותקווה. | ותקווה | ותקוה. | ותקווה,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,7,נוי,0.325,1.0,30,17,65,10,שינוי | השינוי | והזדמנויות | לשינוי | בשינוי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,8,ינוי␣,0.318,1.0,30,16,65,9,שינוי | השינוי | לשינוי | בשינוי | והשינוי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,9,נוי␣,0.318,1.0,30,16,65,9,שינוי | השינוי | לשינוי | בשינוי | והשינוי
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,10,ותקוו,0.318,1.0,30,12,65,1,"ותקווה. | ותקווה | ותקווה,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,11,שינוי,0.313,1.0,30,17,65,9,שינוי | השינוי | לשינוי | בשינוי | השינוי.
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,12,שים,0.309,1.0,30,15,65,10,"לקשישים | מבקשים | אנשים | אנשים, | האנשים"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,13,␣ותק,0.309,1.0,30,12,65,2,"ותקווה. | ותקווה | ותקוה. | ותקווה,"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,14,␣החב,0.306,1.0,30,9,65,3,"החברתי | החברתי, | החבר | החברתי. | החברתיים"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,15,␣החבר,0.306,1.0,30,9,65,3,"החברתי | החברתי, | החבר | החברתי. | החברתיים"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,16,␣שינ,0.303,1.0,30,13,65,7,שינוי | שינתה | שינה | שינווט
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,17,ינוי,0.301,1.0,30,17,65,10,שינוי | השינוי | לשינוי | בשינוי | השינוי.
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,18,עים␣,0.3,1.0,30,12,65,4,יודעים | ברגעים | האירועים | מבצעים | מגיעים
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,19,יח␣,0.297,1.0,30,11,65,6,להבטיח | נבטיח | שמבטיח | שתבטיח | ולהבטיח
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Amir Peretz,20,␣ק,0.297,1.0,30,19,65,21,קרדיט | קולות | קפיטליזם | קצבאות | קהילות
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,1,␣כש,0.296,1.0,65,23,30,2,כשר | כשאנחנו | כשאכנס | כשאתה | כשאתם
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,2,␣החי,0.293,1.0,65,26,30,6,"החינוך | החינוך, | החינוך. | החיבור | החיים"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,3,␣מ,0.288,1.0,65,62,30,27,מי | ממשלת | מה | מערכת | ממשלה
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,4,כש,0.278,1.0,65,30,30,7,כשר | כשאנחנו | עכשיו | עכשיו. | כשאכנס
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,5,החינ,0.276,1.0,65,24,30,6,"החינוך | החינוך, | החינוך. | ""החינוך"""
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,6,החינו,0.276,1.0,65,24,30,6,"החינוך | החינוך, | החינוך. | ""החינוך"""
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,7,החי,0.275,1.0,65,26,30,7,"החינוך | החינוך, | החינוך. | ""החינוך"" | החיבור"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,8,␣החינ,0.273,1.0,65,24,30,6,"החינוך | החינוך, | החינוך."
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,9,␣שז,0.263,0.998,65,19,30,1,שזה | שזו | שזאת
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,10,שז,0.263,0.998,65,19,30,1,שזה | שזו | שזאת
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,11,חינ,0.261,1.0,65,28,30,12,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,12,␣[p,0.256,1.0,65,49,30,23,"[politician] | [party] | [party]. | [politician], | [politician]."
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,13,חינו,0.254,1.0,65,26,30,12,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,14,חינוך,0.254,1.0,65,26,30,12,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,15,ינוך,0.254,1.0,65,26,30,12,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,16,נוך,0.254,1.0,65,26,30,12,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,17,[p,0.245,1.0,65,49,30,23,"[politician] | [party] | [party]. | [politician], | [politician]."
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,18,an].,0.241,1.0,65,24,30,7,[slogan]. | [politician].
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,19,an].␣,0.241,1.0,65,24,30,7,[slogan]. | [politician].
+Labor-Gesher-Meretz,Amir Peretz - Nitzan Horowitz,after,Nitzan Horowitz,20,n].,0.241,1.0,65,24,30,7,[slogan]. | [politician].
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,1,מאל,0.5,1.0,34,14,22,0,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,2,שמאל,0.5,1.0,34,14,22,0,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,3,שמא,0.458,1.0,34,14,22,1,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,4,מאל␣,0.365,1.0,34,11,22,0,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,5,שמאל␣,0.365,1.0,34,11,22,0,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,6,:␣,0.353,1.0,34,11,22,0,iac: | הדגשתי: | החברתיות: | המדינה: | הקרובה:
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,7,חסינ,0.347,1.0,34,10,22,0,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,8,חסינו,0.347,1.0,34,10,22,0,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,9,סינ,0.347,1.0,34,10,22,0,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,10,סינו,0.347,1.0,34,10,22,0,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,11,סינות,0.347,1.0,34,10,22,0,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,12,הוד,0.33,1.0,34,11,22,0,יהודית | יהודי | יהודים | הודה | הודו
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,13,בק,0.32,1.0,34,19,22,6,המאבק | בבקשת | בקרב | לבקש | למאבק
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,14,משפט,0.315,1.0,34,12,22,1,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,15,שפט,0.315,1.0,34,12,22,1,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,16,ינות,0.313,1.0,34,11,22,1,"חסינות. | החסינות | החסינות. | חסינות | ""חסינות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,17,פט,0.307,1.0,34,12,22,2,"המשפט | המשפטי | ממשפט | ממשפט. | המשפט,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,18,אבק␣,0.301,0.996,34,10,22,0,המאבק | למאבק | במאבק | ומאבק | ייאבק
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,19,בק␣,0.301,0.996,34,10,22,0,המאבק | למאבק | במאבק | ומאבק | ייאבק
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Nitzan Horowitz,20,␣שמאל,0.301,0.996,34,10,22,0,שמאל | שמאל. | שמאלי
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,1, -␣,0.428,1.0,22,17,34,10, - | באמת- | [party]- | אמיתיים- | ביותר-
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,2,יות,0.399,1.0,22,20,34,12,יותר | המדיניות | ביותר | האחריות | העדיפויות
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,3,>>,0.342,0.988,22,4,34,1,>>> | >>
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,4,ברת,0.337,1.0,22,10,34,5,חברתי | החברתיים | חברתיים | דיברתי | החברתי
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,5,ברתי,0.337,1.0,22,10,34,5,חברתי | החברתיים | חברתיים | דיברתי | החברתי
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,6,רתי,0.33,1.0,22,12,34,7,חברתי | החברתיים | חברתיים | אמרתי | בחרתי
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,7,ווה,0.317,1.0,22,7,34,3,תקווה | המתווה | יהווה | מהווה | מלווה
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,8,חברת,0.309,1.0,22,10,34,4,"חברתי | החברתיים | חברתיים | החברתי | החברתי,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,9,חברתי,0.309,1.0,22,10,34,4,"חברתי | החברתיים | חברתיים | החברתי | החברתי,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,10,חבר,0.306,1.0,22,16,34,13,חברתי | חברה | החברתיים | חברי | חברתיים
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,11,להם,0.3,1.0,22,9,34,2,"להם | שלהם | להם. | שלהם,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,12,ושא,0.297,1.0,22,8,34,1,הנושא | הנושאים | ושאין | לנושא | לנושאים
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,13,וה␣,0.296,1.0,22,6,34,3,תקווה | המתווה | יהווה | מהווה | מלווה
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,14,ווה␣,0.296,1.0,22,6,34,3,תקווה | המתווה | יהווה | מהווה | מלווה
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,15,שא,0.295,1.0,22,16,34,11,"שאין | הנושא | הנושאים | שאוכל | שאחרי,"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,16,בה␣,0.295,1.0,22,10,34,8,בה | הרבה | המחשבה | אהבה | בגובה
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,17,נשים,0.294,1.0,22,9,34,2,"אנשים | אנשים, | אנשים. | באנשים | האנשים"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,18,חשוב,0.291,1.0,22,8,34,2,החשובים | חשוב | החשוב | חשוב. | שחשוב
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,19,וו,0.29,1.0,22,18,34,17,לוותר | תקווה | הרווחה | שוויוני | בכוונתי
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,before,Orly Levy-Abkasis,20,חשו,0.287,1.0,22,9,34,4,החשובים | חשוב | לחשוף | החשוב | חשוב.
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,1,␣[p,0.519,1.0,65,49,32,7,"[politician] | [party] | [party]. | [politician], | [politician]."
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,2,[p,0.519,1.0,65,49,32,7,"[politician] | [party] | [party]. | [politician], | [politician]."
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,3,␣[,0.501,1.0,65,54,32,9,"[politician] | [party] | [party]. | [slogan]. | [politician],"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,4,an,0.48,1.0,65,48,32,3,"[politician] | [slogan]. | [politician], | [politician]. | [slogan]"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,5,an],0.48,1.0,65,48,32,3,"[politician] | [slogan]. | [politician], | [politician]. | [slogan]"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,6,n],0.48,1.0,65,48,32,3,"[politician] | [slogan]. | [politician], | [politician]. | [slogan]"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,7,חינו,0.431,1.0,65,26,32,3,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,8,חינוך,0.431,1.0,65,26,32,3,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,9,ינוך,0.431,1.0,65,26,32,3,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,10,נוך,0.431,1.0,65,26,32,3,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,11,חינ,0.423,1.0,65,28,32,4,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,12,החינ,0.41,1.0,65,24,32,0,"החינוך | החינוך, | החינוך. | ""החינוך"""
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,13,החינו,0.41,1.0,65,24,32,0,"החינוך | החינוך, | החינוך. | ""החינוך"""
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,14,␣החינ,0.406,1.0,65,24,32,0,"החינוך | החינוך, | החינוך."
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,15,␣[po,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,16,␣[pol,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,17,[po,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,18,[pol,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,19,[poli,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Nitzan Horowitz,20,ci,0.399,1.0,65,37,32,3,"[politician] | [politician], | [politician]. | [politician]?"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,1,בריא,0.415,1.0,32,20,65,5,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,2,ריא,0.412,1.0,32,21,65,6,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,3,יאות,0.405,1.0,32,21,65,6,"הבריאות | בריאות | הבריאות, | המציאות | הבריאות."
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,4,בריאו,0.398,1.0,32,20,65,3,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,5,ריאו,0.398,1.0,32,20,65,3,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,6,ריאות,0.398,1.0,32,20,65,3,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,7,יאו,0.396,1.0,32,22,65,8,"הבריאות | בריאות | הבריאות, | המציאות | הבריאות."
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,8,יאות␣,0.355,1.0,32,19,65,3,הבריאות | בריאות | המציאות | לבריאות | בבריאות
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,9, -␣,0.355,1.0,32,28,65,10, - | ביותר- | ובעיקר- | 1970- | אחד-
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,10,הברי,0.349,1.0,32,17,65,1,"הבריאות | הבריאות, | הבריאות. | ולהבריא | להבריא"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,11,הבריא,0.349,1.0,32,17,65,1,"הבריאות | הבריאות, | הבריאות. | ולהבריא | להבריא"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,12,הבר,0.344,1.0,32,17,65,2,"הבריאות | הבריאות, | הבריאות. | ולהבריא | להבריא"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,13,␣הבר,0.338,1.0,32,17,65,1,"הבריאות | הבריאות, | הבריאות. | הבראה | הבריאות-שליחות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,14,עד,0.337,1.0,32,24,65,7,עד | העדיפויות | עדיין | הוועדה | בוועדה
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,15,␣הברי,0.336,1.0,32,17,65,1,"הבריאות | הבריאות, | הבריאות. | הבריאות-שליחות | הבריאותי"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,16,מצ,0.31,1.0,32,26,65,17,המצב | המציאות | נמצא | מצב | נמצאים
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,17,ברי,0.294,1.0,32,22,65,20,"הבריאות | בריאות | הבריאות, | הבריאות. | לבריאות"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,18,אות␣,0.291,1.0,32,21,65,12,הבריאות | בריאות | המציאות | לבריאות | בבריאות
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,19,אות,0.28,1.0,32,29,65,30,"הבריאות | אותם | בריאות | הבריאות, | אותן"
+Labor-Gesher-Meretz,Nitzan Horowitz - Orly Levy-Abkasis,after,Orly Levy-Abkasis,20,יא,0.275,1.0,32,27,65,32,"היא | הבריאות | בריאות | הבריאות, | המציאות"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,1,בה,0.343,1.0,47,29,34,11,הרבה | בהול | בגובה | טובה | סיבה
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,2,קשי,0.32,1.0,47,17,34,3,"לקשישים | הקשישים | קשישים | קשישים, | בקשיים"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,3,שיש,0.313,1.0,47,13,34,2,"לקשישים | הקשישים | קשישים | קשישים, | שיש"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,4,תק,0.309,1.0,47,25,34,7,תקציב | מתקבל | בתקופה | תקווה | הותקף
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,5,שים,0.306,1.0,47,31,34,11,אנשים | לקשישים | החלשים | הקשישים | ואנשים
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,6,יכ,0.301,1.0,47,27,34,9,הסיכוי | יכולה | בסיכון | הזיכרון | התמיכה
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,7,חו,0.293,1.0,47,40,34,20,החוק | ניצחון | פחות | פחות. | החולים
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,8,␣עבור,0.291,1.0,47,14,34,2,עבור | עבורם | עבורה | עבורי | עבורכם
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,9,␣ול,0.289,1.0,47,30,34,13,ולא | ולהפוך | ולהציל | ולמנוע | ולאורך
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,10,␣כל,0.286,1.0,47,26,34,12,כל | כלפי | כלכלי | כלל | כלב
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,11,מות,0.285,1.0,47,15,34,4,"ימותו | במלחמות, | בעמותת | דמותו | הלוחמות״"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,12,רבה,0.283,0.972,47,9,34,0,הרבה | בהרבה | ההקרבה | למרבה
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,13,רבה␣,0.283,0.972,47,9,34,0,הרבה | בהרבה | ההקרבה | למרבה
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,14,תקצ,0.282,0.986,47,10,34,0,תקציב | התקציב | התקציב!‬ | התקציבים | התקציבים.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,15,קצי,0.279,0.986,47,10,34,0,תקציב | התקציב | התקציב!‬ | התקציבים | התקציבים.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,16,קציב,0.279,0.986,47,10,34,0,תקציב | התקציב | התקציב!‬ | התקציבים | התקציבים.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,17,תקצי,0.279,0.986,47,10,34,0,תקציב | התקציב | התקציב!‬ | התקציבים | התקציבים.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,18,תקציב,0.279,0.986,47,10,34,0,תקציב | התקציב | התקציב!‬ | התקציבים | התקציבים.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,19,קשיש,0.276,0.984,47,9,34,1,"לקשישים | הקשישים | קשישים | קשישים, | בקשישים"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Itzik Shmuli,20,␣עבו,0.276,1.0,47,15,34,3,עבור | עבורם | עבודה | עבורה | עבורי
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,1,␣[p,0.503,1.0,34,22,47,8,"[politician] | [party] | [politician]. | [politician], | [party],"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,2,[p,0.503,1.0,34,22,47,8,"[politician] | [party] | [politician]. | [politician], | [party],"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,3,מאל,0.484,1.0,34,14,47,1,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,4,שמא,0.484,1.0,34,14,47,1,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,5,שמאל,0.484,1.0,34,14,47,1,שמאל | שמאל. | השמאל | לשמאל | בשמאל
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,6,␣[,0.483,1.0,34,22,47,9,"[politician] | [party] | [politician]. | [politician], | [party],"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,7,]␣,0.44,1.0,34,20,47,7,[politician] | [party]
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,8,ia,0.377,1.0,34,18,47,7,"[politician] | [politician]. | [politician], | [politician]? | iac:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,9,ic,0.365,1.0,34,18,47,7,"[politician] | [politician]. | [politician], | [politician]? | aic."
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,10,␣אנח,0.352,1.0,34,10,47,2,"אנחנו | אנחנו,"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,11,␣אנחנ,0.352,1.0,34,10,47,2,"אנחנו | אנחנו,"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,12,מאל␣,0.352,1.0,34,11,47,1,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,13,שמאל␣,0.352,1.0,34,11,47,1,שמאל | השמאל | לשמאל | בשמאל | מהשמאל
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,14,␣הנ,0.351,1.0,34,12,47,9,הנאשם | הנהדרים | הנאשם. | הנאשמים. | הנדרשת
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,15,␣[po,0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,16,␣[pol,0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,17,[po,0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,18,[pol,0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,19,[poli,0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,before,Nitzan Horowitz,20,an],0.351,1.0,34,17,47,7,"[politician] | [politician]. | [politician], | [politician]?"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,1,עד,0.383,1.0,41,20,65,7,עד | ועדת | עדיף | בוועדה | בועדת
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,2,אחר,0.351,1.0,41,20,65,12,אחרים | אחרי | לאחר | אחר | אחריות
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,3,␣ק,0.349,1.0,41,26,65,21,קשישים | קודם | קיום | קצבת | קצת
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,4,קש,0.329,1.0,41,21,65,10,קשישים | הקשה | מהקשישים | קשה | בקשת
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,5,אחרים,0.326,1.0,41,9,65,1,"אחרים | אחרים, | אחרים. | אחרים.‬ | ואחרים"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,6,␣עד,0.321,0.998,41,11,65,2,עד | עדיף | עדויות | עדיין
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,7,שים,0.317,1.0,41,18,65,10,קשישים | אנשים | מהקשישים | בחודשים | בחלשים
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,8,␣‫,0.302,0.986,41,9,65,0,‫אני | ‫12 | ‫הייתי | ‫הממשלה | ‫יום
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,9,עב,0.301,1.0,41,18,65,12,"עבור | העברת | הרעב | שהעברתי | המתועב,"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,10,קשיש,0.299,0.996,41,10,65,0,"קשישים | מהקשישים | הקשישים | לקשיש | לקשישים,"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,11,בק,0.296,1.0,41,20,65,14,המאבק | להיאבק | מאבק | בקהילה-tenufa | בקהילה״
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,12,שים␣,0.296,1.0,41,17,65,9,קשישים | אנשים | מהקשישים | בחודשים | בחלשים
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,13,חרים,0.293,1.0,41,9,65,3,"אחרים | אחרים, | אחרים. | אחרים.‬ | ואחרים"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,14,בב,0.291,1.0,41,15,65,8,בבית | בבוקר | בבחירות | בבדידותם | בבדלנות
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,15,חולי,0.291,0.994,41,9,65,2,"חולים | החולים | האיחולים. | החולים, | החולים״;"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,16,בית,0.287,1.0,41,14,65,5,בבית | הבית | בית | ערבית | בביתה.
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,17,חולים,0.285,0.994,41,9,65,1,"חולים | החולים | האיחולים. | החולים, | החולים״;"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,18,␣בב,0.285,1.0,41,15,65,7,בבית | בבוקר | בבחירות | בבדידותם | בבדלנות
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,19,קר␣,0.282,0.998,41,10,65,1,הבוקר | בבוקר | בוקר | ביוקר | והעיקר
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Itzik Shmuli,20,קשי,0.281,1.0,41,12,65,2,"קשישים | מהקשישים | הקשישים | לקשיש | לקשישים,"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,1,חינ,0.481,1.0,65,28,41,2,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,2,חינו,0.465,1.0,65,26,41,2,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,3,חינוך,0.465,1.0,65,26,41,2,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,4,ינוך,0.465,1.0,65,26,41,2,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,5,נוך,0.465,1.0,65,26,41,2,"החינוך | חינוך | החינוך, | החינוך. | בחינוך"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,6,חנ,0.452,1.0,65,36,41,6,"אנחנו | שאנחנו | כשאנחנו | אנחנו, | מחנה"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,7,␣[pa,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,8,␣[par,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,9,[pa,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,10,[par,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,11,[part,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,12,art,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,13,arty,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,14,arty],0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,15,pa,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,16,par,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,17,part,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,18,party,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,19,rt,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Labor-Gesher-Meretz,Itzik Shmuli - Nitzan Horowitz,after,Nitzan Horowitz,20,rty,0.438,1.0,65,38,41,6,"[party] | [party]. | [party], | [party]:"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,1,פט,0.573,1.0,42,16,37,3,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,2,משפט,0.529,1.0,42,15,37,1,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,3,שפט,0.529,1.0,42,15,37,1,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,4,␣את␣,0.433,1.0,42,31,37,15,את
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,5,פטי,0.404,1.0,42,15,37,1,המשפטים | המשפטי | משפטים | אופטימי | המשפטים.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,6,המשפט,0.401,1.0,42,12,37,1,המשפט | המשפטים | המשפט. | המשפטי | המשפטים.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,7,את␣,0.363,1.0,42,32,37,17,את | לצאת | בתוצאת | הזאת | יוצאת
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,8,ק␣,0.356,1.0,42,21,37,11,חוק | החוק | רק | במאבק | בפסק
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,9,:␣,0.348,1.0,42,15,37,3,ושתפו: | צילום: | [politician]: | בירושלים: | בלינק:
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,10,משפטי,0.344,0.994,42,10,37,0,"המשפטים | המשפטי | משפטים | המשפטים. | המשפטית,"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,11,שפטי,0.344,0.994,42,10,37,0,"המשפטים | המשפטי | משפטים | המשפטים. | המשפטית,"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,12,פט␣,0.344,0.984,42,7,37,1,המשפט | משפט | השופט | במשפט | כשופט
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,13,יון␣,0.339,0.998,42,11,37,2,בראיון | הדיון | העליון | הראיון | הפיריון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,14,לת␣,0.335,1.0,42,13,37,5,ממשלת | עילת | בהטלת | בממשלת | בעלת
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,15,ני␣,0.328,1.0,42,22,37,14,אני | ואני | שני | לפני | מדיני
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,16,␣ממשל,0.327,0.998,42,10,37,4,"ממשלת | ממשלה, | ממשלה. | ממשלות | ממשלתי,"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,17,וק,0.319,1.0,42,20,37,12,חוק | החוק | בשוק | עמוק. | בחוק
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,18,␣את,0.316,1.0,42,31,37,19,"את | אתה | אתכם, | אתמול"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,19,מא,0.314,1.0,42,16,37,11,מאוד | במאבק | מאבק | במאמץ | במאמר
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Ayelet Shaked,20,א␣,0.309,1.0,42,28,37,20,לא | הוא | היא | בנושא | לקרוא
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,1,כר,0.501,1.0,37,13,42,4,"באזכרתו | החנוכריסמס | הכרזת | והכרת | וזכרו,"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,2,␣הת,0.396,1.0,37,17,42,7,התפעלתי | התרגשות | התבשרנו | התופעה | התורה
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,3,תל,0.395,1.0,37,11,42,3,"תלמיד | תלמידי | תלמידה | ""התלמוד | באתלטיקה"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,4,תלמ,0.382,0.998,37,9,42,1,"תלמיד | תלמידי | תלמידה | ""התלמוד | בתלמידים."
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,5,ינו,0.382,1.0,37,19,42,9,החינוך | עשינו | חינוך | מכינות | אינו
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,6,ו.,0.361,1.0,37,21,42,9,שלנו. | הזו. | הצלחתנו. | זו. | אלינו.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,7,␣‏,0.359,0.946,37,5,42,2,‏אם | ‏בושה | ‏הממשלה | ‏הנחתי | ‏חוזר
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,8,ם.,0.357,1.0,37,20,42,9,לחיים. | שלום. | בהקדם. | בירושלים. | בשבילכם.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,9,ם.␣,0.357,1.0,37,20,42,9,לחיים. | שלום. | בהקדם. | בירושלים. | בשבילכם.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,10,למי,0.354,1.0,37,12,42,2,תלמיד | תלמידי | העולמי | תלמידה | בתלמידים.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,11,␣!,0.348,0.97,37,7,42,0,!
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,12,␣!␣,0.348,0.97,37,7,42,0,!
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,13,למיד,0.345,0.982,37,8,42,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,14,תלמי,0.345,0.982,37,8,42,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,15,תלמיד,0.345,0.982,37,8,42,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,16,זכ,0.344,1.0,37,12,42,6,"באזכרתו | הזכות | וזכות | וזכרו, | ולזכרו"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,17,וך␣,0.344,1.0,37,12,42,3,בתוך | החינוך | תוך | חינוך | מתוך
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,18,ו.␣,0.342,1.0,37,20,42,8,שלנו. | הזו. | הצלחתנו. | זו. | אלינו.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,19,נו.,0.332,1.0,37,13,42,3,שלנו. | הצלחתנו. | אלינו. | אצלנו. | בנינו.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,before,Rafi Peretz,20,␣י,0.33,1.0,37,32,42,28,"ישראל | ישראל. | יחד | יש | יקרים,"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,1,פו␣,0.449,0.99,76,24,34,2,ושתפו | צפו | הצטרפו | שתפו | בסופו
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,2,ייב␣,0.408,0.944,76,15,34,0,לייב | ללייב | חייב | בלייב
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,3,!␣,0.369,1.0,76,24,34,6,! | נתראה! | שאלות! | 18:00! | [party]!
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,4,לייב,0.346,0.874,76,12,34,0,לייב | ללייב | בלייב
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,5,לייב␣,0.346,0.874,76,12,34,0,לייב | ללייב | בלייב
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,6,ייב,0.34,1.0,76,21,34,3,לייב | ללייב | חייב | חייבים | מחוייבים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,7,יב␣,0.309,1.0,76,18,34,5,לייב | ללייב | חייב | אביב | בלייב
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,8,יון␣,0.291,0.984,76,15,34,1,הראיון | ראיון | בראיון | רעיון | דיון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,9,לג,0.284,0.976,76,13,34,2,במפלגה | המפלגה | מפלגה | מפלגת | אינטלגינטית
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,10,או␣,0.27,1.0,76,23,34,7,או | בואו | קראו | באו | ובירקנאו
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,11,ים.,0.262,1.0,76,23,34,8,בגבעתיים. | בחיילים. | גולשים. | האזרחים. | הזויים.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,12,איו,0.262,0.852,76,11,34,0,הראיון | ראיון | בראיון | חקלאיות | צבאיות
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,13,שאל,0.261,0.974,76,14,34,1,לשאלותיכם. | שאלות! | השאלה | לשאלות | לשאלותכם.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,14,כנ,0.261,1.0,76,25,34,10,בכנס | בכנסת | בתוכנית | ומוכנים | כנציגי
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,15,שלי,0.251,0.996,76,16,34,3,"שלי | ירושלים | בירושלים, | ושלי | להשלים"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,16,יון,0.247,1.0,76,16,34,3,הראיון | ראיון | בראיון | רעיון | דיון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,17,ים.␣,0.246,1.0,76,22,34,8,בגבעתיים. | בחיילים. | גולשים. | האזרחים. | הזויים.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,18,איון,0.244,0.808,76,10,34,0,הראיון | ראיון | בראיון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,19,איון␣,0.244,0.808,76,10,34,0,הראיון | ראיון | בראיון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Ayelet Shaked,20,ראיו,0.244,0.808,76,10,34,0,הראיון | ראיון | בראיון
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,1,קו,0.471,1.0,34,23,76,19,מקום | במקום | המקום | הקו | הקורה
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,2,למי,0.438,1.0,34,15,76,3,תלמידים | תלמיד | התלמידים | ותלמידות | למיגור
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,3,למיד,0.432,1.0,34,13,76,0,תלמידים | תלמיד | התלמידים | ותלמידות | למידה
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,4,חינ,0.421,1.0,34,13,76,4,"החינוך | החינוך, | החינוך. | חינוך | חינוכי"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,5,את,0.418,1.0,34,28,76,37,את | הזאת | אתכם | אתמול | אתן
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,6,תלמ,0.407,1.0,34,13,76,0,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,7,תלמי,0.407,1.0,34,13,76,0,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,8,תלמיד,0.407,1.0,34,13,76,0,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,9,תל,0.398,1.0,34,15,76,4,תלמידים | תלמיד | התלמידים | ותלמידות | להשתלב
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,10,עים␣,0.388,1.0,34,8,76,4,האירועים | האמצעים | המגיעים | המגעים | ומסייעים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,11,␣‏,0.374,0.97,34,5,76,4,‏אלירז | ‏אנחנו | ‏בכל | ‏בקעת | ‏הורים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,12,מיד,0.37,1.0,34,14,76,6,תלמידים | תלמיד | התלמידים | ותלמידות | למידה
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,13,עים,0.368,1.0,34,8,76,5,האירועים | האמצעים | המגיעים | המגעים | ומסייעים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,14,␣יש,0.354,1.0,34,20,76,21,ישראל | יש | ישראל. | ישבתי | ישאר
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,15,ו.,0.352,1.0,34,18,76,11,אבותינו. | ילדינו. | אותנו. | איתו. | אליהו.
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,16,␣ישרא,0.347,1.0,34,14,76,14,"ישראל | ישראל. | ישראל, | ישראל-חללי | ישראלי"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,17,יות,0.339,1.0,34,21,76,21,ביותר | יותר | להיות | ברשויות | ויותר
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,18,רים␣,0.338,1.0,34,18,76,16,עוברים | אחרים | בחורים | ביקרים | במקרים
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,19,␣ישר,0.336,1.0,34,14,76,15,"ישראל | ישראל. | ישראל, | ישראל-חללי | ישראלי"
+Yamina re-formed,Ayelet Shaked - Rafi Peretz,after,Rafi Peretz,20,את␣,0.334,1.0,34,24,76,32,את | הזאת | ואת | זאת | יציאת
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,1,פט,0.522,1.0,42,16,21,1,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,2,משפט,0.431,1.0,42,15,21,1,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,3,שפט,0.431,1.0,42,15,21,1,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,4,המשפט,0.37,0.986,42,12,21,0,המשפט | המשפטים | המשפט. | המשפטי | המשפטים.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,5,שפ,0.36,1.0,42,19,21,4,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,6,␣[,0.344,1.0,42,22,21,5,"[politician] | [party] | [hashtag] | [party], | [party]."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,7,␣המשפ,0.343,0.998,42,13,21,1,המשפט | המשפטים | המשפט. | המשפטי | המשפחה.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,8,המשפ,0.343,0.998,42,13,21,1,המשפט | המשפטים | המשפט. | המשפטי | המשפחה.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,9,יט,0.339,1.0,42,20,21,5,"הביטחון | הפוליטי | בריטניה, | פוליטית. | ביטחון"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,10,פט␣,0.335,0.876,42,7,21,0,המשפט | משפט | השופט | במשפט | כשופט
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,11,תה␣,0.334,1.0,42,11,21,2,הייתה | אותה | אכיפתה | אתה | באמצעותה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,12,לת␣,0.325,1.0,42,13,21,3,ממשלת | עילת | בהטלת | בממשלת | בעלת
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,13,משפ,0.324,1.0,42,17,21,3,המשפט | המשפטים | משפט | המשפט. | המשפטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,14,li,0.324,1.0,42,17,21,3,"[politician] | [politician], | [politician]. | [politician]: | [politician]״"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,15,␣המ,0.319,1.0,42,25,21,9,"המשפט | המשפטים | המדינה | המדינה, | הממשלה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,16,תה,0.316,1.0,42,15,21,5,הייתה | אותה | אותה. | אכיפתה | אתה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,17,פטי,0.314,1.0,42,15,21,1,המשפטים | המשפטי | משפטים | אופטימי | המשפטים.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,18,גל,0.312,0.986,42,10,21,0,"בגלובס | בגלל | גלישה | גלם | גלעד,"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,19,n],0.308,1.0,42,15,21,3,"[politician] | [politician], | [mention] | [politician]. | [politician]:"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Ayelet Shaked,20,ti,0.308,1.0,42,15,21,3,"[politician] | [politician], | [mention] | [politician]. | [politician]:"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,1,תחב,0.449,1.0,21,8,42,0,"התחבורה | התחבורה, | בתחב""צ | בתחבורה | התחבורה."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,2,␣‏,0.447,1.0,21,9,42,2,"‏אז | ‏אין | ‏גם | ‏הזדמנות | ‏ומשקף,"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,3,חבורה,0.422,1.0,21,7,42,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,4,תחבו,0.422,1.0,21,7,42,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,5,תחבור,0.422,1.0,21,7,42,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,6,אז,0.409,1.0,21,9,42,4,אזרחי | אז | אזור | אזעקת | אזרוח
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,7,יר,0.393,1.0,21,17,42,18,מחיר | בעיר. | ירושלים | לירושלים. | לעיר
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,8,בורה␣,0.391,1.0,21,8,42,1,התחבורה | בתחבורה | התעבורה | ובתחבורה | והתחבורה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,9,התחב,0.388,1.0,21,7,42,0,"התחבורה | התחבורה, | התחבורה. | והתחבורה | להתחבר"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,10,בורה,0.378,1.0,21,8,42,2,"התחבורה | התחבורה, | בתחבורה | התחבורה. | התעבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,11,חבו,0.376,1.0,21,7,42,1,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,12,חבור,0.376,1.0,21,7,42,1,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,13,␣אז,0.375,1.0,21,7,42,2,אזרחי | אז | אזור | אזעקת | אזרוח
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,14,ורה,0.372,1.0,21,10,42,5,"התחבורה | בשורה | התחבורה, | אמורה | בתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,15,ורה␣,0.37,1.0,21,10,42,5,התחבורה | בשורה | אמורה | בתחבורה | התעבורה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,16,התחבו,0.364,1.0,21,6,42,0,"התחבורה | התחבורה, | התחבורה. | והתחבורה"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,17,␣התחב,0.354,1.0,21,6,42,0,"התחבורה | התחבורה, | התחבורה."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,18,הפי,0.352,1.0,21,6,42,2,הפיתוח | הפינוי | הפיני. | הפיתרון | מהפיכה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,19,נות,0.351,1.0,21,13,42,14,הציונות | בהזדמנות | גנות | הזדמנות | ובנות
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,before,Bezazel Smotrich,20,␣יו,0.347,1.0,21,8,42,6,"יום | יו""ש | יו""ש. | יואל | יוכלו"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,1,פו␣,0.367,0.998,76,24,43,3,ושתפו | צפו | הצטרפו | שתפו | בסופו
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,2,:␣,0.343,0.996,76,24,43,3,צילום: | המאה: | 13: | : | אותך:
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,3,ל␣,0.309,1.0,76,69,43,30,על | של | כל | אבל | ישראל
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,4,לייב,0.296,0.772,76,12,43,0,לייב | ללייב | בלייב
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,5,לייב␣,0.296,0.772,76,12,43,0,לייב | ללייב | בלייב
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,6,כל,0.295,1.0,76,32,43,10,כל | בכל | לכל | הכל | כלכלי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,7,סק,0.292,0.976,76,15,43,3,העסקים | עסקים | לעסקים | ההעסקה | הסקטור
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,8,ו␣,0.288,1.0,76,62,43,29,אנחנו | או | לנו | ושתפו | צפו
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,9,ייב␣,0.286,0.976,76,15,43,3,לייב | ללייב | חייב | בלייב
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,10,קר,0.28,1.0,76,35,43,14,קראו | הבקר | היקר | קרוב | קריטי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,11,ליי,0.266,0.936,76,13,43,3,"לייב | ללייב | אליי | אליי, | בלייב"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,12,עסק,0.264,0.858,76,11,43,1,העסקים | עסקים | לעסקים | ההעסקה | העסק
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,13,מנ,0.26,1.0,76,27,43,9,מוזמנים | בהזדמנות | האמנתי | הזדמנות | מנת
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,14,כל␣,0.25,1.0,76,28,43,9,כל | בכל | לכל | הכל | מכל
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,15,אות,0.25,1.0,76,22,43,7,אותי | אותנו | אותם | אותו | אותי.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,16,עם,0.249,1.0,76,36,43,12,עם | -עם | בעם | העם | הפעם
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,17,..,0.235,0.994,76,17,43,4,"... | ..."" | [hashtag]... | ביחד... | בינתיים?..."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,18,שתפ,0.233,0.954,76,17,43,1,ושתפו | שתפו | ושתפו. | להשתפר. | משתפים
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,19,עם␣,0.233,1.0,76,34,43,12,עם | -עם | בעם | העם | הפעם
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Ayelet Shaked,20,שתפו,0.229,0.89,76,14,43,0,ושתפו | שתפו | ושתפו. | שתפו.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,1,תור,0.369,0.984,43,10,76,3,"תורה | תורה. | התורה | התורה, | התורני."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,2,.␣,0.364,1.0,43,41,76,61,ישראל. | אפשרי. | הזה. | השלטון. | >>>...
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,3,ן.,0.354,1.0,43,16,76,8,השלטון. | בניסיון. | בשומרון. | דופן. | הימין.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,4,ן.␣,0.354,1.0,43,16,76,8,השלטון. | בניסיון. | בשומרון. | דופן. | הימין.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,5,מש,0.353,1.0,43,26,76,25,ממש | ממשיכים | ממשלת | משרד | נמשיך
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,6,␣מד,0.341,0.998,43,13,76,6,מדינה | מדינת | מדהים | מדברים. | מדהים.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,7,␣תו,0.333,1.0,43,15,76,10,תודה | תורה | תוך | תוכניות | תומכי
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,8,ורה,0.331,1.0,43,17,76,9,"התחבורה | תורה | בתחבורה | בתחבורה, | תורה."
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,9,␣תור,0.299,0.904,43,7,76,2,"תורה | תורה. | תור | תורה, | תורים"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,10,ימ,0.298,1.0,43,24,76,19,בימים | הימים | השימוש | ימים | לימין
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,11,ו.␣,0.297,1.0,43,13,76,10,אותנו. | שלנו. | בואו. | בקרבנו. | ואנשיו.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,12,תו,0.293,1.0,43,20,76,23,תודה | תורה | בשיתוף | מתוך | תוך
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,13,␣‏,0.293,0.996,43,13,76,4,"‏""הסובלנות | ‏[politician] | ‏אז | ‏אני | ‏ביטול"
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,14,ל.,0.292,1.0,43,15,76,10,ישראל. | אויל. | בגדול. | בגליל. | הגליל.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,15,ו.,0.287,1.0,43,13,76,11,אותנו. | שלנו. | בואו. | בקרבנו. | ואנשיו.
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,16,␣הת,0.286,1.0,43,17,76,14,התחבורה | התנועה | התבטאתי | התגשמות | התורה
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,17,ום␣,0.285,1.0,43,20,76,15,יום | ביום | היום | תקום | בדרום
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,18,מד,0.279,1.0,43,17,76,17,במדינה | במדינת | מדינה | מדינת | למדינת
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,19,ינת␣,0.276,0.992,43,10,76,4,במדינת | מדינת | למדינת | מכינת | ‏מדינת
+Yamina re-formed,Ayelet Shaked - Bezazel Smotrich,after,Bezazel Smotrich,20,ם!␣,0.273,0.94,43,8,76,3,בשבילכם! | שלום! | ומכריעים! | כמוכם! | למענכם!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,1,:␣,0.511,1.0,38,19,37,3,(בתמונה: | צילום: | כאן: | [hashtag]: | אותי:
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,2,🇮🇱,0.488,1.0,38,13,37,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | דמה!🇮🇱❤️
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,3,ביטח,0.481,1.0,38,12,37,0,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,4,ביטחו,0.481,1.0,38,12,37,0,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,5,יטח,0.481,1.0,38,12,37,0,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,6,יטחו,0.481,1.0,38,12,37,0,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,7,יטחון,0.481,1.0,38,12,37,0,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,8,הב,0.46,1.0,38,18,37,7,הביטחון | הבוקר | אוהב | אהבת | אוהבים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,9,ביט,0.448,1.0,38,13,37,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,10,🇮🇱␣,0.442,0.996,38,10,37,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,11,🇱␣,0.442,0.996,38,10,37,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | הביטחון!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,12,טחון,0.438,1.0,38,12,37,2,הביטחון | ביטחון | בטחון | ביטחון. | הביטחון!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,13,טחון␣,0.436,0.998,38,11,37,0,הביטחון | ביטחון | בטחון | ולביטחון | לביטחון
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,14,ה״,0.434,1.0,38,11,37,0,"צה״ל | ארה״ב, | ארה״ב. | בצה״ל | בצה״ל!🇮🇱"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,15,טחו,0.43,1.0,38,12,37,3,הביטחון | ביטחון | בטחון | ביטחון. | הבטחונית
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,16,טח,0.429,1.0,38,13,37,4,הביטחון | ביטחון | בטחון | ביטחון. | בשטחי
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,17,חון␣,0.404,0.998,38,11,37,1,הביטחון | ביטחון | בטחון | ולביטחון | לביטחון
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,18,חון,0.398,1.0,38,12,37,3,הביטחון | ביטחון | בטחון | ביטחון. | הביטחון!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,19,!🇮,0.393,0.994,38,10,37,0,אמיתית!🇮🇱 | בצה״ל!🇮🇱 | דמה!🇮🇱❤️ | הביטחון!🇮🇱 | חזק!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Naftali Bennett,20,!🇮🇱,0.393,0.994,38,10,37,0,אמיתית!🇮🇱 | בצה״ל!🇮🇱 | דמה!🇮🇱❤️ | הביטחון!🇮🇱 | חזק!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,1,תלמ,0.409,0.998,37,9,38,0,"תלמיד | תלמידי | תלמידה | ""התלמוד | בתלמידים."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,2,כר,0.407,1.0,37,13,38,4,"באזכרתו | החנוכריסמס | הכרזת | והכרת | וזכרו,"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,3,עמ,0.379,1.0,37,12,38,1,לעמוד | עמנואל | במעמד | בפעמים | העמיד
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,4,תל,0.378,1.0,37,11,38,3,"תלמיד | תלמידי | תלמידה | ""התלמוד | באתלטיקה"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,5,ער,0.373,1.0,37,16,38,9,הנוער | הפערים | מערכת | נוער | בערבה
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,6,רכ,0.36,1.0,37,14,38,6,ברכות | מערכת | בדרכו. | במרכז | ברכבת
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,7,וך,0.357,1.0,37,14,38,3,בתוך | החינוך | תוך | חינוך | מתוך
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,8,וך␣,0.352,1.0,37,12,38,2,בתוך | החינוך | תוך | חינוך | מתוך
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,9,␣!,0.352,0.982,37,7,38,0,!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,10,␣!␣,0.352,0.982,37,7,38,0,!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,11,למיד,0.351,0.998,37,8,38,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,12,תלמי,0.351,0.998,37,8,38,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,13,תלמיד,0.351,0.998,37,8,38,0,תלמיד | תלמידי | תלמידה | בתלמידים. | התלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,14,תפ,0.349,1.0,37,12,38,2,התפעלתי | לתפקיד | משותפת | המשותפת | המשתתפים.
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,15,␣הת,0.328,1.0,37,17,38,9,התפעלתי | התרגשות | התבשרנו | התופעה | התורה
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,16,␣הח,0.326,1.0,37,13,38,6,החינוך | החגים | החדשה- | החדשה. | החזית
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,17,כו,0.321,1.0,37,22,38,14,כואב | ברכות | המשיכו | כוח | כולו
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,18,ירו,0.32,1.0,37,14,38,6,בבחירות | ירושלים | פירות | בירושלים. | במירוץ
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,19,תי␣,0.312,1.0,37,24,38,15,אותי | ביקרתי | התפעלתי | נכנסתי | פניתי
+Yamina re-formed,Naftali Bennett - Rafi Peretz,before,Rafi Peretz,20,␣ברכ,0.307,0.878,37,5,38,0,ברכות | ברכבת | ברכותי | ברכתי
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,1,!␣,0.504,1.0,99,44,34,6,אותנו! | שאלות! | [party]! | ב״ק! | הבית!
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,2,חמ,0.382,0.998,99,24,34,3,"חמאס | הלוחמים | לוחמים | במלחמה | חמאס,"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,3,␣שלנ,0.351,0.962,99,20,34,0,"שלנו. | שלנו | שלנו, | שלנו! | שלנו!🇮🇱❤"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,4,␣שלנו,0.351,0.962,99,20,34,0,"שלנו. | שלנו | שלנו, | שלנו! | שלנו!🇮🇱❤"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,5,שלנ,0.351,0.962,99,20,34,0,"שלנו. | שלנו | שלנו, | שלנו! | שלנו!🇮🇱❤"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,6,שלנו,0.351,0.962,99,20,34,0,"שלנו. | שלנו | שלנו, | שלנו! | שלנו!🇮🇱❤"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,7,ה״ל,0.332,0.964,99,17,34,1,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,8,צה״,0.332,0.964,99,17,34,1,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,9,צה״ל,0.332,0.964,99,17,34,1,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,10,״ל,0.321,1.0,99,30,34,5,צה״ל | צה״ל. | תא״ל | לצה״ל. | סא״ל
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,11,אני,0.321,1.0,99,34,34,6,אני | ואני | ‏אני | האיראני | שאני
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,12,␣צה״,0.321,0.846,99,14,34,0,"צה״ל | צה״ל. | צה״ל, | צה״ל:"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,13,␣צה״ל,0.321,0.846,99,14,34,0,"צה״ל | צה״ל. | צה״ל, | צה״ל:"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,14,␣״,0.313,0.998,99,24,34,2,״צהלי״ | ״אור | ״אני | ״אניני | ״גבר״?
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,15,0␣,0.305,0.98,99,22,34,1,"30 | 1000 | 20 | ל-1,000 | 10"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,16,אנ,0.303,1.0,99,51,34,14,אני | אנחנו | ואני | אנשים | ‏אני
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,17,אני␣,0.302,1.0,99,33,34,6,אני | ואני | ‏אני | האיראני | שאני
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,18,ה״,0.29,1.0,99,22,34,3,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,19,..␣,0.288,0.992,99,24,34,1,"... | (110)... | **... | [politician],... | אמא,..."
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Naftali Bennett,20,🇮🇱,0.288,0.966,99,22,34,1,🇮🇱 | [slogan]!🇮🇱 | אוסלו)🇮🇱 | איתכם!🇮🇱 | בכם!🇮🇱
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,1,רכ,0.474,1.0,34,17,99,9,"מערכת | במרכז | הצרכים | מרכז | ערכי,"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,2,כו,0.41,1.0,34,21,99,27,יכולים | כוח | כולם | כולנו | נכון
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,3,דים␣,0.389,1.0,34,16,99,5,תלמידים | הילדים | התלמידים | ילדים | העומדים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,4,למיד,0.385,1.0,34,13,99,2,תלמידים | תלמיד | התלמידים | ותלמידות | למידה
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,5,למי,0.383,1.0,34,15,99,6,תלמידים | תלמיד | התלמידים | ותלמידות | למיגור
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,6,עי,0.379,1.0,34,20,99,22,המקצועי | הפעילות | אמצעי | בעידן | בעיתות
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,7,חינ,0.373,1.0,34,13,99,7,"החינוך | החינוך, | החינוך. | חינוך | חינוכי"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,8,דים,0.371,1.0,34,16,99,8,תלמידים | הילדים | התלמידים | ילדים | העומדים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,9,תית,0.369,1.0,34,12,99,6,"הדתית | הדתית, | הדתית. | אמיתית | ואיכותית"
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,10,עים␣,0.368,1.0,34,8,99,5,האירועים | האמצעים | המגיעים | המגעים | ומסייעים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,11,יות,0.364,1.0,34,21,99,26,ביותר | יותר | להיות | ברשויות | ויותר
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,12,תלמ,0.364,1.0,34,13,99,2,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,13,תלמי,0.364,1.0,34,13,99,2,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,14,תלמיד,0.364,1.0,34,13,99,2,תלמידים | תלמיד | התלמידים | ותלמידות | לתלמידים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,15,קו,0.362,1.0,34,23,99,31,מקום | במקום | המקום | הקו | הקורה
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,16,תית␣,0.353,1.0,34,10,99,3,הדתית | אמיתית | ואיכותית | חברתית | מערכתית
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,17,תל,0.352,1.0,34,15,99,6,תלמידים | תלמיד | התלמידים | ותלמידות | להשתלב
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,18,עים,0.349,1.0,34,8,99,6,האירועים | האמצעים | המגיעים | המגעים | ומסייעים
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,19,בח,0.349,1.0,34,18,99,18,בחברה | בבחירות | בחברה. | בחיי | אבחון
+Yamina re-formed,Naftali Bennett - Rafi Peretz,after,Rafi Peretz,20,␣הצ,0.34,1.0,34,18,99,12,הציונות | הצרכים | הצבתי | הצהירו | הצוות
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,1,לב,0.501,1.0,21,10,38,5,"הלב | הלבן | ולבחור | לב | לב,"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,2,בור,0.462,1.0,21,13,38,6,"התחבורה | הציבור | הציבורית | הציבורית. | התחבורה,"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,3,הח,0.462,1.0,21,14,38,9,החלטה | החליט | בהחלט | בהחלטה | ההחלטות
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,4,␣לב,0.453,1.0,21,7,38,4,"לב | לב, | לבד. | לבחון | לבחירות"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,5,הפי,0.419,1.0,21,6,38,0,הפיתוח | הפינוי | הפיני. | הפיתרון | מהפיכה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,6,בורה,0.418,1.0,21,8,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | התעבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,7,בורה␣,0.408,1.0,21,8,38,0,התחבורה | בתחבורה | התעבורה | ובתחבורה | והתחבורה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,8,חבו,0.403,1.0,21,7,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,9,חבור,0.403,1.0,21,7,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,10,חבורה,0.403,1.0,21,7,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,11,תחבו,0.403,1.0,21,7,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,12,תחבור,0.403,1.0,21,7,38,0,"התחבורה | התחבורה, | בתחבורה | התחבורה. | ובתחבורה"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,13,תחב,0.397,1.0,21,8,38,1,"התחבורה | התחבורה, | בתחב""צ | בתחבורה | התחבורה."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,14,␣הצ,0.373,1.0,21,10,38,6,הציונות | הציבור | הציבורית | הציבורית. | הצבאי
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,15,␣הח,0.369,1.0,21,12,38,6,החלטה | החליט | החבדי | החברה | החדש
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,16,ירו,0.369,1.0,21,10,38,6,ירושלים | לירושלים. | בחירות | במהירות | בסירוב
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,17,התחב,0.361,1.0,21,7,38,0,"התחבורה | התחבורה, | התחבורה. | והתחבורה | להתחבר"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,18,עמ,0.353,1.0,21,8,38,1,מעמיק | העמיד | ועמדנו | ועמוס | לעמליה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,19,רוש,0.345,0.978,21,4,38,0,"ירושלים | לירושלים. | הדרושים | לירושלים | לירושלים,"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Bezazel Smotrich,20,ורה␣,0.344,1.0,21,10,38,5,התחבורה | בשורה | אמורה | בתחבורה | התעבורה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,1,טח,0.458,1.0,38,13,21,2,הביטחון | ביטחון | בטחון | ביטחון. | בשטחי
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,2,ביט,0.432,1.0,38,13,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,3,ביטח,0.425,1.0,38,12,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,4,ביטחו,0.425,1.0,38,12,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,5,יטח,0.425,1.0,38,12,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,6,יטחו,0.425,1.0,38,12,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,7,יטחון,0.425,1.0,38,12,21,1,הביטחון | ביטחון | ביטחון. | הביטחון! | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,8,🇮🇱,0.425,1.0,38,13,21,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | דמה!🇮🇱❤️
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,9,טחו,0.416,1.0,38,12,21,2,הביטחון | ביטחון | בטחון | ביטחון. | הבטחונית
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,10,טחון,0.4,1.0,38,12,21,2,הביטחון | ביטחון | בטחון | ביטחון. | הביטחון!
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,11,טחון␣,0.386,0.996,38,11,21,1,הביטחון | ביטחון | בטחון | ולביטחון | לביטחון
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,12,🇮🇱␣,0.382,0.992,38,10,21,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,13,🇱␣,0.382,0.992,38,10,21,0,🇮🇱 | אמיתית!🇮🇱 | בצה״ל!🇮🇱 | בשבילכם.🇮🇱 | הביטחון!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,14,..,0.36,1.0,38,12,21,3,... | **... | אבל—... | העולם.... | טיפלנו....
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,15,חמ,0.358,1.0,38,12,21,1,"במלחמת | חמאס, | לוחמי | לוחמים | ונלחמים"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,16,בלים,0.352,0.982,38,9,21,0,"מחבלים | מחבלים. | מחבלים, | המחבלים. | המחבלים.‬"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,17,יט,0.35,1.0,38,16,21,5,הביטחון | ביטחון | (קרדיט | ביטחון. | הביטחון!
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,18,לכ,0.344,1.0,38,16,21,4,לכל | לכם | כלכלית | לכם. | שלכם
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,19,␣ט,0.343,1.0,38,14,21,3,טוב. | טרור | טרור. | טובים!״ | טובת
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,before,Naftali Bennett,20,חון,0.343,1.0,38,12,21,3,הביטחון | ביטחון | בטחון | ביטחון. | הביטחון!
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,1,בור,0.349,1.0,43,15,99,8,"התחבורה | עבור | בתחבורה | בתחבורה, | הציבור"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,2,תור,0.346,0.988,43,10,99,3,"תורה | תורה. | התורה | התורה, | התורני."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,3,בת␣,0.346,1.0,43,16,99,12,שבת | הרכבת | השבת | ואהבת | חייבת
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,4,שב,0.328,1.0,43,24,99,37,ההתיישבות | שבת | בשבילכם! | בשבילכם. | המתיישבים
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,5,תח,0.324,1.0,43,18,99,11,"התחבורה | בתחבורה | בתחבורה, | *לכתחילה | בתחב""צ."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,6,ורה,0.307,1.0,43,17,99,13,"התחבורה | תורה | בתחבורה | בתחבורה, | תורה."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,7,␣ול,0.294,1.0,43,14,99,20,ולא | ולבתי | ולדאוג | ולהוכיח | ולהחשב
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,8,␣בש,0.29,1.0,43,16,99,13,בשבילכם! | בשבילכם. | בשטח | בשיתוף | בשאיפה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,9,␣תור,0.288,0.916,43,7,99,2,"תורה | תורה. | תור | תורה, | תורים"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,10,עבו,0.286,0.998,43,11,99,4,לעבוד | עבור | העבודות | עבודה | ועבודה.
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,11,␣תו,0.283,1.0,43,15,99,17,תודה | תורה | תוך | תוכניות | תומכי
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,12,בש,0.275,1.0,43,16,99,18,בשבילכם! | בשבילכם. | בשטח | בשיתוף | בשאיפה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,13,עי,0.268,1.0,43,17,99,22,"העיר | יודעים | בעינינו, | בשבעים | גרעין"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,14,דו,0.268,1.0,43,22,99,28,גדולה | גדולים | העבודות | מוסדות | אדומים
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,15,בת,0.267,1.0,43,20,99,27,"שבת | בתחבורה | בתחבורה, | בתל | הרכבת"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,16,ת.␣,0.267,1.0,43,18,99,23,הבחירות. | הדתית. | הציבורית. | אחרת. | באמת.
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,17,שי,0.265,1.0,43,27,99,46,ממשיכים | נמשיך | אנשים | בשיתוף | השימוש
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,18,וד␣,0.265,0.998,43,13,99,10,עוד | לעבוד | בעוד | ועוד | יהוד
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,19,דות␣,0.262,0.99,43,11,99,4,העבודות | מוסדות | אחדות | העובדות | נקודות
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Bezazel Smotrich,20,עבוד,0.261,0.996,43,10,99,2,לעבוד | העבודות | עבודה | ועבודה. | עבודתם
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,1,״ל,0.493,0.994,99,30,43,0,צה״ל | צה״ל. | תא״ל | לצה״ל. | סא״ל
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,2,ה״,0.407,0.962,99,22,43,0,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,3,י␣,0.364,1.0,99,80,43,30,אני | לי | ואני | כדי | לפני
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,4,ה״ל,0.359,0.848,99,17,43,0,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,5,צה״,0.359,0.848,99,17,43,0,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,6,צה״ל,0.359,0.848,99,17,43,0,"צה״ל | צה״ל. | לצה״ל. | בצה״ל, | בצה״ל."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,7,צה,0.351,0.994,99,28,43,4,"צה״ל | צה״ל. | לצה״ל. | ״צהלי״ | בצה""ל,"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,8,שר␣,0.319,1.0,99,36,43,6,שר | אשר | כאשר | כשר | לאפשר
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,9,␣״,0.309,0.954,99,24,43,1,״צהלי״ | ״אור | ״אני | ״אניני | ״גבר״?
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,10,🇮🇱,0.306,0.914,99,22,43,0,🇮🇱 | [slogan]!🇮🇱 | אוסלו)🇮🇱 | איתכם!🇮🇱 | בכם!🇮🇱
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,11,..,0.305,1.0,99,25,43,4,"... | (110)... | **... | [politician],... | אמא,..."
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,12,ל␣,0.303,1.0,99,83,43,30,של | על | ישראל | כל | צה״ל
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,13,״ל␣,0.301,0.802,99,16,43,0,צה״ל | תא״ל | סא״ל | לצה״ל | סג״ל
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,14,␣צה,0.296,0.788,99,14,43,0,"צה״ל | צה״ל. | צה״ל, | צה״ל:"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,15,␣צה״,0.296,0.788,99,14,43,0,"צה״ל | צה״ל. | צה״ל, | צה״ל:"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,16,␣צה״ל,0.296,0.788,99,14,43,0,"צה״ל | צה״ל. | צה״ל, | צה״ל:"
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,17,:␣,0.294,0.984,99,27,43,3,[party]: | [politician]: | (גרפיקה: | 2020: | אחרון:
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,18,כל,0.294,1.0,99,39,43,10,כל | וכל | בכלל | כל-כך | כלכלה
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,19,מנ,0.285,1.0,99,37,43,9,מוזמנים | מנהרות | אמנם | המנע | התמנון
+Yamina re-formed,Bezazel Smotrich - Naftali Bennett,after,Naftali Bennett,20,פג,0.273,0.932,99,20,43,1,פגשתי | לפגוע | לפגישה | נפגשתי | במפגש

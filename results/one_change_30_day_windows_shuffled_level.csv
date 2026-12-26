@@ -1,0 +1,414 @@
+check,setting,main_run_value,check_value,pair,window,start,end,size,accuracy,auc,samples,tolerance,departs
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-01-25,2019-02-21,25,0.5026,0.4987999999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5114,0.51576,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.505,0.51008,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.5032,0.50784,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.501,0.50336,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.48639999999999994,0.4932000000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.49640000000000006,0.49656,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.5036,0.5036800000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.48899999999999993,0.4828,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.49119999999999997,0.48991999999999997,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Ayelet Shaked,before,2019-01-25,2019-02-21,25,0.489,0.49128,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5062000000000001,0.51008,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.48940000000000006,0.49096000000000006,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5109999999999999,0.50648,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.49099999999999994,0.4936,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5082,0.514,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Ayelet Shaked,before,2019-01-25,2019-02-21,25,0.5027999999999999,0.50784,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.504,0.5058399999999998,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.5186,0.522,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.49199999999999994,0.49024,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.49479999999999996,0.49368,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.48479999999999995,0.47872,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.4998,0.50944,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Avigdor Liberman,before,2019-01-25,2019-02-21,25,0.5064000000000001,0.50496,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.49560000000000004,0.49591999999999997,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.5062,0.5064,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.4904,0.48544000000000004,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.507,0.51224,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.4968,0.49672,100,0.05,False
+30-day windows,window_days,45,30,Orly Levy-Abkasis - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.49199999999999994,0.4824000000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.49119999999999997,0.48751999999999995,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.506,0.50704,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.49639999999999995,0.49168,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.5064,0.5099199999999999,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.4854000000000001,0.47863999999999995,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.4935999999999999,0.49776000000000004,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benny Gantz,before,2019-01-25,2019-02-21,25,0.5098,0.5043200000000001,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5114,0.5106400000000001,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-21,25,0.5172000000000001,0.51968,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5036,0.5032,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Yair Lapid,before,2019-01-25,2019-02-21,25,0.49920000000000003,0.50688,100,0.05,False
+30-day windows,window_days,45,30,Tamar Zandberg - Yair Lapid,before,2019-01-25,2019-02-21,25,0.4926,0.48783999999999994,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5042,0.50704,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-21,25,0.5042,0.5052,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-01-22,2019-02-21,25,0.498,0.50024,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.501,0.50592,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,before,2019-01-22,2019-02-21,25,0.49740000000000006,0.5003200000000001,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benjamin Netanyahu,before,2019-01-22,2019-02-21,25,0.49860000000000004,0.50032,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5034000000000001,0.514,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe kahalon,before,2019-01-22,2019-02-21,25,0.5092,0.50168,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-22,2019-02-21,25,0.49879999999999997,0.49559999999999993,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-22,2019-02-21,25,0.5062000000000001,0.5076799999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.5028,0.49511999999999995,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.5058,0.51088,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Ayelet Shaked,before,2019-01-22,2019-02-21,25,0.48479999999999995,0.49496,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5029999999999999,0.49848000000000003,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.504,0.5060800000000001,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.5002,0.5044,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe kahalon,before,2019-01-22,2019-02-21,25,0.5037999999999999,0.50032,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.5024000000000001,0.50456,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Ayelet Shaked,before,2019-01-22,2019-02-21,25,0.4989999999999999,0.49519999999999986,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.49560000000000004,0.49856,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe Feiglin,before,2019-01-22,2019-02-21,25,0.5162,0.5283200000000001,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.5065999999999999,0.50368,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.5005999999999999,0.49815999999999994,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5042,0.5052,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe kahalon,before,2019-01-22,2019-02-21,25,0.4964,0.4976000000000001,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Avigdor Liberman,before,2019-01-22,2019-02-21,25,0.5045999999999999,0.5116799999999999,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Feiglin,before,2019-01-22,2019-02-21,25,0.4926,0.4865600000000001,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.5084,0.51264,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5059999999999999,0.5023200000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5034,0.50256,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5088,0.51608,100,0.05,False
+30-day windows,window_days,45,30,Orly Levy-Abkasis - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.49920000000000003,0.49912000000000006,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe kahalon,before,2019-01-22,2019-02-21,25,0.4918,0.48912000000000005,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Moshe kahalon,before,2019-01-22,2019-02-21,25,0.5133999999999999,0.5138400000000001,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.511,0.5152800000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Feiglin,before,2019-01-22,2019-02-21,25,0.4793999999999999,0.47336,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.5024000000000001,0.49351999999999996,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-22,2019-02-21,25,0.49599999999999994,0.49855999999999995,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benny Gantz,before,2019-01-22,2019-02-21,25,0.5118,0.5115999999999999,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.4988,0.4936,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-22,2019-02-21,25,0.4942,0.48544,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Tamar Zandberg,before,2019-01-22,2019-02-21,25,0.5047999999999999,0.5008,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Yair Lapid,before,2019-01-22,2019-02-21,25,0.49,0.49015999999999993,100,0.05,False
+30-day windows,window_days,45,30,Tamar Zandberg - Yair Lapid,before,2019-01-22,2019-02-21,25,0.5064000000000001,0.50264,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,before,2019-01-22,2019-02-21,25,0.4993999999999999,0.49584000000000006,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-22,2019-02-21,25,0.4832,0.47159999999999996,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Bezazel Smotrich,before,2019-06-29,2019-07-29,18,0.5037857142857143,0.5200833333333335,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-06-29,2019-07-29,18,0.49585714285714283,0.4980416666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-06-29,2019-07-29,18,0.4797857142857142,0.4931250000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,18,0.49760714285714286,0.51025,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-29,2019-07-29,18,0.49057142857142866,0.503625,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-06-29,2019-07-29,18,0.4931428571428571,0.49645833333333333,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-06-29,2019-07-29,18,0.47910714285714284,0.48458333333333337,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,18,0.48557142857142854,0.5045000000000001,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,before,2019-06-29,2019-07-29,18,0.49982142857142864,0.5114583333333333,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,before,2019-06-29,2019-07-29,18,0.5002142857142856,0.4925416666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Bezazel Smotrich,before,2019-06-29,2019-07-29,18,0.48342857142857143,0.49125,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-06-29,2019-07-29,18,0.49582142857142847,0.5146666666666667,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,18,0.5029642857142858,0.5191250000000001,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-29,2019-07-29,18,0.47903571428571434,0.4865416666666666,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,before,2019-06-29,2019-07-29,18,0.4997857142857143,0.5089583333333333,100,0.05,False
+30-day windows,window_days,45,30,Bezazel Smotrich - Naftali Bennett,before,2019-06-29,2019-07-29,25,0.4919999999999999,0.49872,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-06-29,2019-07-29,25,0.47979999999999995,0.47592000000000007,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-06-29,2019-07-29,25,0.501,0.50088,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,25,0.5042000000000001,0.5124000000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-29,2019-07-29,25,0.49800000000000005,0.49384,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-06-29,2019-07-29,25,0.5009999999999999,0.49984,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-06-29,2019-07-29,25,0.5159999999999999,0.52512,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,25,0.4961999999999999,0.48704000000000003,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,before,2019-06-29,2019-07-29,25,0.5067999999999999,0.51384,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Bezazel Smotrich,before,2019-06-29,2019-07-29,25,0.4886,0.48976,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-06-29,2019-07-29,25,0.5104,0.5231999999999999,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-29,2019-07-29,25,0.4885999999999999,0.48536,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-29,2019-07-29,25,0.4902,0.48375999999999997,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Nitzan Horowitz,before,2019-12-14,2020-01-13,17,0.47509523809523807,0.4828888888888889,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-12-14,2020-01-13,17,0.49847619047619046,0.49516666666666664,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-12-14,2020-01-13,17,0.5188095238095238,0.5257777777777778,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.4777142857142857,0.4787222222222221,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,before,2019-12-14,2020-01-13,17,0.5077142857142857,0.5118333333333333,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,before,2019-12-14,2020-01-13,17,0.49923809523809526,0.5015,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.5075238095238095,0.5212777777777778,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-14,2020-01-13,17,0.4881904761904763,0.49472222222222223,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,before,2019-12-14,2020-01-13,17,0.46919047619047616,0.4732777777777777,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-12-14,2020-01-13,17,0.5046190476190475,0.5177222222222222,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-12-14,2020-01-13,17,0.48157142857142854,0.49277777777777787,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.5062380952380952,0.5281666666666667,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Benny Gantz,before,2019-12-14,2020-01-13,17,0.5052380952380952,0.5116666666666667,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Yair Lapid,before,2019-12-14,2020-01-13,17,0.49838095238095237,0.5217222222222222,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.4944761904761905,0.5155,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Avigdor Liberman,before,2019-12-14,2020-01-13,17,0.47804761904761894,0.493611111111111,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,before,2019-12-14,2020-01-13,17,0.45976190476190476,0.4629444444444444,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,before,2019-12-14,2020-01-13,17,0.4941428571428571,0.5001111111111112,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.48019047619047617,0.4894444444444445,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,before,2019-12-14,2020-01-13,17,0.47080952380952373,0.48227777777777786,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,before,2019-12-14,2020-01-13,17,0.4911904761904761,0.49177777777777776,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,before,2019-12-14,2020-01-13,17,0.49980952380952376,0.5109444444444444,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-12-14,2020-01-13,17,0.4981904761904761,0.5083333333333333,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,before,2019-12-14,2020-01-13,17,0.4885714285714285,0.4993888888888889,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,before,2019-12-14,2020-01-13,17,0.5003333333333333,0.5117777777777778,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-12-14,2020-01-13,17,0.4903333333333333,0.4983888888888889,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,17,0.4817142857142857,0.4958888888888889,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-14,2020-01-13,17,0.5046666666666667,0.5181666666666667,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Itzik Shmuli,before,2019-12-14,2020-01-13,17,0.4996666666666667,0.5138888888888888,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.49495238095238103,0.5081111111111112,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-12-14,2020-01-13,16,0.4984761904761904,0.4886666666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-12-14,2020-01-13,16,0.48066666666666663,0.48111111111111116,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.4886190476190477,0.4793333333333333,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,before,2019-12-14,2020-01-13,16,0.4836666666666667,0.48999999999999994,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,before,2019-12-14,2020-01-13,16,0.4927619047619048,0.5068888888888889,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.5006666666666666,0.5122222222222222,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-14,2020-01-13,16,0.5039047619047619,0.5109444444444444,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,before,2019-12-14,2020-01-13,16,0.4864761904761905,0.4884444444444444,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-12-14,2020-01-13,16,0.487047619047619,0.49383333333333335,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-12-14,2020-01-13,16,0.4932857142857142,0.49816666666666665,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.4876190476190476,0.49149999999999994,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Benny Gantz,before,2019-12-14,2020-01-13,16,0.503142857142857,0.5081666666666668,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Yair Lapid,before,2019-12-14,2020-01-13,16,0.4932380952380953,0.4901666666666666,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.48447619047619056,0.48266666666666663,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Avigdor Liberman,before,2019-12-14,2020-01-13,16,0.48599999999999993,0.4932222222222222,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.49923809523809526,0.5023333333333332,100,0.05,False
+30-day windows,window_days,45,30,Orly Levy-Abkasis - Yair Lapid,before,2019-12-14,2020-01-13,16,0.5042857142857141,0.5107777777777778,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.48504761904761906,0.48011111111111116,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.48290476190476184,0.49177777777777776,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,before,2019-12-14,2020-01-13,16,0.4797142857142857,0.48627777777777775,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,before,2019-12-14,2020-01-13,16,0.48842857142857143,0.48166666666666663,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.49638095238095237,0.5008333333333332,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,before,2019-12-14,2020-01-13,16,0.4893333333333333,0.4847222222222223,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,before,2019-12-14,2020-01-13,16,0.492047619047619,0.5006111111111111,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,before,2019-12-14,2020-01-13,16,0.4872380952380952,0.4720555555555555,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-12-14,2020-01-13,16,0.4975238095238095,0.508,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,before,2019-12-14,2020-01-13,16,0.5114761904761906,0.5180555555555556,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,before,2019-12-14,2020-01-13,16,0.5041904761904763,0.5044999999999998,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-12-14,2020-01-13,16,0.47885714285714287,0.4749444444444444,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,16,0.4845714285714285,0.4902222222222223,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-14,2020-01-13,16,0.4917619047619048,0.4968333333333333,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.47852380952380946,0.47927777777777775,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Itzik Shmuli,before,2019-12-14,2020-01-13,16,0.49761904761904746,0.5115,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Orly Levy-Abkasis,before,2019-12-14,2020-01-13,16,0.4868095238095239,0.49538888888888893,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Nitzan Horowitz,before,2019-12-14,2020-01-13,22,0.500861111111111,0.5074749999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-12-14,2020-01-13,22,0.4865555555555555,0.4864,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-12-14,2020-01-13,22,0.49199999999999994,0.497775,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,22,0.48463888888888895,0.49169999999999997,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,before,2019-12-14,2020-01-13,22,0.49133333333333323,0.49650000000000005,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,before,2019-12-14,2020-01-13,22,0.4786944444444443,0.479325,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,22,0.5030833333333333,0.5091,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-14,2020-01-13,22,0.5084722222222222,0.5163,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,before,2019-12-14,2020-01-13,22,0.50075,0.517875,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-12-14,2020-01-13,22,0.4955555555555556,0.504425,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-12-14,2020-01-13,22,0.4840833333333333,0.4909999999999999,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,22,0.4791944444444444,0.48255000000000003,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,before,2019-12-14,2020-01-13,22,0.4983888888888889,0.5036,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,before,2019-12-14,2020-01-13,22,0.4763611111111111,0.47229999999999994,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,22,0.5084722222222221,0.5091249999999998,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,before,2019-12-14,2020-01-13,22,0.4860555555555555,0.48109999999999997,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,before,2019-12-14,2020-01-13,22,0.49133333333333334,0.4862250000000001,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,before,2019-12-14,2020-01-13,22,0.479861111111111,0.48815000000000003,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-12-14,2020-01-13,22,0.4875833333333333,0.49412500000000004,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,before,2019-12-14,2020-01-13,22,0.47222222222222215,0.47235,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,before,2019-12-14,2020-01-13,22,0.4980555555555555,0.5167249999999999,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-12-14,2020-01-13,22,0.4940833333333333,0.49435,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-14,2020-01-13,22,0.4922222222222222,0.49407500000000004,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-14,2020-01-13,22,0.48058333333333336,0.47679999999999995,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Rafi Peretz,before,2019-12-16,2020-01-15,19,0.4965357142857143,0.49349999999999994,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,before,2019-12-16,2020-01-15,19,0.4965357142857143,0.5038333333333334,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,before,2019-12-16,2020-01-15,19,0.5,0.5006249999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-16,2020-01-15,19,0.5024285714285713,0.5095416666666667,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,before,2019-12-16,2020-01-15,19,0.5186428571428572,0.5224583333333334,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,before,2019-12-16,2020-01-15,19,0.4998571428571429,0.5022916666666667,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-16,2020-01-15,19,0.4923571428571428,0.5025,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-16,2020-01-15,19,0.4988571428571427,0.5116666666666667,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,before,2019-12-16,2020-01-15,19,0.49789285714285714,0.4962500000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,before,2019-12-16,2020-01-15,19,0.5087142857142857,0.5107916666666668,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,before,2019-12-16,2020-01-15,19,0.5070357142857143,0.5188333333333334,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-16,2020-01-15,19,0.5062142857142856,0.5137916666666666,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,before,2019-12-16,2020-01-15,19,0.48789285714285713,0.5051666666666667,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Miri Regev,before,2019-12-16,2020-01-15,19,0.4885,0.4955,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,before,2019-12-16,2020-01-15,19,0.4938571428571429,0.5033333333333333,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Naftali Bennett,before,2019-12-16,2020-01-15,19,0.48453571428571435,0.48304166666666665,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Rafi Peretz,before,2019-12-16,2020-01-15,19,0.48878571428571427,0.4885,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Rafi Peretz,before,2019-12-16,2020-01-15,19,0.5077142857142857,0.5075833333333334,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,before,2019-12-16,2020-01-15,19,0.5003571428571428,0.5055000000000001,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,before,2019-12-16,2020-01-15,19,0.5085714285714285,0.5030833333333333,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-16,2020-01-15,19,0.5026071428571428,0.5089166666666667,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-16,2020-01-15,19,0.47732142857142856,0.48304166666666665,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,before,2019-12-16,2020-01-15,19,0.4955357142857143,0.4947083333333333,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Rafi Peretz,before,2019-12-16,2020-01-15,19,0.4916428571428571,0.4974166666666666,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2019-02-21,2019-03-23,25,0.4905999999999999,0.48336,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.4918,0.49624,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,after,2019-02-21,2019-03-23,25,0.5048,0.50872,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benjamin Netanyahu,after,2019-02-21,2019-03-23,25,0.49180000000000007,0.4859199999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.504,0.5063200000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe kahalon,after,2019-02-21,2019-03-23,25,0.49859999999999993,0.4988,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2019-02-21,2019-03-23,25,0.51,0.5128800000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Feiglin,after,2019-02-21,2019-03-23,25,0.502,0.51288,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.5049999999999999,0.50928,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.4909999999999999,0.48647999999999997,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Ayelet Shaked,after,2019-02-21,2019-03-23,25,0.502,0.5,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.49979999999999997,0.50568,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.49139999999999995,0.4942399999999999,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.5107999999999999,0.5148800000000001,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe kahalon,after,2019-02-21,2019-03-23,25,0.4922000000000001,0.49272,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.48200000000000004,0.48384000000000005,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Ayelet Shaked,after,2019-02-21,2019-03-23,25,0.5115999999999999,0.52016,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.5032000000000001,0.5036,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Moshe Feiglin,after,2019-02-21,2019-03-23,25,0.5085999999999999,0.5233599999999999,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.5035999999999999,0.51448,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.5024000000000001,0.49632000000000004,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.503,0.5067999999999999,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe kahalon,after,2019-02-21,2019-03-23,25,0.48719999999999997,0.48040000000000016,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Avigdor Liberman,after,2019-02-21,2019-03-23,25,0.48580000000000007,0.48272,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Feiglin,after,2019-02-21,2019-03-23,25,0.5193999999999999,0.5188,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.5077999999999999,0.51336,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.4987999999999999,0.4988,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.48739999999999994,0.4882400000000001,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.49579999999999996,0.4943200000000001,100,0.05,False
+30-day windows,window_days,45,30,Orly Levy-Abkasis - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.5076,0.50216,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe kahalon,after,2019-02-21,2019-03-23,25,0.4938,0.49408,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Moshe kahalon,after,2019-02-21,2019-03-23,25,0.5034,0.5041599999999999,100,0.05,False
+30-day windows,window_days,45,30,Moshe kahalon - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.48379999999999995,0.4856,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Feiglin,after,2019-02-21,2019-03-23,25,0.4981999999999999,0.49456000000000006,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.4932000000000001,0.5012000000000001,100,0.05,False
+30-day windows,window_days,45,30,Moshe Feiglin - Orly Levy-Abkasis,after,2019-02-21,2019-03-23,25,0.4986,0.5058399999999998,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Benny Gantz,after,2019-02-21,2019-03-23,25,0.502,0.49535999999999997,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.4914,0.49360000000000015,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Moshe Bogie Ya'alon,after,2019-02-21,2019-03-23,25,0.5022,0.5013599999999999,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Tamar Zandberg,after,2019-02-21,2019-03-23,25,0.5037999999999999,0.50296,100,0.05,False
+30-day windows,window_days,45,30,Avi Gabbay - Yair Lapid,after,2019-02-21,2019-03-23,25,0.4878,0.4783200000000001,100,0.05,False
+30-day windows,window_days,45,30,Tamar Zandberg - Yair Lapid,after,2019-02-21,2019-03-23,25,0.49620000000000003,0.5038400000000001,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,after,2019-02-21,2019-03-23,25,0.5054000000000001,0.51304,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2019-02-21,2019-03-23,25,0.48800000000000004,0.49088,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2019-02-21,2019-03-23,25,0.48940000000000006,0.48480000000000006,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Bezazel Smotrich,after,2019-07-29,2019-08-28,18,0.49221428571428566,0.4936666666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2019-07-29,2019-08-28,18,0.45574999999999993,0.45312499999999994,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2019-07-29,2019-08-28,18,0.4827857142857143,0.4911249999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,18,0.4842857142857142,0.48833333333333334,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2019-07-29,2019-08-28,18,0.4918571428571428,0.5079166666666667,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2019-07-29,2019-08-28,18,0.4727857142857143,0.4690833333333333,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2019-07-29,2019-08-28,18,0.4994642857142857,0.5015416666666668,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,18,0.4851428571428572,0.49325,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,after,2019-07-29,2019-08-28,18,0.50175,0.5075416666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,after,2019-07-29,2019-08-28,18,0.5047857142857142,0.5081666666666667,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Bezazel Smotrich,after,2019-07-29,2019-08-28,18,0.4827499999999999,0.48337500000000005,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2019-07-29,2019-08-28,18,0.48703571428571424,0.4975,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,18,0.47457142857142853,0.4825,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2019-07-29,2019-08-28,18,0.49074999999999996,0.49291666666666667,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,after,2019-07-29,2019-08-28,18,0.49824999999999997,0.505125,100,0.05,False
+30-day windows,window_days,45,30,Bezazel Smotrich - Naftali Bennett,after,2019-07-29,2019-08-28,25,0.49499999999999994,0.4800000000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2019-07-29,2019-08-28,25,0.48260000000000003,0.48112,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2019-07-29,2019-08-28,25,0.5082,0.50944,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,25,0.5064,0.5115200000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2019-07-29,2019-08-28,25,0.5064,0.50152,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2019-07-29,2019-08-28,25,0.4904,0.49128,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2019-07-29,2019-08-28,25,0.5084000000000001,0.5081600000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,25,0.5017999999999999,0.49920000000000003,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,after,2019-07-29,2019-08-28,25,0.4972,0.49112,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Bezazel Smotrich,after,2019-07-29,2019-08-28,25,0.5078,0.51144,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2019-07-29,2019-08-28,25,0.49200000000000005,0.48527999999999993,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2019-07-29,2019-08-28,25,0.491,0.48696,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2019-07-29,2019-08-28,25,0.49699999999999994,0.49216,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Nitzan Horowitz,after,2020-01-13,2020-02-12,17,0.48909523809523797,0.5025,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-12,17,0.5025714285714284,0.512388888888889,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-12,17,0.4817142857142857,0.4845555555555556,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.49300000000000005,0.49166666666666664,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-12,17,0.5007142857142857,0.5178333333333334,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-12,17,0.4952380952380952,0.5065000000000001,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.496047619047619,0.4997777777777779,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-12,17,0.49399999999999994,0.4987777777777777,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-12,17,0.48966666666666664,0.5017777777777777,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-12,17,0.49923809523809526,0.5040555555555555,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-12,17,0.47723809523809535,0.4806666666666668,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.48471428571428565,0.5021111111111111,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Benny Gantz,after,2020-01-13,2020-02-12,17,0.4894285714285715,0.5086111111111111,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Yair Lapid,after,2020-01-13,2020-02-12,17,0.5051904761904761,0.5185,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.48914285714285716,0.49972222222222223,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Avigdor Liberman,after,2020-01-13,2020-02-12,17,0.48961904761904756,0.498,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-12,17,0.4944285714285715,0.4953333333333333,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-12,17,0.49123809523809536,0.5041111111111112,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.4871428571428571,0.5060555555555556,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-12,17,0.48628571428571427,0.4968333333333333,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-12,17,0.4874761904761904,0.481388888888889,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-12,17,0.4901428571428571,0.5033888888888889,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-12,17,0.49114285714285705,0.4996111111111112,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-12,17,0.4944761904761904,0.5015555555555556,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-12,17,0.49247619047619046,0.4953333333333334,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-12,17,0.49161904761904757,0.5118333333333333,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,17,0.4896666666666667,0.49122222222222234,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-12,17,0.5009999999999999,0.5080555555555555,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Itzik Shmuli,after,2020-01-13,2020-02-12,17,0.5020476190476191,0.5274444444444444,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.48304761904761906,0.4867777777777777,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-12,16,0.4985238095238095,0.4913888888888889,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-12,16,0.5119523809523808,0.5093333333333332,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.49642857142857144,0.5069444444444444,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-12,16,0.477904761904762,0.47988888888888886,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-12,16,0.4714285714285715,0.4736111111111111,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.4855238095238096,0.4895555555555556,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-12,16,0.48404761904761906,0.4750555555555555,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-12,16,0.4843809523809524,0.4741666666666666,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-12,16,0.49114285714285705,0.5002222222222221,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-12,16,0.48757142857142854,0.4862222222222222,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.49461904761904757,0.5042777777777778,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Benny Gantz,after,2020-01-13,2020-02-12,16,0.49780952380952376,0.5037777777777778,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Yair Lapid,after,2020-01-13,2020-02-12,16,0.48971428571428566,0.5058888888888888,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.5158095238095238,0.5337777777777778,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Avigdor Liberman,after,2020-01-13,2020-02-12,16,0.5196190476190475,0.5321666666666666,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.4870952380952381,0.48349999999999993,100,0.05,False
+30-day windows,window_days,45,30,Orly Levy-Abkasis - Yair Lapid,after,2020-01-13,2020-02-12,16,0.4868571428571428,0.4855555555555554,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.5041428571428572,0.5162222222222222,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.48642857142857143,0.4994444444444444,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-12,16,0.5067142857142857,0.5144444444444444,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-12,16,0.5092380952380952,0.5252777777777777,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.48509523809523813,0.48883333333333323,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-12,16,0.5040952380952382,0.5110555555555556,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-12,16,0.5197619047619049,0.5212222222222223,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-12,16,0.5049047619047619,0.5146666666666666,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-12,16,0.49842857142857133,0.5038333333333334,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-12,16,0.4982380952380952,0.49655555555555553,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-12,16,0.4883809523809524,0.4827777777777777,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-12,16,0.49614285714285716,0.5008888888888888,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,16,0.5034761904761903,0.5004444444444445,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-12,16,0.5065238095238095,0.5138888888888888,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.4795238095238096,0.4877222222222223,100,0.05,False
+30-day windows,window_days,45,30,Amir Peretz - Itzik Shmuli,after,2020-01-13,2020-02-12,16,0.5006666666666668,0.5176111111111111,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Orly Levy-Abkasis,after,2020-01-13,2020-02-12,16,0.48652380952380947,0.49355555555555564,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Nitzan Horowitz,after,2020-01-13,2020-02-12,22,0.4836666666666666,0.49087500000000006,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-12,22,0.5046666666666667,0.5073249999999999,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-12,22,0.49125000000000013,0.48790000000000006,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,22,0.5031666666666667,0.502625,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-12,22,0.4973611111111111,0.5106499999999999,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-12,22,0.5102777777777778,0.5187499999999999,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,22,0.5019444444444444,0.50715,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-12,22,0.4872222222222223,0.4865250000000001,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-12,22,0.5024722222222222,0.513525,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-12,22,0.48974999999999996,0.50005,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-12,22,0.4883333333333333,0.48137499999999994,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,22,0.5020277777777777,0.5065500000000001,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-12,22,0.5039444444444444,0.5091750000000002,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-12,22,0.4812777777777778,0.49257499999999993,100,0.05,False
+30-day windows,window_days,45,30,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,22,0.5210277777777776,0.528275,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-12,22,0.5121666666666668,0.51225,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-12,22,0.47797222222222224,0.48387500000000006,100,0.05,False
+30-day windows,window_days,45,30,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-12,22,0.4873888888888888,0.47464999999999996,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-12,22,0.5074722222222223,0.50935,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-12,22,0.5135555555555557,0.5281250000000001,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-12,22,0.4958055555555555,0.504375,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-12,22,0.4883611111111111,0.495825,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-12,22,0.5002499999999999,0.5084,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-12,22,0.4806944444444444,0.49035000000000006,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Rafi Peretz,after,2020-01-15,2020-02-14,19,0.4792142857142856,0.47404166666666664,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Benny Gantz,after,2020-01-15,2020-02-14,19,0.49614285714285716,0.4919583333333333,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Yair Lapid,after,2020-01-15,2020-02-14,19,0.5140357142857143,0.53275,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-14,19,0.48592857142857143,0.4841249999999999,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Miri Regev,after,2020-01-15,2020-02-14,19,0.4817142857142857,0.490125,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Yair Lapid,after,2020-01-15,2020-02-14,19,0.49292857142857144,0.49616666666666664,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-14,19,0.49471428571428566,0.4927916666666667,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-15,2020-02-14,19,0.4893214285714285,0.4957083333333333,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Miri Regev,after,2020-01-15,2020-02-14,19,0.49228571428571427,0.49237499999999995,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Benny Gantz,after,2020-01-15,2020-02-14,19,0.5076428571428571,0.5069166666666666,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Yair Lapid,after,2020-01-15,2020-02-14,19,0.5029642857142856,0.5107499999999999,100,0.05,False
+30-day windows,window_days,45,30,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-14,19,0.4917142857142857,0.501125,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Benjamin Netanyahu,after,2020-01-15,2020-02-14,19,0.49878571428571417,0.49608333333333327,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Miri Regev,after,2020-01-15,2020-02-14,19,0.4795357142857143,0.47991666666666666,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Naftali Bennett,after,2020-01-15,2020-02-14,19,0.5045,0.49787499999999996,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Naftali Bennett,after,2020-01-15,2020-02-14,19,0.49357142857142855,0.49804166666666666,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Rafi Peretz,after,2020-01-15,2020-02-14,19,0.5226785714285714,0.5371666666666667,100,0.05,False
+30-day windows,window_days,45,30,Miri Regev - Rafi Peretz,after,2020-01-15,2020-02-14,19,0.4909999999999999,0.4804583333333333,100,0.05,False
+30-day windows,window_days,45,30,Benjamin Netanyahu - Miri Regev,after,2020-01-15,2020-02-14,19,0.5077857142857143,0.5048333333333335,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Yair Lapid,after,2020-01-15,2020-02-14,19,0.5058571428571428,0.523,100,0.05,False
+30-day windows,window_days,45,30,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-14,19,0.5032857142857142,0.5040416666666667,100,0.05,False
+30-day windows,window_days,45,30,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-15,2020-02-14,19,0.49564285714285705,0.5011249999999999,100,0.05,False
+30-day windows,window_days,45,30,Ayelet Shaked - Naftali Bennett,after,2020-01-15,2020-02-14,19,0.49264285714285705,0.4957083333333334,100,0.05,False
+30-day windows,window_days,45,30,Naftali Bennett - Rafi Peretz,after,2020-01-15,2020-02-14,19,0.5036071428571428,0.5007916666666667,100,0.05,False

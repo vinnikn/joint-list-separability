@@ -1,0 +1,25 @@
+case,joint_list,re_alliance,pair,testable,version,overlap_before,overlap_after,change,comparison_low,comparison_high,comparison_pairs,place
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Labor-Gesher-Meretz,False,Amir Peretz - Nitzan Horowitz,True,all accounts,0.085,0.165,0.08,-0.002,0.058,11,above
+Labor-Gesher-Meretz: Amir Peretz - Tamar Zandberg,Labor-Gesher-Meretz,False,Amir Peretz - Tamar Zandberg,False,all accounts,0.032,0.02,-0.012,,,0,no band
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Labor-Gesher-Meretz,False,Nitzan Horowitz - Orly Levy-Abkasis,True,all accounts,0.022,0.094,0.072,-0.002,0.058,11,above
+Labor-Gesher-Meretz: Orly Levy-Abkasis - Tamar Zandberg,Labor-Gesher-Meretz,False,Orly Levy-Abkasis - Tamar Zandberg,False,all accounts,0.022,0.025,0.003,,,0,no band
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Labor-Gesher-Meretz,False,Itzik Shmuli - Nitzan Horowitz,True,all accounts,0.03,0.036,0.006,-0.002,0.058,11,inside
+Labor-Gesher-Meretz: Itzik Shmuli - Tamar Zandberg,Labor-Gesher-Meretz,False,Itzik Shmuli - Tamar Zandberg,False,all accounts,0.012,0.016,0.004,,,0,no band
+Labor-Gesher-Meretz: Merav Michaeli - Nitzan Horowitz,Labor-Gesher-Meretz,False,Merav Michaeli - Nitzan Horowitz,False,all accounts,0.012,0.033,0.021,,,0,no band
+Labor-Gesher-Meretz: Merav Michaeli - Tamar Zandberg,Labor-Gesher-Meretz,False,Merav Michaeli - Tamar Zandberg,False,all accounts,0.017,0.03,0.012,,,0,no band
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Yamina re-formed,True,Ayelet Shaked - Rafi Peretz,True,all accounts,0.028,0.037,0.01,-0.001,0.06,11,inside
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Yamina re-formed,True,Ayelet Shaked - Bezazel Smotrich,True,all accounts,0.037,0.075,0.038,-0.001,0.06,11,inside
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Yamina re-formed,True,Naftali Bennett - Rafi Peretz,True,all accounts,0.02,0.025,0.005,-0.001,0.06,11,inside
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Yamina re-formed,True,Bezazel Smotrich - Naftali Bennett,True,all accounts,0.037,0.058,0.02,-0.001,0.06,11,inside
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Labor-Gesher-Meretz,False,Amir Peretz - Nitzan Horowitz,True,without hyperactive,0.066,0.141,0.075,0.001,0.058,11,above
+Labor-Gesher-Meretz: Amir Peretz - Tamar Zandberg,Labor-Gesher-Meretz,False,Amir Peretz - Tamar Zandberg,False,without hyperactive,0.02,0.013,-0.007,,,0,no band
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Labor-Gesher-Meretz,False,Nitzan Horowitz - Orly Levy-Abkasis,True,without hyperactive,0.015,0.067,0.052,0.001,0.058,11,inside
+Labor-Gesher-Meretz: Orly Levy-Abkasis - Tamar Zandberg,Labor-Gesher-Meretz,False,Orly Levy-Abkasis - Tamar Zandberg,False,without hyperactive,0.012,0.012,0.0,,,0,no band
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Labor-Gesher-Meretz,False,Itzik Shmuli - Nitzan Horowitz,True,without hyperactive,0.022,0.026,0.004,0.001,0.058,11,inside
+Labor-Gesher-Meretz: Itzik Shmuli - Tamar Zandberg,Labor-Gesher-Meretz,False,Itzik Shmuli - Tamar Zandberg,False,without hyperactive,0.006,0.009,0.002,,,0,no band
+Labor-Gesher-Meretz: Merav Michaeli - Nitzan Horowitz,Labor-Gesher-Meretz,False,Merav Michaeli - Nitzan Horowitz,False,without hyperactive,0.009,0.025,0.016,,,0,no band
+Labor-Gesher-Meretz: Merav Michaeli - Tamar Zandberg,Labor-Gesher-Meretz,False,Merav Michaeli - Tamar Zandberg,False,without hyperactive,0.013,0.018,0.006,,,0,no band
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Yamina re-formed,True,Ayelet Shaked - Rafi Peretz,True,without hyperactive,0.02,0.028,0.008,0.001,0.06,11,inside
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Yamina re-formed,True,Ayelet Shaked - Bezazel Smotrich,True,without hyperactive,0.024,0.059,0.035,0.001,0.06,11,inside
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Yamina re-formed,True,Naftali Bennett - Rafi Peretz,True,without hyperactive,0.014,0.019,0.005,0.001,0.06,11,inside
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Yamina re-formed,True,Bezazel Smotrich - Naftali Bennett,True,without hyperactive,0.027,0.046,0.02,0.001,0.06,11,inside

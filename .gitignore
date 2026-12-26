@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# Embedding cache; its location can be set with JOINT_LISTS_CACHE
+cache/

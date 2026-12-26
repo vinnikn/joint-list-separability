@@ -1,0 +1,884 @@
+# The branding list: names of politicians, parties and joint lists, and slogans, that are masked before scoring.
+# Hashtags, links and mentions are masked whole and are not listed here.
+#
+# THE RULE. It was written before the posts were read for spellings. Added after that reading, which showed faults of the
+# matching: a surname in quotation marks alone is no mark of a politician (rule 5), and the four words of rule 6.
+# After the second list was compared (data/branding_differences.md): that a name may lose its article (rule 1).
+# 1. Names. The name of a politician who ran, or of a party or joint list that ran, in the elections of April 2019,
+#    September 2019 or March 2020, and its nickname. Politicians: everyone with a page in the study, the members of the
+#    21st to 23rd Knessets, and other candidates named in the sources read. No other source is needed for a name. A name of
+#    several words may lose its article (ימין חדש). One word out of a longer name (עוצמה, חוסן) is not the name.
+# 2. Slogans. Wording that an outside source gives as a list's own campaign wording for one of these elections (slogan,
+#    campaign line, sign, billboard or broadcast line). The source is recorded beside it. "Wikiquote" in the note means
+#    that the only source with this exact wording is a Hebrew Wikiquote page that cites no source itself.
+# 3. Nothing enters because it is frequent in the posts. Posts were read only for spellings of terms that qualify; those
+#    carry the note "spelling found in the posts".
+# 4. A bare first name never enters. A nickname does, unless it is a common first name.
+# 5. Everyday words. Some terms are also everyday words or phrases, or common surnames. Such a term is masked
+#    - always, if it belongs to one of the study's five joint lists, their constituent parties or the politicians of the
+#      allied pairs. Partners share these by construction, and one left in would count as false convergence;
+#    - otherwise only where the writing marks it: a party name or slogan in quotation marks or after "party", "movement",
+#      "faction" or "list"; a surname after "minister" or "MK". First name and surname together are always masked.
+#    A misspelling that is itself another everyday word is not a form of the name: מרץ (March, vigour) is not מרצ.
+# 6. Left as they are, with the category "kept": a term inside a longer name of something else (בני ברק, משרד העבודה), and
+#    four words that only look like a term with the prefix מ (מפרץ, a gulf, is not "from Peretz").
+# 7. Not names: words for a party's supporters (ליכודניק, ביביסט), and the letters on a ballot slip, except מח"ל, which
+#    the press uses as a name of the Likud.
+#
+# MATCHING (src/joint_lists/masking.py). Listed once, a term is found with any Hebrew prefix letters; with a space, a
+# hyphen or nothing between its words; with any quotation mark for ' and ", and without the ' of a geresh; with vowel
+# points; and in any Latin case. A party name or slogan that starts with the article ה is also found where ב, כ or ל
+# replaces it, so לעבודה counts as a form of העבודה. Placeholders: [politician], [party] for parties and joint lists
+# together (one name can be either, as ימינה is), [slogan].
+#
+# COLUMNS. masked: always, or marked (rule 5). source: web page, for slogans. of: whom or what the term stands for.
+term,category,qualification,of,masked,source,note
+בני גנץ,politician,name,Benny Gantz,always,,
+בנימין גנץ,politician,name,Benny Gantz,always,,
+גנץ,politician,name,Benny Gantz,always,,bare surname; allied politician
+משה יעלון,politician,name,Moshe Ya'alon,always,,
+בוגי יעלון,politician,name,Moshe Ya'alon,always,,
+משה בוגי יעלון,politician,name,Moshe Ya'alon,always,,
+יעלון,politician,name,Moshe Ya'alon,always,,bare surname; allied politician
+בוגי,politician,nickname,Moshe Ya'alon,always,,
+יאיר לפיד,politician,name,Yair Lapid,always,,
+לפיד,politician,name,Yair Lapid,always,,bare surname; allied politician
+אהוד ברק,politician,name,Ehud Barak,always,,
+ברק,politician,name,Ehud Barak,always,,bare surname; allied politician
+תמר זנדברג,politician,name,Tamar Zandberg,always,,
+זנדברג,politician,name,Tamar Zandberg,always,,bare surname; allied politician
+ניצן הורוביץ,politician,name,Nitzan Horowitz,always,,
+ניצן הורביץ,politician,name,Nitzan Horowitz,always,,
+ניצן הורוויץ,politician,name,Nitzan Horowitz,always,,
+ניצן הורויץ,politician,name,Nitzan Horowitz,always,,
+הורוביץ,politician,name,Nitzan Horowitz,always,,bare surname; allied politician
+הורביץ,politician,name,Nitzan Horowitz,always,,bare surname; allied politician
+הורוויץ,politician,name,Nitzan Horowitz,always,,bare surname; allied politician
+הורויץ,politician,name,Nitzan Horowitz,always,,bare surname; allied politician
+סתיו שפיר,politician,name,Stav Shaffir,always,,
+סתו שפיר,politician,name,Stav Shaffir,always,,
+שפיר,politician,name,Stav Shaffir,always,,bare surname; allied politician
+איילת שקד,politician,name,Ayelet Shaked,always,,
+אילת שקד,politician,name,Ayelet Shaked,always,,
+שקד,politician,name,Ayelet Shaked,always,,bare surname; allied politician
+נפתלי בנט,politician,name,Naftali Bennett,always,,
+בנט,politician,name,Naftali Bennett,always,,bare surname; allied politician
+בצלאל סמוטריץ',politician,name,Bezalel Smotrich,always,,
+סמוטריץ',politician,name,Bezalel Smotrich,always,,bare surname; allied politician
+רפי פרץ,politician,name,Rafi Peretz,always,,
+רפאל פרץ,politician,name,Rafi Peretz,always,,
+פרץ,politician,name,Rafi Peretz,always,,bare surname; allied politician
+הרב רפי,politician,nickname,Rafi Peretz,always,,
+עמיר פרץ,politician,name,Amir Peretz,always,,
+אורלי לוי אבקסיס,politician,name,Orly Levy-Abekasis,always,,
+אורלי לוי,politician,name,Orly Levy-Abekasis,always,,
+אורלי אבקסיס,politician,name,Orly Levy-Abekasis,always,,
+לוי אבקסיס,politician,name,Orly Levy-Abekasis,always,,bare surname; allied politician
+אבקסיס,politician,name,Orly Levy-Abekasis,always,,bare surname; allied politician
+איציק שמולי,politician,name,Itzik Shmuli,always,,
+יצחק שמולי,politician,name,Itzik Shmuli,always,,
+שמולי,politician,name,Itzik Shmuli,always,,bare surname; allied politician
+מרב מיכאלי,politician,name,Merav Michaeli,always,,
+מירב מיכאלי,politician,name,Merav Michaeli,always,,
+מיכאלי,politician,name,Merav Michaeli,always,,bare surname; allied politician
+בנימין נתניהו,politician,name,Benjamin Netanyahu,always,,
+ביבי נתניהו,politician,name,Benjamin Netanyahu,always,,
+נתניהו,politician,name,Benjamin Netanyahu,always,,bare surname
+ביבי,politician,nickname,Benjamin Netanyahu,always,,
+מירי רגב,politician,name,Miri Regev,always,,
+מרים רגב,politician,name,Miri Regev,always,,
+רגב,politician,name,Miri Regev,marked,,surname is an everyday word or a common surname
+משה כחלון,politician,name,Moshe Kahlon,always,,
+כחלון,politician,name,Moshe Kahlon,always,,bare surname
+גבי אשכנזי,politician,name,Gabi Ashkenazi,always,,
+גבריאל אשכנזי,politician,name,Gabi Ashkenazi,always,,
+אשכנזי,politician,name,Gabi Ashkenazi,marked,,surname is an everyday word or a common surname
+אבי גבאי,politician,name,Avi Gabbay,always,,
+אברהם גבאי,politician,name,Avi Gabbay,always,,
+גבאי,politician,name,Avi Gabbay,marked,,surname is an everyday word or a common surname
+ציפי לבני,politician,name,Tzipi Livni,always,,
+ציפורה לבני,politician,name,Tzipi Livni,always,,
+לבני,politician,name,Tzipi Livni,marked,,surname is an everyday word or a common surname
+איתמר בן גביר,politician,name,Itamar Ben-Gvir,always,,
+בן גביר,politician,name,Itamar Ben-Gvir,always,,bare surname
+משה פייגלין,politician,name,Moshe Feiglin,always,,
+פייגלין,politician,name,Moshe Feiglin,always,,bare surname
+אביגדור ליברמן,politician,name,Avigdor Liberman,always,,
+איווט ליברמן,politician,name,Avigdor Liberman,always,,
+ליברמן,politician,name,Avigdor Liberman,always,,bare surname
+איווט,politician,nickname,Avigdor Liberman,always,,
+איימן עודה,politician,name,Ayman Odeh,always,,
+עודה,politician,name,Ayman Odeh,marked,,surname is an everyday word or a common surname
+אריה דרעי,politician,name,Aryeh Deri,always,,
+אריה מכלוף דרעי,politician,name,Aryeh Deri,always,,
+דרעי,politician,name,Aryeh Deri,always,,bare surname
+יולי אדלשטיין,politician,name,Likud,always,,
+אדלשטיין,politician,name,Likud,always,,bare surname
+"ישראל כ""ץ",politician,name,Likud,always,,
+"כ""ץ",politician,name,Likud,marked,,surname is an everyday word or a common surname
+ישראל כץ,politician,name,Likud,always,,
+כץ,politician,name,Likud,marked,,surname is an everyday word or a common surname
+גלעד ארדן,politician,name,Likud,always,,
+ארדן,politician,name,Likud,always,,bare surname
+גדעון סער,politician,name,Likud,always,,
+סער,politician,name,Likud,marked,,surname is an everyday word or a common surname
+יריב לוין,politician,name,Likud,always,,
+לוין,politician,name,Likud,marked,,surname is an everyday word or a common surname
+יואב גלנט,politician,name,Likud,always,,
+גלנט,politician,name,Likud,always,,bare surname
+ניר ברקת,politician,name,Likud,always,,
+ברקת,politician,name,Likud,marked,,surname is an everyday word or a common surname
+גילה גמליאל,politician,name,Likud,always,,
+גמליאל,politician,name,Likud,marked,,surname is an everyday word or a common surname
+אבי דיכטר,politician,name,Likud,always,,
+דיכטר,politician,name,Likud,always,,bare surname
+זאב אלקין,politician,name,Likud,always,,
+אלקין,politician,name,Likud,always,,bare surname
+חיים כץ,politician,name,Likud,always,,
+צחי הנגבי,politician,name,Likud,always,,
+הנגבי,politician,name,Likud,always,,bare surname
+אופיר אקוניס,politician,name,Likud,always,,
+אקוניס,politician,name,Likud,always,,bare surname
+יובל שטייניץ,politician,name,Likud,always,,
+שטייניץ,politician,name,Likud,always,,bare surname
+ציפי חוטובלי,politician,name,Likud,always,,
+חוטובלי,politician,name,Likud,always,,bare surname
+דודי אמסלם,politician,name,Likud,always,,
+אמסלם,politician,name,Likud,always,,bare surname
+דוד אמסלם,politician,name,Likud,always,,
+אמיר אוחנה,politician,name,Likud,always,,
+אוחנה,politician,name,Likud,marked,,surname is an everyday word or a common surname
+אופיר כץ,politician,name,Likud,always,,
+אתי עטייה,politician,name,Likud,always,,
+עטייה,politician,name,Likud,marked,,surname is an everyday word or a common surname
+יואב קיש,politician,name,Likud,always,,
+קיש,politician,name,Likud,marked,,surname is an everyday word or a common surname
+דוד ביטן,politician,name,Likud,always,,
+ביטן,politician,name,Likud,always,,bare surname
+קרן ברק,politician,name,Likud,always,,
+שלמה קרעי,politician,name,Likud,always,,
+קרעי,politician,name,Likud,always,,bare surname
+מיקי זוהר,politician,name,Likud,always,,
+זוהר,politician,name,Likud,marked,,surname is an everyday word or a common surname
+שרן השכל,politician,name,Likud,always,,
+השכל,politician,name,Likud,marked,,surname is an everyday word or a common surname
+מיכל שיר,politician,name,Likud,always,,
+שיר,politician,name,Likud,marked,,surname is an everyday word or a common surname
+קטי שטרית,politician,name,Likud,always,,
+שטרית,politician,name,Likud,marked,,surname is an everyday word or a common surname
+קטי שיטרית,politician,name,Likud,always,,
+שיטרית,politician,name,Likud,marked,,surname is an everyday word or a common surname
+פטין מולא,politician,name,Likud,always,,
+מולא,politician,name,Likud,marked,,surname is an everyday word or a common surname
+מאי גולן,politician,name,Likud,always,,
+גולן,politician,name,Likud,marked,,surname is an everyday word or a common surname
+עוזי דיין,politician,name,Likud,always,,
+דיין,politician,name,Likud,marked,,surname is an everyday word or a common surname
+אריאל קלנר,politician,name,Likud,always,,
+קלנר,politician,name,Likud,always,,bare surname
+אוסנת מארק,politician,name,Likud,always,,
+מארק,politician,name,Likud,marked,,surname is an everyday word or a common surname
+ניסים ואטורי,politician,name,Likud,always,,
+ואטורי,politician,name,Likud,always,,bare surname
+עמית הלוי,politician,name,Likud,always,,
+הלוי,politician,name,Likud,marked,,surname is an everyday word or a common surname
+איוב קרא,politician,name,Likud,always,,
+קרא,politician,name,Likud,marked,,surname is an everyday word or a common surname
+אבי ניסנקורן,politician,name,Blue and White,always,,
+ניסנקורן,politician,name,Blue and White,always,,bare surname
+מאיר כהן,politician,name,Blue and White,always,,
+כהן,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+מיקי חיימוביץ',politician,name,Blue and White,always,,
+חיימוביץ',politician,name,Blue and White,always,,bare surname
+עפר שלח,politician,name,Blue and White,always,,
+שלח,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+עופר שלח,politician,name,Blue and White,always,,
+יועז הנדל,politician,name,Blue and White,always,,
+הנדל,politician,name,Blue and White,always,,bare surname
+צבי האוזר,politician,name,Blue and White,always,,
+האוזר,politician,name,Blue and White,always,,bare surname
+צביקה האוזר,politician,name,Blue and White,always,,
+אורנה ברביבאי,politician,name,Blue and White,always,,
+ברביבאי,politician,name,Blue and White,always,,bare surname
+מיכאל ביטון,politician,name,Blue and White,always,,
+ביטון,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+חילי טרופר,politician,name,Blue and White,always,,
+טרופר,politician,name,Blue and White,always,,bare surname
+יחיאל טרופר,politician,name,Blue and White,always,,
+יעל גרמן,politician,name,Blue and White,always,,
+גרמן,politician,name,Blue and White,always,,bare surname
+אורית פרקש-הכהן,politician,name,Blue and White,always,,
+פרקש-הכהן,politician,name,Blue and White,always,,bare surname
+אורית פרקש,politician,name,Blue and White,always,,
+פרקש,politician,name,Blue and White,always,,bare surname
+קארין אלהרר,politician,name,Blue and White,always,,
+אלהרר,politician,name,Blue and White,always,,bare surname
+קרין אלהרר,politician,name,Blue and White,always,,
+מירב כהן,politician,name,Blue and White,always,,
+יואל רזבוזוב,politician,name,Blue and White,always,,
+רזבוזוב,politician,name,Blue and White,always,,bare surname
+אסף זמיר,politician,name,Blue and White,always,,
+זמיר,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+יזהר שי,politician,name,Blue and White,always,,
+שי,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+אלעזר שטרן,politician,name,Blue and White,always,,
+שטרן,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+מיקי לוי,politician,name,Blue and White,always,,
+לוי,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+עומר ינקלביץ',politician,name,Blue and White,always,,
+ינקלביץ',politician,name,Blue and White,always,,bare surname
+פנינה תמנו-שטה,politician,name,Blue and White,always,,
+תמנו-שטה,politician,name,Blue and White,always,,bare surname
+פנינה תמנו,politician,name,Blue and White,always,,
+תמנו,politician,name,Blue and White,always,,bare surname
+ר'דיר מריח,politician,name,Blue and White,always,,
+מריח,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+רם בן-ברק,politician,name,Blue and White,always,,
+בן-ברק,politician,name,Blue and White,always,,bare surname
+אלון שוסטר,politician,name,Blue and White,always,,
+שוסטר,politician,name,Blue and White,always,,bare surname
+יואב סגלוביץ',politician,name,Blue and White,always,,
+סגלוביץ',politician,name,Blue and White,always,,bare surname
+רם שפע,politician,name,Blue and White,always,,
+שפע,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+בועז טופורובסקי,politician,name,Blue and White,always,,
+טופורובסקי,politician,name,Blue and White,always,,bare surname
+אורלי פרומן,politician,name,Blue and White,always,,
+פרומן,politician,name,Blue and White,always,,bare surname
+איתן גינזבורג,politician,name,Blue and White,always,,
+גינזבורג,politician,name,Blue and White,always,,bare surname
+גדי יברקן,politician,name,Blue and White,always,,
+יברקן,politician,name,Blue and White,always,,bare surname
+עידן רול,politician,name,Blue and White,always,,
+רול,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+יוראי להב-הרצנו,politician,name,Blue and White,always,,
+להב-הרצנו,politician,name,Blue and White,always,,bare surname
+יוראי להב,politician,name,Blue and White,always,,
+להב,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+הילה שי-וזאן,politician,name,Blue and White,always,,
+שי-וזאן,politician,name,Blue and White,always,,bare surname
+רות וסרמן-לנדה,politician,name,Blue and White,always,,
+וסרמן-לנדה,politician,name,Blue and White,always,,bare surname
+עינב קאבלה,politician,name,Blue and White,always,,
+קאבלה,politician,name,Blue and White,always,,bare surname
+תהלה פרידמן,politician,name,Blue and White,always,,
+פרידמן,politician,name,Blue and White,marked,,surname is an everyday word or a common surname
+משה טור-פז,politician,name,Blue and White,always,,
+טור-פז,politician,name,Blue and White,always,,bare surname
+מיכל קוטלר-וונש,politician,name,Blue and White,always,,
+קוטלר-וונש,politician,name,Blue and White,always,,bare surname
+יעל רון בן משה,politician,name,Blue and White,always,,
+רון בן משה,politician,name,Blue and White,always,,bare surname
+ולדימיר בליאק,politician,name,Blue and White,always,,
+בליאק,politician,name,Blue and White,always,,bare surname
+אנדריי קוז'ינוב,politician,name,Blue and White,always,,
+קוז'ינוב,politician,name,Blue and White,always,,bare surname
+יצחק כהן,politician,name,Shas,always,,
+משולם נהרי,politician,name,Shas,always,,
+נהרי,politician,name,Shas,always,,bare surname
+יעקב מרגי,politician,name,Shas,always,,
+מרגי,politician,name,Shas,always,,bare surname
+יואב בן צור,politician,name,Shas,always,,
+בן צור,politician,name,Shas,marked,,surname is an everyday word or a common surname
+מיכאל מלכיאלי,politician,name,Shas,always,,
+מלכיאלי,politician,name,Shas,always,,bare surname
+משה ארבל,politician,name,Shas,always,,
+ארבל,politician,name,Shas,marked,,surname is an everyday word or a common surname
+ינון אזולאי,politician,name,Shas,always,,
+אזולאי,politician,name,Shas,marked,,surname is an everyday word or a common surname
+משה אבוטבול,politician,name,Shas,always,,
+אבוטבול,politician,name,Shas,marked,,surname is an everyday word or a common surname
+אוריאל בוסו,politician,name,Shas,always,,
+בוסו,politician,name,Shas,always,,bare surname
+יוסי טייב,politician,name,Shas,always,,
+טייב,politician,name,Shas,always,,bare surname
+יעקב ליצמן,politician,name,United Torah Judaism,always,,
+ליצמן,politician,name,United Torah Judaism,always,,bare surname
+יענקל ליצמן,politician,name,United Torah Judaism,always,,
+משה גפני,politician,name,United Torah Judaism,always,,
+גפני,politician,name,United Torah Judaism,always,,bare surname
+מאיר פרוש,politician,name,United Torah Judaism,always,,
+פרוש,politician,name,United Torah Judaism,marked,,surname is an everyday word or a common surname
+אורי מקלב,politician,name,United Torah Judaism,always,,
+מקלב,politician,name,United Torah Judaism,always,,bare surname
+יעקב טסלר,politician,name,United Torah Judaism,always,,
+טסלר,politician,name,United Torah Judaism,always,,bare surname
+יעקב אשר,politician,name,United Torah Judaism,always,,
+אשר,politician,name,United Torah Judaism,marked,,surname is an everyday word or a common surname
+ישראל אייכלר,politician,name,United Torah Judaism,always,,
+אייכלר,politician,name,United Torah Judaism,always,,bare surname
+יצחק פינדרוס,politician,name,United Torah Judaism,always,,
+פינדרוס,politician,name,United Torah Judaism,always,,bare surname
+אליהו ברוכי,politician,name,United Torah Judaism,always,,
+ברוכי,politician,name,United Torah Judaism,marked,,surname is an everyday word or a common surname
+אליהו חסיד,politician,name,United Torah Judaism,always,,
+חסיד,politician,name,United Torah Judaism,marked,,surname is an everyday word or a common surname
+טל רוסו,politician,name,Labor or Gesher,always,,
+רוסו,politician,name,Labor or Gesher,marked,,surname is an everyday word or a common surname
+שלי יחימוביץ',politician,name,Labor or Gesher,always,,
+יחימוביץ',politician,name,Labor or Gesher,always,,bare surname
+עמר בר-לב,politician,name,Labor or Gesher,always,,
+בר-לב,politician,name,Labor or Gesher,marked,,surname is an everyday word or a common surname
+עומר בר-לב,politician,name,Labor or Gesher,always,,
+רויטל סויד,politician,name,Labor or Gesher,always,,
+סויד,politician,name,Labor or Gesher,always,,bare surname
+חגי רזניק,politician,name,Labor or Gesher,always,,
+רזניק,politician,name,Labor or Gesher,always,,bare surname
+דדי פרלמוטר,politician,name,Labor or Gesher,always,,
+פרלמוטר,politician,name,Labor or Gesher,always,,bare surname
+יפעת ביטון,politician,name,Labor or Gesher,always,,
+אילן גילאון,politician,name,Meretz or Democratic Camp,always,,
+גילאון,politician,name,Meretz or Democratic Camp,always,,bare surname
+אילן גילאור,politician,name,Meretz or Democratic Camp,always,,
+גילאור,politician,name,Meretz or Democratic Camp,always,,bare surname
+מיכל רוזין,politician,name,Meretz or Democratic Camp,always,,
+רוזין,politician,name,Meretz or Democratic Camp,always,,bare surname
+עיסאווי פריג',politician,name,Meretz or Democratic Camp,always,,
+פריג',politician,name,Meretz or Democratic Camp,always,,bare surname
+עיסאוי פריג',politician,name,Meretz or Democratic Camp,always,,
+יאיר גולן,politician,name,Meretz or Democratic Camp,always,,
+נועה רוטמן,politician,name,Meretz or Democratic Camp,always,,
+רוטמן,politician,name,Meretz or Democratic Camp,marked,,surname is an everyday word or a common surname
+גלעד קריב,politician,name,Meretz or Democratic Camp,always,,
+קריב,politician,name,Meretz or Democratic Camp,marked,,surname is an everyday word or a common surname
+אחמד טיבי,politician,name,Joint List and its parties,always,,
+טיבי,politician,name,Joint List and its parties,always,,bare surname
+עאידה תומא-סלימאן,politician,name,Joint List and its parties,always,,
+תומא-סלימאן,politician,name,Joint List and its parties,always,,bare surname
+עאידה תומא,politician,name,Joint List and its parties,always,,
+תומא,politician,name,Joint List and its parties,always,,bare surname
+אוסאמה סעדי,politician,name,Joint List and its parties,always,,
+סעדי,politician,name,Joint List and its parties,marked,,surname is an everyday word or a common surname
+אוסאמא סעדי,politician,name,Joint List and its parties,always,,
+עופר כסיף,politician,name,Joint List and its parties,always,,
+כסיף,politician,name,Joint List and its parties,always,,bare surname
+יוסף ג'בארין,politician,name,Joint List and its parties,always,,
+ג'בארין,politician,name,Joint List and its parties,always,,bare surname
+מנסור עבאס,politician,name,Joint List and its parties,always,,
+עבאס,politician,name,Joint List and its parties,marked,,surname is an everyday word or a common surname
+מטאנס שחאדה,politician,name,Joint List and its parties,always,,
+שחאדה,politician,name,Joint List and its parties,always,,bare surname
+היבה יזבק,politician,name,Joint List and its parties,always,,
+יזבק,politician,name,Joint List and its parties,always,,bare surname
+היבא יזבק,politician,name,Joint List and its parties,always,,
+ווליד טאהא,politician,name,Joint List and its parties,always,,
+טאהא,politician,name,Joint List and its parties,always,,bare surname
+וליד טאהא,politician,name,Joint List and its parties,always,,
+עבד אל-חכים חאג' יחיא,politician,name,Joint List and its parties,always,,
+חאג' יחיא,politician,name,Joint List and its parties,always,,bare surname
+סעיד אלחרומי,politician,name,Joint List and its parties,always,,
+אלחרומי,politician,name,Joint List and its parties,always,,bare surname
+ג'אבר עסאקלה,politician,name,Joint List and its parties,always,,
+עסאקלה,politician,name,Joint List and its parties,always,,bare surname
+סאמי אבו שחאדה,politician,name,Joint List and its parties,always,,
+אבו שחאדה,politician,name,Joint List and its parties,always,,bare surname
+אימאן ח'טיב-יאסין,politician,name,Joint List and its parties,always,,
+ח'טיב-יאסין,politician,name,Joint List and its parties,always,,bare surname
+סונדוס סאלח,politician,name,Joint List and its parties,always,,
+סאלח,politician,name,Joint List and its parties,marked,,surname is an everyday word or a common surname
+אלי כהן,politician,name,Kulanu,always,,
+יפעת שאשא-ביטון,politician,name,Kulanu,always,,
+שאשא-ביטון,politician,name,Kulanu,always,,bare surname
+יפעת שאשא,politician,name,Kulanu,always,,
+שאשא,politician,name,Kulanu,always,,bare surname
+רועי פולקמן,politician,name,Kulanu,always,,
+פולקמן,politician,name,Kulanu,always,,bare surname
+אלי אלאלוף,politician,name,Kulanu,always,,
+אלאלוף,politician,name,Kulanu,always,,bare surname
+טלי פלוסקוב,politician,name,Kulanu,always,,
+פלוסקוב,politician,name,Kulanu,always,,bare surname
+מוטי יוגב,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+יוגב,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+מרדכי יוגב,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+אופיר סופר,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+סופר,politician,name,"Union of Right-Wing Parties, New Right or Yamina",marked,,surname is an everyday word or a common surname
+אורית סטרוק,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+סטרוק,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+מתן כהנא,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+כהנא,politician,name,"Union of Right-Wing Parties, New Right or Yamina",marked,,surname is an everyday word or a common surname
+עידית סילמן,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+סילמן,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+רוני ססובר,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+ססובר,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+שולי מועלם,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+מועלם,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+שולי מועלם-רפאלי,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+מועלם-רפאלי,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,bare surname
+אלונה ברקת,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+אלי בן-דהן,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,
+בן-דהן,politician,name,"Union of Right-Wing Parties, New Right or Yamina",marked,,surname is an everyday word or a common surname
+עודד פורר,politician,name,Yisrael Beiteinu,always,,
+פורר,politician,name,Yisrael Beiteinu,always,,bare surname
+יבגני סובה,politician,name,Yisrael Beiteinu,always,,
+סובה,politician,name,Yisrael Beiteinu,always,,bare surname
+אלי אבידר,politician,name,Yisrael Beiteinu,always,,
+אבידר,politician,name,Yisrael Beiteinu,always,,bare surname
+יוליה מלינובסקי,politician,name,Yisrael Beiteinu,always,,
+מלינובסקי,politician,name,Yisrael Beiteinu,always,,bare surname
+חמד עמאר,politician,name,Yisrael Beiteinu,always,,
+עמאר,politician,name,Yisrael Beiteinu,marked,,surname is an everyday word or a common surname
+אלכס קושניר,politician,name,Yisrael Beiteinu,always,,
+קושניר,politician,name,Yisrael Beiteinu,always,,bare surname
+מרק איפראימוב,politician,name,Yisrael Beiteinu,always,,
+איפראימוב,politician,name,Yisrael Beiteinu,always,,bare surname
+חיים אמסלם,politician,name,Zehut,always,,
+גלעד אלפר,politician,name,Zehut,always,,
+אלפר,politician,name,Zehut,always,,bare surname
+רונית דרור,politician,name,Zehut,always,,
+דרור,politician,name,Zehut,marked,,surname is an everyday word or a common surname
+מיכאל בן ארי,politician,name,Otzma Yehudit,always,,
+בן ארי,politician,name,Otzma Yehudit,marked,,surname is an everyday word or a common surname
+ברוך מרזל,politician,name,Otzma Yehudit,always,,
+מרזל,politician,name,Otzma Yehudit,always,,bare surname
+בנצי גופשטיין,politician,name,Otzma Yehudit,always,,
+גופשטיין,politician,name,Otzma Yehudit,always,,bare surname
+יצחק וסרלאוף,politician,name,Otzma Yehudit,always,,
+וסרלאוף,politician,name,Otzma Yehudit,always,,bare surname
+כחול לבן,party,name,Blue and White,always,,
+חוסן לישראל,party,name,Israel Resilience,always,,
+חוסן ישראל,party,name,Israel Resilience,always,,
+יש עתיד,party,name,Yesh Atid,always,,
+"תל""ם",party,name,Telem,always,,
+תלם,party,name,Telem,always,,
+תנועה לאומית ממלכתית,party,name,Telem,always,,
+העבודה,party,name,Labor,always,,
+מפלגת העבודה,party,name,Labor,always,,
+מפלגת העבודה הישראלית,party,name,Labor,always,,
+גשר,party,name,Gesher,always,,
+העבודה גשר,party,name,Labor-Gesher,always,,
+העבודה וגשר,party,name,Labor-Gesher,always,,
+עבודה גשר,party,name,Labor-Gesher,always,,
+העבודה גשר מרצ,party,name,Labor-Gesher-Meretz,always,,
+עבודה גשר מרצ,party,name,Labor-Gesher-Meretz,always,,
+מרצ,party,name,Meretz,always,,
+"מר""צ",party,name,Meretz,always,,
+המחנה הדמוקרטי,party,name,Democratic Camp,always,,
+ישראל דמוקרטית,party,name,Israel Democratic Party,always,,
+התנועה הירוקה,party,name,Green Movement,always,,
+המפלגה הירוקה,party,name,Green Movement,always,,
+ימינה,party,name,Yamina,always,,
+הימין המאוחד,party,name,Yamina,always,,
+הימין החדש,party,name,New Right,always,,
+איחוד מפלגות הימין,party,name,Union of Right-Wing Parties,always,,
+איחוד הימין,party,name,Union of Right-Wing Parties,always,,
+הבית היהודי,party,name,Jewish Home,always,,
+האיחוד הלאומי,party,name,National Union,always,,
+תקומה,party,name,National Union,always,,
+האיחוד הלאומי תקומה,party,name,National Union,always,,
+עוצמה יהודית,party,name,Otzma Yehudit,always,,
+עצמה יהודית,party,name,Otzma Yehudit,always,,
+הליכוד,party,name,Likud,always,,
+ליכוד,party,name,Likud,always,,
+"מח""ל",party,nickname,Likud,always,,
+ישראל ביתנו,party,name,Yisrael Beiteinu,always,,
+ישראל ביתינו,party,name,Yisrael Beiteinu,always,,
+כולנו,party,name,Kulanu,marked,,everyday word
+זהות,party,name,Zehut,marked,,everyday word
+התנועה,party,name,Hatnua,marked,,everyday word
+המחנה הציוני,party,name,Zionist Union,always,,
+"המחנ""צ",party,name,Zionist Union,always,,
+"ש""ס",party,name,Shas,always,,
+יהדות התורה,party,name,United Torah Judaism,always,,
+אגודת ישראל,party,name,United Torah Judaism,always,,
+דגל התורה,party,name,United Torah Judaism,always,,
+"חד""ש",party,name,Hadash,always,,
+החזית הדמוקרטית לשלום ולשוויון,party,name,Hadash,always,,
+"תע""ל",party,name,Ta'al,always,,
+תנועה ערבית להתחדשות,party,name,Ta'al,always,,
+"חד""ש תע""ל",party,name,Hadash-Ta'al,always,,
+"רע""מ",party,name,Ra'am,always,,
+"רע""ם",party,name,Ra'am,always,,
+הרשימה הערבית המאוחדת,party,name,Ra'am,always,,
+"בל""ד",party,name,Balad,always,,
+ברית לאומית דמוקרטית,party,name,Balad,always,,
+"רע""מ בל""ד",party,name,Ra'am-Balad,always,,
+"רע""ם בל""ד",party,name,Ra'am-Balad,always,,
+הרשימה המשותפת,party,name,Joint List,always,,
+המשותפת,party,name,Joint List,marked,,everyday word
+Benjamin Netanyahu,politician,name,Benjamin Netanyahu,always,,Latin spelling
+Netanyahu,politician,name,Benjamin Netanyahu,always,,Latin spelling
+Bibi,politician,nickname,Benjamin Netanyahu,always,,Latin spelling
+Miri Regev,politician,name,Miri Regev,always,,Latin spelling
+Regev,politician,name,Miri Regev,always,,Latin spelling
+Moshe Kahlon,politician,name,Moshe Kahlon,always,,Latin spelling
+Kahlon,politician,name,Moshe Kahlon,always,,Latin spelling
+Benny Gantz,politician,name,Benny Gantz,always,,Latin spelling
+Gantz,politician,name,Benny Gantz,always,,Latin spelling
+Yair Lapid,politician,name,Yair Lapid,always,,Latin spelling
+Lapid,politician,name,Yair Lapid,always,,Latin spelling
+Moshe Ya'alon,politician,name,Moshe Ya'alon,always,,Latin spelling
+Ya'alon,politician,name,Moshe Ya'alon,always,,Latin spelling
+Bogie Ya'alon,politician,name,Moshe Ya'alon,always,,Latin spelling
+Gabi Ashkenazi,politician,name,Gabi Ashkenazi,always,,Latin spelling
+Ehud Barak,politician,name,Ehud Barak,always,,Latin spelling
+Barak,politician,name,Ehud Barak,always,,Latin spelling
+Tamar Zandberg,politician,name,Tamar Zandberg,always,,Latin spelling
+Zandberg,politician,name,Tamar Zandberg,always,,Latin spelling
+Nitzan Horowitz,politician,name,Nitzan Horowitz,always,,Latin spelling
+Horowitz,politician,name,Nitzan Horowitz,always,,Latin spelling
+Stav Shaffir,politician,name,Stav Shaffir,always,,Latin spelling
+Shaffir,politician,name,Stav Shaffir,always,,Latin spelling
+Itzik Shmuli,politician,name,Itzik Shmuli,always,,Latin spelling
+Shmuli,politician,name,Itzik Shmuli,always,,Latin spelling
+Merav Michaeli,politician,name,Merav Michaeli,always,,Latin spelling
+Michaeli,politician,name,Merav Michaeli,always,,Latin spelling
+Amir Peretz,politician,name,Amir Peretz,always,,Latin spelling
+Peretz,politician,name,Amir Peretz,always,,Latin spelling
+Orly Levy-Abekasis,politician,name,Orly Levy-Abekasis,always,,Latin spelling
+Orly Levy,politician,name,Orly Levy-Abekasis,always,,Latin spelling
+Abekasis,politician,name,Orly Levy-Abekasis,always,,Latin spelling
+Avi Gabbay,politician,name,Avi Gabbay,always,,Latin spelling
+Gabbay,politician,name,Avi Gabbay,always,,Latin spelling
+Tzipi Livni,politician,name,Tzipi Livni,always,,Latin spelling
+Livni,politician,name,Tzipi Livni,always,,Latin spelling
+Naftali Bennett,politician,name,Naftali Bennett,always,,Latin spelling
+Bennett,politician,name,Naftali Bennett,always,,Latin spelling
+Ayelet Shaked,politician,name,Ayelet Shaked,always,,Latin spelling
+Shaked,politician,name,Ayelet Shaked,always,,Latin spelling
+Rafi Peretz,politician,name,Rafi Peretz,always,,Latin spelling
+Bezalel Smotrich,politician,name,Bezalel Smotrich,always,,Latin spelling
+Smotrich,politician,name,Bezalel Smotrich,always,,Latin spelling
+Itamar Ben-Gvir,politician,name,Itamar Ben-Gvir,always,,Latin spelling
+Ben-Gvir,politician,name,Itamar Ben-Gvir,always,,Latin spelling
+Moshe Feiglin,politician,name,Moshe Feiglin,always,,Latin spelling
+Feiglin,politician,name,Moshe Feiglin,always,,Latin spelling
+Avigdor Liberman,politician,name,Avigdor Liberman,always,,Latin spelling
+Liberman,politician,name,Avigdor Liberman,always,,Latin spelling
+Lieberman,politician,name,Avigdor Liberman,always,,Latin spelling
+Avigdor Lieberman,politician,name,Avigdor Liberman,always,,Latin spelling
+Ayman Odeh,politician,name,Ayman Odeh,always,,Latin spelling
+Odeh,politician,name,Ayman Odeh,always,,Latin spelling
+Aryeh Deri,politician,name,Aryeh Deri,always,,Latin spelling
+Deri,politician,name,Aryeh Deri,always,,Latin spelling
+Likud,party,name,Likud,always,,Latin spelling
+Blue and White,party,name,Blue and White,always,,Latin spelling
+Blue & White,party,name,Blue and White,always,,Latin spelling
+Kahol Lavan,party,name,Blue and White,always,,Latin spelling
+Yesh Atid,party,name,Yesh Atid,always,,Latin spelling
+Israel Resilience,party,name,Israel Resilience,always,,Latin spelling
+Telem,party,name,Telem,always,,Latin spelling
+Labor Party,party,name,Labor,always,,Latin spelling
+Labour Party,party,name,Labor,always,,Latin spelling
+Gesher,party,name,Gesher,always,,Latin spelling
+Meretz,party,name,Meretz,always,,Latin spelling
+Democratic Camp,party,name,Democratic Camp,always,,Latin spelling
+Democratic Union,party,name,Democratic Union,always,,Latin spelling
+Yamina,party,name,Yamina,always,,Latin spelling
+New Right,party,name,New Right,always,,Latin spelling
+Union of Right-Wing Parties,party,name,Union of Right-Wing Parties,always,,Latin spelling
+Jewish Home,party,name,Jewish Home,always,,Latin spelling
+National Union,party,name,National Union,always,,Latin spelling
+Otzma Yehudit,party,name,Otzma Yehudit,always,,Latin spelling
+Yisrael Beiteinu,party,name,Yisrael Beiteinu,always,,Latin spelling
+Israel Beitenu,party,name,Yisrael Beiteinu,always,,Latin spelling
+Kulanu,party,name,Kulanu,always,,Latin spelling
+Zehut,party,name,Zehut,always,,Latin spelling
+Shas,party,name,Shas,always,,Latin spelling
+Joint List,party,name,Joint List,always,,Latin spelling
+בני ברק,kept,not branding,the city Bnei Brak,always,,
+אהרן ברק,kept,not branding,"a judge, not a politician of these elections",always,,
+אהרון ברק,kept,not branding,a judge,always,,
+ברק אובמה,kept,not branding,Barack Obama,always,,
+משרד העבודה,kept,not branding,ministry,always,,
+שר העבודה,kept,not branding,office,always,,
+שרת העבודה,kept,not branding,office,always,,
+ועדת העבודה,kept,not branding,Knesset committee,always,,
+מפרץ,kept,not branding,a gulf or bay,always,,
+מברק,kept,not branding,a telegram,always,,
+מגשר,kept,not branding,mediates,always,,
+משתלם,kept,not branding,pays off,always,,
+בית הדין לעבודה,kept,not branding,labour court,always,,
+בית הדין הארצי לעבודה,kept,not branding,labour court,always,,
+בית הדין האזורי לעבודה,kept,not branding,labour court,always,,
+נתניהו. ימין. חזק. מצליח.,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+נתניהו ימין חזק,slogan,slogan,Likud,always,https://www.srugim.co.il/?p=352823,Apr 2019
+גנץ. שמאל. חלש.,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+ליכוד חזק. ישראל חזקה.,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+נתניהו. ליגה אחרת,slogan,slogan,Likud,always,https://www.srugim.co.il/311476-טראמפ-נרתם-לקמפיין-של-נתניהו,"Apr 2019, Sep 2019"
+ביבי או טיבי,slogan,slogan,Likud,always,"https://www.ynet.co.il/articles/mobile/0,7340,L-5472437,00.html",Apr 2019
+ישראל לפני הכל,slogan,slogan,Israel Resilience; Blue and White,always,https://www.srugim.co.il/410935-כחול-לבן-חושפים-את-הקמפיין-חייבים-להתק,"Apr 2019, Sep 2019"
+ישראל לפני הכול,slogan,slogan,Israel Resilience; Blue and White,always,https://www.srugim.co.il/410935-כחול-לבן-חושפים-את-הקמפיין-חייבים-להתק,"Apr 2019, Sep 2019"
+"אין יותר ימין ושמאל, ישראל לפני הכל",slogan,slogan,Blue and White,always,https://www.srugim.co.il/410935-כחול-לבן-חושפים-את-הקמפיין-חייבים-להתק,Apr 2019
+"אין יותר ימין ושמאל, ישראל לפני הכול",slogan,slogan,Blue and White,always,https://www.srugim.co.il/410935-כחול-לבן-חושפים-את-הקמפיין-חייבים-להתק,Apr 2019
+רק החזק מנצח,slogan,slogan,Israel Resilience,always,https://he.wikipedia.org/wiki/הבחירות_לכנסת_העשרים_ואחת,Apr 2019
+כהנא חי או עם ישראל חי,slogan,slogan,Blue and White,always,https://he.wikipedia.org/wiki/הבחירות_לכנסת_העשרים_ואחת,Apr 2019
+כחול לבן עד הנצחון,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+כחול לבן עד הניצחון,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+כל קול קובע! ניצחון כחול לבן.,slogan,slogan,Blue and White,always,"https://www.ynet.co.il/articles/0,7340,L-5573910,00.html",Sep 2019
+כל קול קובע. נצחון כחול לבן,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+הגיע הזמן שמישהו יעבוד בשבילכם,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+באנו לשנות,slogan,slogan,Yesh Atid,always,https://he.wikipedia.org/wiki/יש_עתיד,Apr 2019
+הולכים עם האמת שלנו,slogan,slogan,Labor,always,https://www.israelhayom.co.il/article/647247,Apr 2019
+גבאי: מובילים שינוי.,slogan,slogan,Labor,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+מחוייבים לשינוי בישראל,slogan,slogan,Labor,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+מחויבים לשינוי בישראל,slogan,slogan,Labor,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+חוזרים לדרך. חוזרים לעבודה.,slogan,slogan,Labor,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+"הטריפל שלנו: שינוי, דרך, נבחרת",slogan,slogan,Labor,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+אין מהפך בלי מרצ,slogan,slogan,Meretz,always,"https://www.ynet.co.il/articles/mobile/0,7340,L-5476900,00.html",Apr 2019
+שמאל אמיתי זה רק מרצ,slogan,slogan,Meretz,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+יהודישראלימני,slogan,slogan,New Right,always,https://news.walla.co.il/item/3219152,Apr 2019
+"שקד תנצח על בג""ץ, בנט ינצח את החמאס",slogan,slogan,New Right,always,https://he.wikipedia.org/wiki/הבחירות_לכנסת_העשרים_ואחת,Apr 2019
+"שקד תנצח על בג""ץ, בנט ינצח את חמאס",slogan,slogan,New Right,always,https://www.globes.co.il/news/article.aspx?did=1001278349,Apr 2019
+"כך הימין ינצח: בנט בביטחון, שקד במשפטים",slogan,slogan,New Right,always,https://www.srugim.co.il/322419-322419,Apr 2019
+"שקד במשפט, בנט בביטחון",slogan,slogan,New Right,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+די לביזיון - בנט לביטחון,slogan,slogan,New Right,always,"https://www.calcalist.co.il/local/articles/0,7340,L-3759153,00.html",Apr 2019
+ימין חדש מול שמאל חלש,slogan,slogan,New Right,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+ישראל חוזרת לנצח,slogan,slogan,New Right,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+או ימין או פלסטין,slogan,slogan,New Right,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+מחויבים ליותר,slogan,slogan,Union of Right-Wing Parties,always,https://www.srugim.co.il/321800-שידור-חי-השקת-קמפיין-איחוד-מפלגות-הימי,Apr 2019
+מחוייבים ליותר,slogan,slogan,Union of Right-Wing Parties,always,https://www.srugim.co.il/321800-שידור-חי-השקת-קמפיין-איחוד-מפלגות-הימי,Apr 2019
+רק אנחנו מחוייבים לארץ ישראל,slogan,slogan,Union of Right-Wing Parties,always,https://www.srugim.co.il/317982-קמפיין-איחוד-מפלגות-הימין,Apr 2019
+רק אנחנו מחויבים לארץ ישראל,slogan,slogan,Union of Right-Wing Parties,always,https://www.srugim.co.il/317982-קמפיין-איחוד-מפלגות-הימין,Apr 2019
+רק לכחלון אכפת,slogan,slogan,Kulanu,always,"https://www.ynet.co.il/articles/0,7340,L-5450302,00.html",Apr 2019
+כולנו - הימין השפוי,slogan,slogan,Kulanu,always,https://he.wikipedia.org/wiki/הבחירות_לכנסת_העשרים_ואחת,Apr 2019
+משה כחלון - היחיד שבוחר בך,slogan,slogan,Kulanu,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+ליברמן. לא דופק חשבון,slogan,slogan,Yisrael Beiteinu,always,https://www.srugim.co.il/307151-307151,Apr 2019
+"גם ימין, גם חילוני",slogan,slogan,Yisrael Beiteinu,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+היחידה להגנת הדמוקרטיה,slogan,slogan,Hatnua,always,https://www.globes.co.il/news/article.aspx?did=1001270773,Apr 2019
+דרך חדשה,slogan,slogan,Zehut,marked,https://www.inn.co.il/news/392913,Apr 2019
+שמים ז' בקלפי,slogan,slogan,Zehut,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+ביבי צריך אריה חזק,slogan,slogan,Shas,always,https://www.hidabroot.org/article/1121583,Apr 2019
+"ש""ס – המזרח של עולם התורה",slogan,slogan,Shas,always,https://www.hidabroot.org/article/1121583,Apr 2019
+מתחילים ברגל ימין,slogan,slogan,Shas,marked,https://www.hidabroot.org/article/1120643,Apr 2019
+"זוכרים את מרן - מצביעים ש""ס",slogan,slogan,Shas,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+נוהרים לקלפיות,slogan,slogan,Hadash-Ta'al,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Apr 2019; Wikiquote
+Make Israel Great Again,slogan,slogan,Likud,always,https://forward.com/fast-forward/427734/likud-make-israel-great-again-trump-netanyahu/,Sep 2019
+"גנץ ולפיד שמאל חלש, נתניהו ימין חזק",slogan,slogan,Likud,always,https://www.ynet.co.il/news/article/5578465,Sep 2019
+הליכוד. לציונות הדתית יש בית,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+נתניהו. מנהיגות מוכחת,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+"רק ליכוד גדול, ימנע ממשלת שמאל",slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+ממשלת אחדות חילונית,slogan,slogan,Blue and White,always,https://www.makorrishon.co.il/news/170887,Sep 2019
+נתניהו דואג רק לנתניהו,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+בני אדם לפני הכל,slogan,slogan,Labor-Gesher,always,"https://www.ynet.co.il/articles/0,7340,L-5564213,00.html",Sep 2019
+בני אדם לפני הכול,slogan,slogan,Labor-Gesher,always,"https://www.ynet.co.il/articles/0,7340,L-5564213,00.html",Sep 2019
+"מהפקרה להשקעה, בני אדם לפני הכול",slogan,slogan,Labor-Gesher,always,https://www.ynet.co.il/news/article/5567779,Sep 2019
+כיפת ברזל חברתית,slogan,slogan,Labor-Gesher,always,https://www.ynet.co.il/news/article/5580927,Sep 2019
+ממשלת שינוי לישראל מול ממשלת אחדות ימנית,slogan,slogan,Democratic Camp,always,https://www.kan.org.il/item/?itemId=57011,Sep 2019
+אין לנו דמוקרטיה אחרת. נלחמים על ישראל,slogan,slogan,Democratic Camp,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+בלי ליכוד. זה בטוח,slogan,slogan,Democratic Camp,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+זה אומץ,slogan,slogan,Democratic Camp,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+מדינת בנימין נתניהו או מדינת ישראל,slogan,slogan,Israel Democratic Party,always,https://he.wikipedia.org/wiki/ישראל_דמוקרטית,Sep 2019
+ישראל רוצה ימינה,slogan,slogan,Yamina,always,https://www.inn.co.il/news/409903,Sep 2019
+יהדות. מנהיגה. ציונות,slogan,slogan,Yamina,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+רק ימינה גדולה תמנע שמאל בממשלה,slogan,slogan,Yamina,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+מושכים את הממשלה ימינה,slogan,slogan,Yamina,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+הפעם לא מתפשרים,slogan,slogan,Otzma Yehudit,always,https://news.walla.co.il/item/3245701,Sep 2019
+רק עם עוצמה יהודית יש ממשלה ימנית,slogan,slogan,Otzma Yehudit,always,https://www.ynet.co.il/news/article/5578465,Sep 2019
+Make Israel Normal Again,slogan,slogan,Yisrael Beiteinu,always,https://jta.org/quick-reads/an-israeli-political-party-is-running-on-the-slogan-make-israel-normal-again,Sep 2019
+"כן למדינה יהודית, לא למדינת הלכה",slogan,slogan,Yisrael Beiteinu,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+הכוח החברתי בממשלה,slogan,slogan,Shas,always,https://www.hidabroot.org/article/1127408,Sep 2019
+"מאבק משותף, עתיד משותף, רשימה משותפת",slogan,slogan,Joint List,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Sep 2019; Wikiquote
+ממשיכים לניצחון,slogan,slogan,Likud,always,https://www.srugim.co.il/412188-הליכוד-משיק-קמפיין-ממשיכים-לניצחון,Mar 2020
+"מח""ל או כלום",slogan,slogan,Likud,always,https://www.ynet.co.il/news/article/5681552,Mar 2020
+בלי אחמד טיבי אין לגנץ ממשלה,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+נתניהו. מנהיג לעתיד בטוח,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+ליכודניקים צאו להצביע,slogan,slogan,Likud,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+חייבים להתקדם,slogan,slogan,Blue and White,always,https://www.srugim.co.il/410935-כחול-לבן-חושפים-את-הקמפיין-חייבים-להתק,Mar 2020
+כחול לבן או ארדואן,slogan,slogan,Blue and White,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+לבחור באמת שלכם,slogan,slogan,Labor-Gesher-Meretz,always,https://www.israelhayom.co.il/article/729849,Mar 2020
+תבחרו באמת שלכם,slogan,slogan,Labor-Gesher-Meretz,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+ישראל מחכה לממשלה חדשה,slogan,slogan,Labor-Gesher-Meretz,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+רק פתק אמת יביא שינוי,slogan,slogan,Labor-Gesher-Meretz,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+"יש ימין בכאילו, יש ימין לפעמים, הימין החדש - ימין בטוח",slogan,slogan,New Right,always,https://www.israelhayom.co.il/article/716023,Mar 2020 (Dec 2019)
+יוצאים למערכת בחירות גורלית,slogan,slogan,Yamina,always,https://www.srugim.co.il/412681-מערכת-בחירות-גורלית-קמפיין-ימינה-יוצא,Mar 2020
+"מעשים, לא דיבורים",slogan,slogan,Yamina,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+עוצמה יהודית או בחירות בפעם הרביעית,slogan,slogan,Otzma Yehudit,always,https://www.srugim.co.il/420057-%D7%9E%D7%A9%D7%A0%D7%99%D7%9D-%D7%9B%D7%99%D7%95%D7%95%D7%9F-%D7%94%D7%A1%D7%9C%D7%95%D7%92%D7%9F-%D7%94%D7%97%D7%93%D7%A9-%D7%A9%D7%9C-%D7%A2%D7%95%D7%A6%D7%9E%D7%94-%D7%99%D7%94%D7%95%D7%93%D7%99,Mar 2020
+רק עם בן גביר יש ביבי,slogan,slogan,Otzma Yehudit,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+בן גביר. מילה זו מילה,slogan,slogan,Otzma Yehudit,always,https://he.wikiquote.org/wiki/סיסמאות_בפוליטיקה_הישראלית,Mar 2020; Wikiquote
+אריה צריך ביבי חזק,slogan,slogan,Shas,always,https://www.hidabroot.org/article/1132491,Mar 2020
+זה יהדות או כלום,slogan,slogan,United Torah Judaism,always,https://www.ynet.co.il/news/article/5681552,Mar 2020
+זכות הקיום,slogan,slogan,United Torah Judaism,marked,https://www.israelhayom.co.il/article/729849,Mar 2020
+ימין למהדרין,slogan,slogan,United Torah Judaism,always,https://he.wikipedia.org/wiki/הבחירות_לכנסת_העשרים_ושלוש,Mar 2020
+יאללה משותפת,slogan,slogan,Joint List,always,https://www.makorrishon.co.il/news/206045/,Mar 2020
+שמאל אמיתי זה הרשימה המשותפת,slogan,slogan,Joint List,always,https://www.makorrishon.co.il/news/206045/,Mar 2020
+מצביעים הפעם אחרת,slogan,slogan,Joint List,always,https://www.makorrishon.co.il/news/208367/,Mar 2020
+אבי ניסקורן,politician,name,Blue and White,always,,spelling found in the posts
+אוסמה סעדי,politician,name,Joint List and its parties,always,,spelling found in the posts
+אסנת מארק,politician,name,Likud,always,,spelling found in the posts
+אימן עודה,politician,name,Ayman Odeh,always,,spelling found in the posts
+אלי אללוף,politician,name,Kulanu,always,,spelling found in the posts
+אלי בן דהאן,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,spelling found in the posts
+ג'אבר עסקלה,politician,name,Joint List and its parties,always,,spelling found in the posts
+וליד טהא,politician,name,Joint List and its parties,always,,spelling found in the posts
+מיקי זהר,politician,name,Likud,always,,spelling found in the posts
+מיקי חימוביץ',politician,name,Blue and White,always,,spelling found in the posts
+מנצור עבאס,politician,name,Joint List and its parties,always,,spelling found in the posts
+נעה רוטמן,politician,name,Meretz or Democratic Camp,always,,spelling found in the posts
+סעיד אלכרומי,politician,name,Joint List and its parties,always,,spelling found in the posts
+עופר כסף,politician,name,Joint List and its parties,always,,spelling found in the posts
+רויטל סוייד,politician,name,Labor or Gesher,always,,spelling found in the posts
+תומה סלימאן,politician,name,Joint List and its parties,always,,spelling found in the posts
+צפורה לבני,politician,name,Tzipi Livni,always,,spelling found in the posts
+בני בנץ,politician,name,Benny Gantz,always,,spelling found in the posts
+הימין חדש,party,name,New Right,always,,spelling found in the posts
+המחנה הדמורטי,party,name,Democratic Camp,always,,spelling found in the posts
+Yariv Levin,politician,name,Likud,always,,spelling found in the posts
+Gila Gamliel,politician,name,Likud,always,,spelling found in the posts
+Yuli Edelstein,politician,name,Likud,always,,spelling found in the posts
+Israel Katz,politician,name,Likud,always,,spelling found in the posts
+Haim Katz,politician,name,Likud,always,,spelling found in the posts
+Yoav Gallant,politician,name,Likud,always,,spelling found in the posts
+Gilad Erdan,politician,name,Likud,always,,spelling found in the posts
+Amir Ohana,politician,name,Likud,always,,spelling found in the posts
+Zeev Elkin,politician,name,Likud,always,,spelling found in the posts
+Tzipi Hotovely,politician,name,Likud,always,,spelling found in the posts
+Tzachi Hanegbi,politician,name,Likud,always,,spelling found in the posts
+Avi Dichter,politician,name,Likud,always,,spelling found in the posts
+Ofir Akunis,politician,name,Likud,always,,spelling found in the posts
+Micki Zohar,politician,name,Likud,always,,spelling found in the posts
+Nir Barkat,politician,name,Likud,always,,spelling found in the posts
+Orna Barbivay,politician,name,Blue and White,always,,spelling found in the posts
+Gadi Yevarkan,politician,name,Blue and White,always,,spelling found in the posts
+Eitan Ginzburg,politician,name,Blue and White,always,,spelling found in the posts
+Idan Roll,politician,name,Blue and White,always,,spelling found in the posts
+Yorai Lahav Hertzanu,politician,name,Blue and White,always,,spelling found in the posts
+Yoaz Hendel,politician,name,Blue and White,always,,spelling found in the posts
+Zvi Hauser,politician,name,Blue and White,always,,spelling found in the posts
+Chili Tropper,politician,name,Blue and White,always,,spelling found in the posts
+Orit Farkash-Hacohen,politician,name,Blue and White,always,,spelling found in the posts
+Michal Cotler-Wunsh,politician,name,Blue and White,always,,spelling found in the posts
+Asaf Zamir,politician,name,Blue and White,always,,spelling found in the posts
+Ram Shefa,politician,name,Blue and White,always,,spelling found in the posts
+Boaz Toporovsky,politician,name,Blue and White,always,,spelling found in the posts
+Orly Froman,politician,name,Blue and White,always,,spelling found in the posts
+Karine Elharrar,politician,name,Blue and White,always,,spelling found in the posts
+Alon Schuster,politician,name,Blue and White,always,,spelling found in the posts
+Miki Haimovich,politician,name,Blue and White,always,,spelling found in the posts
+Yoel Razvozov,politician,name,Blue and White,always,,spelling found in the posts
+Yoav Segalovitz,politician,name,Blue and White,always,,spelling found in the posts
+Avi Nissenkorn,politician,name,Blue and White,always,,spelling found in the posts
+Gadeer Kamal Mreeh,politician,name,Blue and White,always,,spelling found in the posts
+Tali Ploskov,politician,name,Kulanu,always,,spelling found in the posts
+Yifat Shasha Biton,politician,name,Kulanu,always,,spelling found in the posts
+Oded Forer,politician,name,Yisrael Beiteinu,always,,spelling found in the posts
+Tal Rousso,politician,name,Labor or Gesher,always,,spelling found in the posts
+Dadi Perlmutter,politician,name,Labor or Gesher,always,,spelling found in the posts
+Michal Rozin,politician,name,Meretz or Democratic Camp,always,,spelling found in the posts
+Gilad Kariv,politician,name,Meretz or Democratic Camp,always,,spelling found in the posts
+Alona Barkat,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,spelling found in the posts
+Idit Silman,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,spelling found in the posts
+Roni Sassover,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,spelling found in the posts
+Matan Kahana,politician,name,"Union of Right-Wing Parties, New Right or Yamina",always,,spelling found in the posts
+Netanyhau,politician,name,Benjamin Netanyahu,always,,spelling found in the posts
+نتنياهو,politician,name,Benjamin Netanyahu,always,,spelling found in the posts
+نتانياهو,politician,name,Benjamin Netanyahu,always,,spelling found in the posts
+Биньямин Нетаниягу,politician,name,Benjamin Netanyahu,always,,spelling found in the posts
+Нетаниягу,politician,name,Benjamin Netanyahu,always,,spelling found in the posts
+بيبي,politician,nickname,Benjamin Netanyahu,always,,spelling found in the posts
+غانتس,politician,name,Benny Gantz,always,,spelling found in the posts
+جانتس,politician,name,Benny Gantz,always,,spelling found in the posts
+ليبرمان,politician,name,Avigdor Liberman,always,,spelling found in the posts
+سموتريتش,politician,name,Bezalel Smotrich,always,,spelling found in the posts
+سموتريتس,politician,name,Bezalel Smotrich,always,,spelling found in the posts
+غباي,politician,name,Avi Gabbay,always,,spelling found in the posts
+كحلون,politician,name,Moshe Kahlon,always,,spelling found in the posts
+براك,politician,name,Ehud Barak,always,,spelling found in the posts
+أيمن عودة,politician,name,Ayman Odeh,always,,spelling found in the posts
+عوفر كسيف,politician,name,Joint List and its parties,always,,spelling found in the posts
+عوفر كاسيف,politician,name,Joint List and its parties,always,,spelling found in the posts
+كسيف,politician,name,Joint List and its parties,always,,spelling found in the posts
+عايدة توما سليمان,politician,name,Joint List and its parties,always,,spelling found in the posts
+عايدة توما,politician,name,Joint List and its parties,always,,spelling found in the posts
+جبارين,politician,name,Joint List and its parties,always,,spelling found in the posts
+أحمد طيبي,politician,name,Joint List and its parties,always,,spelling found in the posts
+طيبي,politician,name,Joint List and its parties,always,,spelling found in the posts
+أردان,politician,name,Likud,always,,spelling found in the posts
+Юлия Малиновская,politician,name,Yisrael Beiteinu,always,,spelling found in the posts
+الليكود,party,name,Likud,always,,spelling found in the posts
+ليكود,party,name,Likud,always,,spelling found in the posts
+Ликуд,party,name,Likud,always,,spelling found in the posts
+ميرتس,party,name,Meretz,always,,spelling found in the posts
+حزب العمل,party,name,Labor,always,,spelling found in the posts
+حزب العمل جيشر,party,name,Labor-Gesher,always,,spelling found in the posts
+حزب العمل چيشير ميرتس,party,name,Labor-Gesher-Meretz,always,,spelling found in the posts
+حزب كحول لبان,party,name,Blue and White,always,,spelling found in the posts
+المعسكر الديمقراطي,party,name,Democratic Camp,always,,spelling found in the posts
+المعسكر الديموقراطي,party,name,Democratic Camp,always,,spelling found in the posts
+القائمة المشتركة,party,name,Joint List,always,,spelling found in the posts
+للقائمة المشتركة,party,name,Joint List,always,,spelling found in the posts
+قائمتنا المشتركة,party,name,Joint List,always,,spelling found in the posts
+סמוטריטש,politician,name,Bezalel Smotrich,always,,entered from the second list
+סמוט',politician,nickname,Bezalel Smotrich,always,,entered from the second list
+פיגלין,politician,name,Moshe Feiglin,always,,entered from the second list
+איבט,politician,nickname,Avigdor Liberman,always,,entered from the second list
+Либерман,politician,name,Avigdor Liberman,always,,entered from the second list
+ליברמן איווט,politician,name,Avigdor Liberman,always,,entered from the second list
+Ashkenazi,politician,name,Gabi Ashkenazi,marked,,entered from the second list
+מכלוף זוהר,politician,name,Likud,always,,entered from the second list
+גדיר מריח,politician,name,Blue and White,always,,entered from the second list
+גדיר כמאל מריח,politician,name,Blue and White,always,,entered from the second list
+סמי אבו שחאדה,politician,name,Joint List and its parties,always,,entered from the second list
+נאוה בוקר,politician,name,Likud,always,,entered from the second list
+בוקר,politician,name,Likud,marked,,entered from the second list; surname is an everyday word or a common surname
+ענת ברקו,politician,name,Likud,always,,entered from the second list
+ברקו,politician,name,Likud,always,,entered from the second list; bare surname
+אורן חזן,politician,name,Tzomet,always,,entered from the second list
+חזן,politician,name,Tzomet,marked,,entered from the second list; surname is an everyday word or a common surname
+גל הירש,politician,name,Magen,always,,entered from the second list
+הירש,politician,name,Magen,marked,,entered from the second list; surname is an everyday word or a common surname
+איתן כבל,politician,name,Labor or Gesher,always,,entered from the second list
+כבל,politician,name,Labor or Gesher,marked,,entered from the second list; surname is an everyday word or a common surname
+סאלח סעד,politician,name,Labor or Gesher,always,,entered from the second list
+סעד,politician,name,Labor or Gesher,marked,,entered from the second list; surname is an everyday word or a common surname
+נחמן שי,politician,name,Labor or Gesher,always,,entered from the second list
+מוסי רז,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+רז,politician,name,Meretz or Democratic Camp,marked,,entered from the second list; surname is an everyday word or a common surname
+עלי סלאלחה,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+סלאלחה,politician,name,Meretz or Democratic Camp,always,,entered from the second list; bare surname
+אבי בוסקילה,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+בוסקילה,politician,name,Meretz or Democratic Camp,marked,,entered from the second list; surname is an everyday word or a common surname
+גבי לסקי,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+לסקי,politician,name,Meretz or Democratic Camp,always,,entered from the second list; bare surname
+אמילי מואטי,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+מואטי,politician,name,Meretz or Democratic Camp,always,,entered from the second list; bare surname
+יעל כהן-פארן,politician,name,Meretz or Democratic Camp,always,,entered from the second list
+כהן-פארן,politician,name,Meretz or Democratic Camp,always,,entered from the second list; bare surname
+מירב בן ארי,politician,name,Kulanu,always,,entered from the second list
+אכרם חסון,politician,name,Kulanu,always,,entered from the second list
+חסון,politician,name,Kulanu,marked,,entered from the second list; surname is an everyday word or a common surname
+קרולין גליק,politician,name,New Right,always,,entered from the second list
+גליק,politician,name,New Right,always,,entered from the second list; bare surname
+קרוליין גליק,politician,name,New Right,always,,entered from the second list
+שי מלכה,politician,name,Zehut,always,,entered from the second list
+מלכה,politician,name,Zehut,marked,,entered from the second list; surname is an everyday word or a common surname
+ליבי מולד,politician,name,Zehut,always,,entered from the second list
+מולד,politician,name,Zehut,marked,,entered from the second list; surname is an everyday word or a common surname
+רפי מינס,politician,name,Zehut,always,,entered from the second list
+מינס,politician,name,Zehut,always,,entered from the second list; bare surname
+"כחל""ב",party,name,Blue and White,always,,entered from the second list
+איחוד מפלגות ימין,party,name,Union of Right-Wing Parties,always,,entered from the second list
+מחנה דמוקרטי,party,name,Democratic Camp,always,,entered from the second list
+"המחנ""ד",party,name,Democratic Camp,always,,entered from the second list
+ימין חדש,party,name,New Right,always,,entered from the second list
+בית יהודי,party,name,Jewish Home,always,,entered from the second list
+איחוד לאומי,party,name,National Union,always,,entered from the second list
+תנועה ירוקה,party,name,Green Movement,always,,entered from the second list
+מחנה ציוני,party,name,Zionist Union,marked,,entered from the second list; everyday phrase
+רשימה משותפת,party,name,Joint List,marked,,entered from the second list; everyday phrase
+הרשימה הערבית המשותפת,party,name,Joint List,always,,entered from the second list
+חדש תעל,party,name,Hadash-Ta'al,always,,entered from the second list
+רעם בלד,party,name,Ra'am-Balad,always,,entered from the second list
+שס,party,name,Shas,always,,entered from the second list
+תעל,party,name,Ta'al,always,,entered from the second list
+התנועה הערבית להתחדשות,party,name,Ta'al,always,,entered from the second list
+בלד,party,name,Balad,always,,entered from the second list
+חזית דמוקרטית לשלום ולשוויון,party,name,Hadash,always,,entered from the second list
+الجبهة,party,name,Hadash,marked,,entered from the second list; everyday word
+יהדות התורה והשבת,party,name,United Torah Judaism,always,,entered from the second list
+НДИ,party,name,Yisrael Beiteinu,always,,entered from the second list
+Yisrael Beytenu,party,name,Yisrael Beiteinu,always,,entered from the second list
+נעם,party,name,Noam,marked,,entered from the second list; everyday word
+מגן,party,name,Magen,marked,,entered from the second list; everyday word
+צומת,party,name,Tzomet,marked,,entered from the second list; everyday word
+הימין החילוני,party,name,Secular Right,marked,,entered from the second list; everyday word
+אדום לבן,party,name,Red and White,marked,,entered from the second list; everyday word
+קול הנשים,party,name,Women's Voice,marked,,entered from the second list; everyday word
+דעם,party,name,Da'am,always,,entered from the second list
+"לא פרץ ולא מרצ יחליפו את נתניהו, כחול לבן דווקא כן",slogan,slogan,Blue and White,always,https://www.ynet.co.il/news/article/5578465,Sep 2019; entered from the second list
+הפעם מרצ,slogan,slogan,Meretz,always,https://www.ynet.co.il/news/article/5547354,Sep 2019; entered from the second list
+זה מהפך,slogan,slogan,Meretz,always,"https://www.ynet.co.il/articles/mobile/0,7340,L-5476900,00.html","Apr 2019, repeated on the billboards; entered from the second list"
+רק כחלון היחיד שאכפת לו,slogan,slogan,Kulanu,always,https://www.hidabroot.org/article/1120592,Apr 2019; entered from the second list
+כחלון היחיד שאכפת לו,slogan,slogan,Kulanu,always,https://www.hidabroot.org/article/1120592,Apr 2019; entered from the second list
+למה רק כחלון דאג למשפחה שלך,slogan,slogan,Kulanu,always,https://www.srugim.co.il/307603-כחלון-2,Apr 2019; entered from the second list
+יהודי ישראלי ימני,slogan,slogan,New Right,always,https://www.walla.co.il/news/israel/3219152,"Apr 2019, spelled out as three words; entered from the second list"
+ממשיכים לנצחון,slogan,slogan,Likud,always,https://www.srugim.co.il/412188-הליכוד-משיק-קמפיין-ממשיכים-לניצחון,"Mar 2020, spelling; entered from the second list"

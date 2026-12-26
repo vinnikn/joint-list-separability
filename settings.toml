@@ -1,0 +1,88 @@
+# Every setting of the study. The code reads them from here (src/joint_lists/settings.py).
+#
+# Fixed by convention before any post inside a window was scored, with no tuning.
+#
+# Each value names its source. "methodology" is the study's methodology, as the report gives it.
+# "pilot" is checks/noise_check.py. "ours" marks a plain value that no source gives.
+#
+# src/joint_lists/settings.py lists the few fixed values that are constants in the code.
+
+[study]
+seed = 1  # ours; every random draw is derived from it and from the name of what is drawn
+samples = 100  # methodology: samples per pair and window
+folds = 5  # methodology: stratified cross-validation, with a new split for each sample
+fold_blocks = "post"  # methodology: posts are dealt to the folds one by one, not by week
+window_days = 45  # methodology: on each side of the formation date
+days_left_out = 0  # methodology: the windows start at the formation date
+min_posts = 15  # methodology: in each of an allied pair's four cells
+cap = 25  # methodology: the largest sample size, in posts per politician
+min_words = 5  # methodology: shorter posts are dropped
+cross_post_threshold = 0.8  # methodology: overlap (Jaccard) of the sets of character five-grams, 0.8 itself included
+remove_cross_posts = true  # methodology: they are counted, and dropped before scoring
+mask_branding = true  # methodology: with the terms of data/branding.csv
+band = [0.10, 0.90]  # methodology: the middle 80% of the reference pairs' changes
+percentile_method = "linear"  # numpy's default for the ends of a band
+shuffles = 1_000  # methodology: of the before and after labels within each politician, for each allied pair
+shuffle_samples = 10  # ours; samples per window in each shuffle, fewer than the 100 above to save time
+
+# Length, posting hour, weekday and media type.
+[study.non_text]
+C = 1.0  # scikit-learn's default
+solver = "lbfgs"  # scikit-learn's default
+
+# TF-IDF over character n-grams. The shuffled-label level uses it too.
+[study.baseline]
+analyzer = "char_wb"  # pilot: character n-grams inside words
+ngram_range = [2, 5]  # pilot
+sublinear_tf = true  # pilot
+min_df = 2  # pilot: posts of the training folds that must contain an n-gram
+C = 10.0  # pilot
+solver = "liblinear"  # pilot
+
+# The mean of the language model's last-layer token vectors (details in src/joint_lists/embedder.py).
+[study.proposed]
+C = 1.0  # scikit-learn's default
+solver = "lbfgs"  # scikit-learn's default
+
+[study.language_model]
+name = "onlplab/alephbert-base"  # methodology: AlephBERT, not fine-tuned
+revision = "1745fb3ff5137e41e9eb4d6246e0758f63b93e46"  # the full commit hash, pinned in December 2026
+
+# The runs after the main run: each is [study] with the one setting named here changed.
+[one_change."unmasked text"]
+mask_branding = false  # methodology
+
+[one_change."30-day windows"]
+window_days = 30  # methodology
+
+[one_change."week around the formation date left out"]
+days_left_out = 7  # methodology: seven days on each side
+
+[one_change."folds blocked by week"]
+fold_blocks = "week"  # methodology
+
+[one_change."cross-posts kept"]
+remove_cross_posts = false  # methodology
+
+[one_change."DictaBERT"]
+language_model = { name = "dicta-il/dictabert", revision = "8884c6db002aba4002ee638fe4070c92e9ffbbf1" }  # methodology
+
+# The detection limit and the false-alarm rate. The mock date is the middle of each span. The sample sizes are those
+# that occur among the allied pairs, so they are read from the pair table and are not set here.
+[first_experiment]
+spans = [[2019-04-08, 2019-06-10], [2019-09-13, 2019-11-29]]  # the second date is the day after the last
+trials = 10_000  # ours; per case, which leaves a share of 0.8 uncertain by 0.004 (one standard error)
+comparison_pairs = [7, 11, 35]  # methodology: the sizes of the joint lists' comparison sets
+neighbour_pairs = [3, 6, 8, 16]  # methodology: the sizes of their neighbour sets
+planted_direction = "convergence"  # ours; the change the study asks about, so the stand-in's accuracy is lowered
+planted_step = 0.01  # ours; planted changes in accuracy: 0, 0.01, 0.02 and so on
+planted_largest = 0.50  # ours; from perfect separability to chance, the largest change there can be
+flagged_share = 0.8  # methodology: the detection limit is the smallest planted change flagged in at least this share of trials
+
+# How far the accuracy of the shuffled-label level may lie from 0.5, on either side, before it counts as a leak.
+[shuffled_level]
+tolerance = 0.02  # ours; of the mean over all pairs, windows and samples of the first experiment, at each sample size
+pair_tolerance = 0.05  # ours; for the main run's flag: of one pair's mean over its samples in one window, whose chance spread is about 0.012 on synthetic posts
+
+[commenter_overlap]
+hyperactive_share = 0.01  # methodology: the most active one percent of accounts by number of comments

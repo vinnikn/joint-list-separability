@@ -1,0 +1,2 @@
+# No line-ending conversion on any system: the frozen files and the tables are compared by their bytes.
+* -text

@@ -1,0 +1,371 @@
+case,pair,kind,joint_list,a_before,a_before_now,b_before,b_before_now,a_after,a_after_now,b_after,b_after_now,size,size_now,testable,testable_now,reason_now
+Blue and White: Benny Gantz - Yair Lapid,Amir Peretz - Ayelet Shaked,comparison,Blue and White,0,0,37,36,0,0,99,97,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Amir Peretz - Benny Gantz,neighbour,Blue and White,0,0,59,59,0,0,140,135,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Amir Peretz - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,39,39,0,0,94,90,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Amir Peretz - Naftali Bennett,comparison,Blue and White,0,0,61,60,0,0,116,114,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Amir Peretz - Yair Lapid,neighbour,Blue and White,0,0,35,35,0,0,92,91,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Aryeh Deri - Ayelet Shaked,comparison,Blue and White,0,0,37,36,0,0,99,97,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Aryeh Deri - Naftali Bennett,comparison,Blue and White,0,0,61,60,0,0,116,114,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Avi Gabbay - Ayelet Shaked,comparison,Blue and White,80,80,37,36,141,141,99,97,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avi Gabbay - Benny Gantz,neighbour,Blue and White,80,80,59,59,141,141,140,135,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avi Gabbay - Moshe Bogie Ya'alon,neighbour,Blue and White,80,80,39,39,141,141,94,90,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avi Gabbay - Naftali Bennett,comparison,Blue and White,80,80,61,60,141,141,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avi Gabbay - Yair Lapid,neighbour,Blue and White,80,80,35,35,141,141,92,91,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avigdor Liberman - Ayelet Shaked,comparison,Blue and White,39,39,37,36,71,71,99,97,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Avigdor Liberman - Naftali Bennett,comparison,Blue and White,39,39,61,60,71,71,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Benjamin Netanyahu,comparison,Blue and White,37,36,126,126,99,97,227,227,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Itzik Shmuli,comparison,Blue and White,37,36,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Merav Michaeli,comparison,Blue and White,37,36,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Miri Regev,comparison,Blue and White,37,36,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Miri Regev before (0), Miri Regev after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Moshe Feiglin,comparison,Blue and White,37,36,35,35,99,97,90,90,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Moshe kahalon,comparison,Blue and White,37,36,40,40,99,97,85,85,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Naftali Bennett,standing,Blue and White,37,36,61,60,99,97,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Nitzan Horowitz,comparison,Blue and White,37,36,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Orly Levy-Abkasis,comparison,Blue and White,37,36,34,34,99,97,82,82,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Stav Shaffir,comparison,Blue and White,37,36,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Ayelet Shaked - Tamar Zandberg,comparison,Blue and White,37,36,26,26,99,97,53,53,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Benjamin Netanyahu - Naftali Bennett,comparison,Blue and White,126,126,61,60,227,227,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Itzik Shmuli,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Merav Michaeli,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Moshe Bogie Ya'alon,standing,Blue and White,59,59,39,39,140,135,94,90,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Nitzan Horowitz,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Stav Shaffir,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Tamar Zandberg,neighbour,Blue and White,59,59,26,26,140,135,53,53,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Benny Gantz - Yair Lapid,allied,Blue and White,59,59,35,35,140,135,92,91,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Itzik Shmuli - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,39,39,0,0,94,90,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Itzik Shmuli - Naftali Bennett,comparison,Blue and White,0,0,61,60,0,0,116,114,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Itzik Shmuli - Yair Lapid,neighbour,Blue and White,0,0,35,35,0,0,92,91,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Merav Michaeli - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,39,39,0,0,94,90,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Merav Michaeli - Naftali Bennett,comparison,Blue and White,0,0,61,60,0,0,116,114,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Merav Michaeli - Yair Lapid,neighbour,Blue and White,0,0,35,35,0,0,92,91,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Miri Regev - Naftali Bennett,comparison,Blue and White,0,0,61,60,0,0,116,114,25,25,False,False,"fewer than 25 posts: Miri Regev before (0), Miri Regev after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Blue and White,39,39,0,0,94,90,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Moshe Bogie Ya'alon - Stav Shaffir,neighbour,Blue and White,39,39,0,0,94,90,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Blue and White,39,39,26,26,94,90,53,53,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Moshe Feiglin - Naftali Bennett,comparison,Blue and White,35,35,61,60,90,90,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Moshe kahalon - Naftali Bennett,comparison,Blue and White,40,40,61,60,85,85,116,114,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Naftali Bennett - Nitzan Horowitz,comparison,Blue and White,61,60,0,0,116,114,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Naftali Bennett - Orly Levy-Abkasis,comparison,Blue and White,61,60,34,34,116,114,82,82,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Naftali Bennett - Stav Shaffir,comparison,Blue and White,61,60,0,0,116,114,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Naftali Bennett - Tamar Zandberg,comparison,Blue and White,61,60,26,26,116,114,53,53,25,25,True,True,
+Blue and White: Benny Gantz - Yair Lapid,Nitzan Horowitz - Yair Lapid,neighbour,Blue and White,0,0,35,35,0,0,92,91,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Stav Shaffir - Yair Lapid,neighbour,Blue and White,0,0,35,35,0,0,92,91,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Benny Gantz - Yair Lapid,Tamar Zandberg - Yair Lapid,neighbour,Blue and White,26,26,35,35,53,53,92,91,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Amir Peretz - Ayelet Shaked,comparison,Blue and White,0,0,49,48,0,0,99,97,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Amir Peretz - Benny Gantz,neighbour,Blue and White,0,0,59,59,0,0,140,135,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Amir Peretz - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,55,55,0,0,94,90,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Amir Peretz - Naftali Bennett,comparison,Blue and White,0,0,81,80,0,0,116,114,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Amir Peretz - Yair Lapid,neighbour,Blue and White,0,0,53,53,0,0,92,91,25,25,False,False,"fewer than 25 posts: Amir Peretz before (0), Amir Peretz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Aryeh Deri - Ayelet Shaked,comparison,Blue and White,0,0,49,48,0,0,99,97,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Aryeh Deri - Naftali Bennett,comparison,Blue and White,0,0,81,80,0,0,116,114,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avi Gabbay - Ayelet Shaked,comparison,Blue and White,111,111,49,48,141,141,99,97,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avi Gabbay - Benny Gantz,neighbour,Blue and White,111,111,59,59,141,141,140,135,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avi Gabbay - Moshe Bogie Ya'alon,neighbour,Blue and White,111,111,55,55,141,141,94,90,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avi Gabbay - Naftali Bennett,comparison,Blue and White,111,111,81,80,141,141,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avi Gabbay - Yair Lapid,neighbour,Blue and White,111,111,53,53,141,141,92,91,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avigdor Liberman - Ayelet Shaked,comparison,Blue and White,53,53,49,48,71,71,99,97,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Avigdor Liberman - Naftali Bennett,comparison,Blue and White,53,53,81,80,71,71,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Benjamin Netanyahu,comparison,Blue and White,49,48,170,170,99,97,227,227,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Itzik Shmuli,comparison,Blue and White,49,48,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Merav Michaeli,comparison,Blue and White,49,48,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Miri Regev,comparison,Blue and White,49,48,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Miri Regev before (0), Miri Regev after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Moshe Feiglin,comparison,Blue and White,49,48,46,46,99,97,90,90,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Moshe kahalon,comparison,Blue and White,49,48,55,55,99,97,85,85,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Naftali Bennett,standing,Blue and White,49,48,81,80,99,97,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Nitzan Horowitz,comparison,Blue and White,49,48,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Orly Levy-Abkasis,comparison,Blue and White,49,48,36,36,99,97,82,82,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Stav Shaffir,comparison,Blue and White,49,48,0,0,99,97,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Ayelet Shaked - Tamar Zandberg,comparison,Blue and White,49,48,27,27,99,97,53,53,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benjamin Netanyahu - Naftali Bennett,comparison,Blue and White,170,170,81,80,227,227,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Itzik Shmuli,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Merav Michaeli,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Moshe Bogie Ya'alon,standing,Blue and White,59,59,55,55,140,135,94,90,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Nitzan Horowitz,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Stav Shaffir,neighbour,Blue and White,59,59,0,0,140,135,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Benny Gantz - Tamar Zandberg,neighbour,Blue and White,59,59,27,27,140,135,53,53,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Itzik Shmuli - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,55,55,0,0,94,90,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Itzik Shmuli - Naftali Bennett,comparison,Blue and White,0,0,81,80,0,0,116,114,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Itzik Shmuli - Yair Lapid,neighbour,Blue and White,0,0,53,53,0,0,92,91,25,25,False,False,"fewer than 25 posts: Itzik Shmuli before (0), Itzik Shmuli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Merav Michaeli - Moshe Bogie Ya'alon,neighbour,Blue and White,0,0,55,55,0,0,94,90,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Merav Michaeli - Naftali Bennett,comparison,Blue and White,0,0,81,80,0,0,116,114,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Merav Michaeli - Yair Lapid,neighbour,Blue and White,0,0,53,53,0,0,92,91,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (0), Merav Michaeli after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Miri Regev - Naftali Bennett,comparison,Blue and White,0,0,81,80,0,0,116,114,25,25,False,False,"fewer than 25 posts: Miri Regev before (0), Miri Regev after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Blue and White,55,55,0,0,94,90,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe Bogie Ya'alon - Stav Shaffir,neighbour,Blue and White,55,55,0,0,94,90,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Blue and White,55,55,27,27,94,90,53,53,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe Bogie Ya'alon - Yair Lapid,allied,Blue and White,55,55,53,53,94,90,92,91,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe Feiglin - Naftali Bennett,comparison,Blue and White,46,46,81,80,90,90,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Moshe kahalon - Naftali Bennett,comparison,Blue and White,55,55,81,80,85,85,116,114,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Naftali Bennett - Nitzan Horowitz,comparison,Blue and White,81,80,0,0,116,114,0,0,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Naftali Bennett - Orly Levy-Abkasis,comparison,Blue and White,81,80,36,36,116,114,82,82,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Naftali Bennett - Stav Shaffir,comparison,Blue and White,81,80,0,0,116,114,0,0,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Naftali Bennett - Tamar Zandberg,comparison,Blue and White,81,80,27,27,116,114,53,53,25,25,True,True,
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Nitzan Horowitz - Yair Lapid,neighbour,Blue and White,0,0,53,53,0,0,92,91,25,25,False,False,"fewer than 25 posts: Nitzan Horowitz before (0), Nitzan Horowitz after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Stav Shaffir - Yair Lapid,neighbour,Blue and White,0,0,53,53,0,0,92,91,25,25,False,False,"fewer than 25 posts: Stav Shaffir before (0), Stav Shaffir after (0)"
+Blue and White: Moshe Bogie Ya'alon - Yair Lapid,Tamar Zandberg - Yair Lapid,neighbour,Blue and White,27,27,53,53,53,53,92,91,25,25,True,True,
+Democratic Camp: Ehud Barak - Nitzan Horowitz,Ehud Barak - Nitzan Horowitz,allied,Democratic Camp,111,111,0,0,142,141,91,91,,,False,False,fewer than 15 posts: Nitzan Horowitz before (0)
+Democratic Camp: Ehud Barak - Stav Shaffir,Ehud Barak - Stav Shaffir,allied,Democratic Camp,111,111,0,0,142,141,63,63,,,False,False,fewer than 15 posts: Stav Shaffir before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Aryeh Deri - Benjamin Netanyahu,comparison,Democratic Camp,0,0,152,152,13,13,168,167,18,18,False,False,"fewer than 18 posts: Aryeh Deri before (0), Aryeh Deri after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Aryeh Deri - Benny Gantz,comparison,Democratic Camp,0,0,75,75,13,13,133,132,18,18,False,False,"fewer than 18 posts: Aryeh Deri before (0), Aryeh Deri after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Democratic Camp,0,0,68,68,13,13,98,97,18,18,False,False,"fewer than 18 posts: Aryeh Deri before (0), Aryeh Deri after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Aryeh Deri - Moshe kahalon,comparison,Democratic Camp,0,0,13,13,13,13,14,13,18,18,False,False,"fewer than 18 posts: Aryeh Deri before (0), Aryeh Deri after (13), Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Avigdor Liberman - Benjamin Netanyahu,comparison,Democratic Camp,42,42,152,152,58,58,168,167,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Avigdor Liberman - Benny Gantz,comparison,Democratic Camp,42,42,75,75,58,58,133,132,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Democratic Camp,42,42,68,68,58,58,98,97,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Avigdor Liberman - Moshe kahalon,comparison,Democratic Camp,42,42,13,13,58,58,14,13,18,18,False,False,"fewer than 18 posts: Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Benny Gantz,comparison,Democratic Camp,152,152,75,75,168,167,133,132,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Gabi Ashkenazi,comparison,Democratic Camp,152,152,0,0,168,167,48,48,18,18,False,False,fewer than 18 posts: Gabi Ashkenazi before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Miri Regev,standing,Democratic Camp,152,152,0,0,168,167,70,70,18,18,False,False,fewer than 18 posts: Miri Regev before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Democratic Camp,152,152,68,68,168,167,98,97,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Moshe kahalon,standing,Democratic Camp,152,152,13,13,168,167,14,13,18,18,False,False,"fewer than 18 posts: Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benjamin Netanyahu - Yair Lapid,comparison,Democratic Camp,152,152,96,96,168,167,98,98,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Ehud Barak,neighbour,Democratic Camp,75,75,111,111,133,132,142,141,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Gabi Ashkenazi,standing,Democratic Camp,75,75,0,0,133,132,48,48,18,18,False,False,fewer than 18 posts: Gabi Ashkenazi before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Miri Regev,comparison,Democratic Camp,75,75,0,0,133,132,70,70,18,18,False,False,fewer than 18 posts: Miri Regev before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Moshe Bogie Ya'alon,standing,Democratic Camp,75,75,68,68,133,132,98,97,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Moshe kahalon,comparison,Democratic Camp,75,75,13,13,133,132,14,13,18,18,False,False,"fewer than 18 posts: Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Nitzan Horowitz,neighbour,Democratic Camp,75,75,0,0,133,132,91,91,18,18,False,False,fewer than 18 posts: Nitzan Horowitz before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Stav Shaffir,neighbour,Democratic Camp,75,75,0,0,133,132,63,63,18,18,False,False,fewer than 18 posts: Stav Shaffir before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Tamar Zandberg,neighbour,Democratic Camp,75,75,36,36,133,132,18,18,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Benny Gantz - Yair Lapid,standing,Democratic Camp,75,75,96,96,133,132,98,98,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Ehud Barak - Gabi Ashkenazi,neighbour,Democratic Camp,111,111,0,0,142,141,48,48,18,18,False,False,fewer than 18 posts: Gabi Ashkenazi before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Ehud Barak - Moshe Bogie Ya'alon,neighbour,Democratic Camp,111,111,68,68,142,141,98,97,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Ehud Barak - Tamar Zandberg,allied,Democratic Camp,111,111,36,36,142,141,18,18,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Ehud Barak - Yair Lapid,neighbour,Democratic Camp,111,111,96,96,142,141,98,98,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Democratic Camp,0,0,68,68,48,48,98,97,18,18,False,False,fewer than 18 posts: Gabi Ashkenazi before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Gabi Ashkenazi - Moshe kahalon,comparison,Democratic Camp,0,0,13,13,48,48,14,13,18,18,False,False,"fewer than 18 posts: Gabi Ashkenazi before (0), Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Miri Regev - Moshe Bogie Ya'alon,comparison,Democratic Camp,0,0,68,68,70,70,98,97,18,18,False,False,fewer than 18 posts: Miri Regev before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Miri Regev - Moshe kahalon,standing,Democratic Camp,0,0,13,13,70,70,14,13,18,18,False,False,"fewer than 18 posts: Miri Regev before (0), Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe Bogie Ya'alon - Moshe kahalon,comparison,Democratic Camp,68,68,13,13,98,97,14,13,18,18,False,False,"fewer than 18 posts: Moshe kahalon before (13), Moshe kahalon after (13)"
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Democratic Camp,68,68,0,0,98,97,91,91,18,18,False,False,fewer than 18 posts: Nitzan Horowitz before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe Bogie Ya'alon - Stav Shaffir,neighbour,Democratic Camp,68,68,0,0,98,97,63,63,18,18,False,False,fewer than 18 posts: Stav Shaffir before (0)
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Democratic Camp,68,68,36,36,98,97,18,18,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe Bogie Ya'alon - Yair Lapid,standing,Democratic Camp,68,68,96,96,98,97,98,98,18,18,True,True,
+Democratic Camp: Ehud Barak - Tamar Zandberg,Moshe kahalon - Yair Lapid,comparison,Democratic Camp,13,13,96,96,14,13,98,98,18,18,False,False,"fewer than 18 posts: Moshe kahalon before (13), Moshe kahalon after (13)"
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Amir Peretz - Benny Gantz,neighbour,Labor-Gesher-Meretz,23,23,68,67,30,30,162,160,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Amir Peretz - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,23,23,35,34,30,30,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Aryeh Deri - Benny Gantz,comparison,Labor-Gesher-Meretz,18,18,68,67,23,23,162,160,23,23,False,False,fewer than 23 posts: Aryeh Deri before (18)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,18,18,35,34,23,23,59,57,23,23,False,False,fewer than 23 posts: Aryeh Deri before (18)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Avigdor Liberman - Benny Gantz,comparison,Labor-Gesher-Meretz,44,44,68,67,56,56,162,160,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,44,44,35,34,56,56,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benjamin Netanyahu - Benny Gantz,comparison,Labor-Gesher-Meretz,155,155,68,67,225,225,162,160,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,155,155,35,34,225,225,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Gabi Ashkenazi,standing,Labor-Gesher-Meretz,68,67,19,19,162,160,46,46,23,23,False,False,fewer than 23 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Itzik Shmuli,neighbour,Labor-Gesher-Meretz,68,67,47,47,162,160,41,41,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Merav Michaeli,neighbour,Labor-Gesher-Meretz,68,67,10,10,162,160,20,20,23,23,False,False,"fewer than 23 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Miri Regev,comparison,Labor-Gesher-Meretz,68,67,83,83,162,160,99,99,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,68,67,35,34,162,160,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,68,67,34,34,162,160,65,65,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,68,67,22,22,162,160,32,32,23,23,False,False,fewer than 23 posts: Orly Levy-Abkasis before (22)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,68,67,12,12,162,160,11,11,23,23,False,False,"fewer than 23 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Benny Gantz - Yair Lapid,standing,Labor-Gesher-Meretz,68,67,59,59,162,160,78,78,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,19,19,35,34,46,46,59,57,23,23,False,False,fewer than 23 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Itzik Shmuli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,47,47,35,34,41,41,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Merav Michaeli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,10,10,35,34,20,20,59,57,23,23,False,False,"fewer than 23 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Miri Regev - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,83,83,35,34,99,99,59,57,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,35,34,34,34,59,57,65,65,23,23,True,True,
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Moshe Bogie Ya'alon - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,35,34,22,22,59,57,32,32,23,23,False,False,fewer than 23 posts: Orly Levy-Abkasis before (22)
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,35,34,12,12,59,57,11,11,23,23,False,False,"fewer than 23 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Amir Peretz - Nitzan Horowitz,Moshe Bogie Ya'alon - Yair Lapid,standing,Labor-Gesher-Meretz,35,34,59,59,59,57,78,78,23,23,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Amir Peretz - Benny Gantz,neighbour,Labor-Gesher-Meretz,23,23,68,67,30,30,162,160,25,25,False,False,fewer than 25 posts: Amir Peretz before (23)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Amir Peretz - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,23,23,35,34,30,30,59,57,25,25,False,False,fewer than 25 posts: Amir Peretz before (23)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Aryeh Deri - Benny Gantz,comparison,Labor-Gesher-Meretz,18,18,68,67,23,23,162,160,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (18), Aryeh Deri after (23)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,18,18,35,34,23,23,59,57,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (18), Aryeh Deri after (23)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Avigdor Liberman - Benny Gantz,comparison,Labor-Gesher-Meretz,44,44,68,67,56,56,162,160,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,44,44,35,34,56,56,59,57,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benjamin Netanyahu - Benny Gantz,comparison,Labor-Gesher-Meretz,155,155,68,67,225,225,162,160,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,155,155,35,34,225,225,59,57,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Gabi Ashkenazi,standing,Labor-Gesher-Meretz,68,67,19,19,162,160,46,46,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Itzik Shmuli,neighbour,Labor-Gesher-Meretz,68,67,47,47,162,160,41,41,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Merav Michaeli,neighbour,Labor-Gesher-Meretz,68,67,10,10,162,160,20,20,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Miri Regev,comparison,Labor-Gesher-Meretz,68,67,83,83,162,160,99,99,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,68,67,35,34,162,160,59,57,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,68,67,34,34,162,160,65,65,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,68,67,22,22,162,160,32,32,25,25,False,False,fewer than 25 posts: Orly Levy-Abkasis before (22)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,68,67,12,12,162,160,11,11,25,25,False,False,"fewer than 25 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Benny Gantz - Yair Lapid,standing,Labor-Gesher-Meretz,68,67,59,59,162,160,78,78,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,19,19,35,34,46,46,59,57,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Itzik Shmuli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,47,47,35,34,41,41,59,57,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Merav Michaeli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,10,10,35,34,20,20,59,57,25,25,False,False,"fewer than 25 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Miri Regev - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,83,83,35,34,99,99,59,57,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,35,34,34,34,59,57,65,65,25,25,True,True,
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Moshe Bogie Ya'alon - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,35,34,22,22,59,57,32,32,25,25,False,False,fewer than 25 posts: Orly Levy-Abkasis before (22)
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,35,34,12,12,59,57,11,11,25,25,False,False,"fewer than 25 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Itzik Shmuli - Nitzan Horowitz,Moshe Bogie Ya'alon - Yair Lapid,standing,Labor-Gesher-Meretz,35,34,59,59,59,57,78,78,25,25,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Amir Peretz - Benny Gantz,neighbour,Labor-Gesher-Meretz,23,23,68,67,30,30,162,160,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Amir Peretz - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,23,23,35,34,30,30,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Aryeh Deri - Benny Gantz,comparison,Labor-Gesher-Meretz,18,18,68,67,23,23,162,160,22,22,False,False,fewer than 22 posts: Aryeh Deri before (18)
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,18,18,35,34,23,23,59,57,22,22,False,False,fewer than 22 posts: Aryeh Deri before (18)
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Avigdor Liberman - Benny Gantz,comparison,Labor-Gesher-Meretz,44,44,68,67,56,56,162,160,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,44,44,35,34,56,56,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benjamin Netanyahu - Benny Gantz,comparison,Labor-Gesher-Meretz,155,155,68,67,225,225,162,160,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,155,155,35,34,225,225,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Gabi Ashkenazi,standing,Labor-Gesher-Meretz,68,67,19,19,162,160,46,46,22,22,False,False,fewer than 22 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Itzik Shmuli,neighbour,Labor-Gesher-Meretz,68,67,47,47,162,160,41,41,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Merav Michaeli,neighbour,Labor-Gesher-Meretz,68,67,10,10,162,160,20,20,22,22,False,False,"fewer than 22 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Miri Regev,comparison,Labor-Gesher-Meretz,68,67,83,83,162,160,99,99,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,68,67,35,34,162,160,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,68,67,34,34,162,160,65,65,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,68,67,22,22,162,160,32,32,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,68,67,12,12,162,160,11,11,22,22,False,False,"fewer than 22 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Benny Gantz - Yair Lapid,standing,Labor-Gesher-Meretz,68,67,59,59,162,160,78,78,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Labor-Gesher-Meretz,19,19,35,34,46,46,59,57,22,22,False,False,fewer than 22 posts: Gabi Ashkenazi before (19)
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Itzik Shmuli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,47,47,35,34,41,41,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Merav Michaeli - Moshe Bogie Ya'alon,neighbour,Labor-Gesher-Meretz,10,10,35,34,20,20,59,57,22,22,False,False,"fewer than 22 posts: Merav Michaeli before (10), Merav Michaeli after (20)"
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Miri Regev - Moshe Bogie Ya'alon,comparison,Labor-Gesher-Meretz,83,83,35,34,99,99,59,57,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Moshe Bogie Ya'alon - Nitzan Horowitz,neighbour,Labor-Gesher-Meretz,35,34,34,34,59,57,65,65,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Moshe Bogie Ya'alon - Orly Levy-Abkasis,neighbour,Labor-Gesher-Meretz,35,34,22,22,59,57,32,32,22,22,True,True,
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Moshe Bogie Ya'alon - Tamar Zandberg,neighbour,Labor-Gesher-Meretz,35,34,12,12,59,57,11,11,22,22,False,False,"fewer than 22 posts: Tamar Zandberg before (12), Tamar Zandberg after (11)"
+Labor-Gesher-Meretz: Nitzan Horowitz - Orly Levy-Abkasis,Moshe Bogie Ya'alon - Yair Lapid,standing,Labor-Gesher-Meretz,35,34,59,59,59,57,78,78,22,22,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Benny Gantz,comparison,Yamina re-formed,17,17,71,70,23,23,171,169,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Bezazel Smotrich,neighbour,Yamina re-formed,17,17,21,21,23,23,44,43,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina re-formed,17,17,33,32,23,23,66,64,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Rafi Peretz,neighbour,Yamina re-formed,17,17,37,37,23,23,35,34,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Benny Gantz,comparison,Yamina re-formed,45,45,71,70,57,57,171,169,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina re-formed,45,45,33,32,57,57,66,64,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Ayelet Shaked - Bezazel Smotrich,allied,Yamina re-formed,42,42,21,21,76,76,44,43,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Benny Gantz,comparison,Yamina re-formed,162,162,71,70,237,237,171,169,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina re-formed,162,162,21,21,237,237,44,43,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina re-formed,162,162,33,32,237,237,66,64,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina re-formed,162,162,37,37,237,237,35,34,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Gabi Ashkenazi,standing,Yamina re-formed,71,70,19,19,171,169,49,49,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Miri Regev,comparison,Yamina re-formed,71,70,84,84,171,169,101,101,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina re-formed,71,70,33,32,171,169,66,64,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Yair Lapid,standing,Yamina re-formed,71,70,58,58,171,169,84,84,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Bezazel Smotrich - Miri Regev,neighbour,Yamina re-formed,21,21,84,84,44,43,101,101,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Bezazel Smotrich - Rafi Peretz,standing,Yamina re-formed,21,21,37,37,44,43,35,34,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina re-formed,19,19,33,32,49,49,66,64,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina re-formed,84,84,33,32,101,101,66,64,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Miri Regev - Rafi Peretz,neighbour,Yamina re-formed,84,84,37,37,101,101,35,34,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Bezazel Smotrich,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina re-formed,33,32,58,58,66,64,84,84,21,21,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Aryeh Deri - Benny Gantz,comparison,Yamina re-formed,17,17,71,70,23,23,171,169,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Aryeh Deri - Bezazel Smotrich,neighbour,Yamina re-formed,17,17,21,21,23,23,44,43,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23), Bezazel Smotrich before (21)"
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina re-formed,17,17,33,32,23,23,66,64,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Aryeh Deri - Rafi Peretz,neighbour,Yamina re-formed,17,17,37,37,23,23,35,34,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Avigdor Liberman - Benny Gantz,comparison,Yamina re-formed,45,45,71,70,57,57,171,169,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina re-formed,45,45,33,32,57,57,66,64,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Ayelet Shaked - Rafi Peretz,allied,Yamina re-formed,42,42,37,37,76,76,35,34,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benjamin Netanyahu - Benny Gantz,comparison,Yamina re-formed,162,162,71,70,237,237,171,169,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina re-formed,162,162,21,21,237,237,44,43,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina re-formed,162,162,33,32,237,237,66,64,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina re-formed,162,162,37,37,237,237,35,34,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benny Gantz - Gabi Ashkenazi,standing,Yamina re-formed,71,70,19,19,171,169,49,49,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benny Gantz - Miri Regev,comparison,Yamina re-formed,71,70,84,84,171,169,101,101,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina re-formed,71,70,33,32,171,169,66,64,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Benny Gantz - Yair Lapid,standing,Yamina re-formed,71,70,58,58,171,169,84,84,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Bezazel Smotrich - Miri Regev,neighbour,Yamina re-formed,21,21,84,84,44,43,101,101,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Bezazel Smotrich - Rafi Peretz,standing,Yamina re-formed,21,21,37,37,44,43,35,34,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina re-formed,19,19,33,32,49,49,66,64,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina re-formed,84,84,33,32,101,101,66,64,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Miri Regev - Rafi Peretz,neighbour,Yamina re-formed,84,84,37,37,101,101,35,34,25,25,True,True,
+Yamina re-formed: Ayelet Shaked - Rafi Peretz,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina re-formed,33,32,58,58,66,64,84,84,25,25,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Benny Gantz,comparison,Yamina re-formed,17,17,71,70,23,23,171,169,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Bezazel Smotrich,neighbour,Yamina re-formed,17,17,21,21,23,23,44,43,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina re-formed,17,17,33,32,23,23,66,64,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Rafi Peretz,neighbour,Yamina re-formed,17,17,37,37,23,23,35,34,21,21,False,False,fewer than 21 posts: Aryeh Deri before (17)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Benny Gantz,comparison,Yamina re-formed,45,45,71,70,57,57,171,169,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina re-formed,45,45,33,32,57,57,66,64,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Benny Gantz,comparison,Yamina re-formed,162,162,71,70,237,237,171,169,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina re-formed,162,162,21,21,237,237,44,43,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina re-formed,162,162,33,32,237,237,66,64,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina re-formed,162,162,37,37,237,237,35,34,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Gabi Ashkenazi,standing,Yamina re-formed,71,70,19,19,171,169,49,49,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Miri Regev,comparison,Yamina re-formed,71,70,84,84,171,169,101,101,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina re-formed,71,70,33,32,171,169,66,64,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Yair Lapid,standing,Yamina re-formed,71,70,58,58,171,169,84,84,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Bezazel Smotrich - Miri Regev,neighbour,Yamina re-formed,21,21,84,84,44,43,101,101,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Bezazel Smotrich - Naftali Bennett,allied,Yamina re-formed,21,21,38,38,44,43,99,99,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Bezazel Smotrich - Rafi Peretz,standing,Yamina re-formed,21,21,37,37,44,43,35,34,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina re-formed,19,19,33,32,49,49,66,64,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina re-formed,84,84,33,32,101,101,66,64,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Miri Regev - Rafi Peretz,neighbour,Yamina re-formed,84,84,37,37,101,101,35,34,21,21,True,True,
+Yamina re-formed: Bezazel Smotrich - Naftali Bennett,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina re-formed,33,32,58,58,66,64,84,84,21,21,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Aryeh Deri - Benny Gantz,comparison,Yamina re-formed,17,17,71,70,23,23,171,169,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Aryeh Deri - Bezazel Smotrich,neighbour,Yamina re-formed,17,17,21,21,23,23,44,43,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23), Bezazel Smotrich before (21)"
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina re-formed,17,17,33,32,23,23,66,64,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Aryeh Deri - Rafi Peretz,neighbour,Yamina re-formed,17,17,37,37,23,23,35,34,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (17), Aryeh Deri after (23)"
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Avigdor Liberman - Benny Gantz,comparison,Yamina re-formed,45,45,71,70,57,57,171,169,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina re-formed,45,45,33,32,57,57,66,64,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benjamin Netanyahu - Benny Gantz,comparison,Yamina re-formed,162,162,71,70,237,237,171,169,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina re-formed,162,162,21,21,237,237,44,43,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina re-formed,162,162,33,32,237,237,66,64,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina re-formed,162,162,37,37,237,237,35,34,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benny Gantz - Gabi Ashkenazi,standing,Yamina re-formed,71,70,19,19,171,169,49,49,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benny Gantz - Miri Regev,comparison,Yamina re-formed,71,70,84,84,171,169,101,101,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina re-formed,71,70,33,32,171,169,66,64,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Benny Gantz - Yair Lapid,standing,Yamina re-formed,71,70,58,58,171,169,84,84,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Bezazel Smotrich - Miri Regev,neighbour,Yamina re-formed,21,21,84,84,44,43,101,101,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Bezazel Smotrich - Rafi Peretz,standing,Yamina re-formed,21,21,37,37,44,43,35,34,25,25,False,False,fewer than 25 posts: Bezazel Smotrich before (21)
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina re-formed,19,19,33,32,49,49,66,64,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (19)
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina re-formed,84,84,33,32,101,101,66,64,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Miri Regev - Rafi Peretz,neighbour,Yamina re-formed,84,84,37,37,101,101,35,34,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina re-formed,33,32,58,58,66,64,84,84,25,25,True,True,
+Yamina re-formed: Naftali Bennett - Rafi Peretz,Naftali Bennett - Rafi Peretz,allied,Yamina re-formed,38,38,37,37,99,99,35,34,25,25,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Benjamin Netanyahu,comparison,Yamina,0,0,156,156,15,15,179,178,21,21,False,False,"fewer than 21 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Benny Gantz,comparison,Yamina,0,0,84,84,15,15,147,146,21,21,False,False,"fewer than 21 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina,0,0,69,69,15,15,100,99,21,21,False,False,"fewer than 21 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Aryeh Deri - Moshe kahalon,comparison,Yamina,0,0,12,12,15,15,16,15,21,21,False,False,"fewer than 21 posts: Aryeh Deri before (0), Aryeh Deri after (15), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Benjamin Netanyahu,comparison,Yamina,45,45,156,156,63,63,179,178,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Benny Gantz,comparison,Yamina,45,45,84,84,63,63,147,146,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina,45,45,69,69,63,63,100,99,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Avigdor Liberman - Moshe kahalon,comparison,Yamina,45,45,12,12,63,63,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Ayelet Shaked - Benjamin Netanyahu,neighbour,Yamina,21,21,156,156,110,110,179,178,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Ayelet Shaked - Moshe kahalon,neighbour,Yamina,21,21,12,12,110,110,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Benny Gantz,comparison,Yamina,156,156,84,84,179,178,147,146,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina,156,156,36,36,179,178,57,57,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Gabi Ashkenazi,comparison,Yamina,156,156,0,0,179,178,54,54,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Miri Regev,standing,Yamina,156,156,0,0,179,178,82,82,21,21,False,False,fewer than 21 posts: Miri Regev before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina,156,156,69,69,179,178,100,99,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Moshe kahalon,standing,Yamina,156,156,12,12,179,178,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Naftali Bennett,neighbour,Yamina,156,156,64,64,179,178,71,71,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina,156,156,0,0,179,178,39,39,21,21,False,False,fewer than 21 posts: Rafi Peretz before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benjamin Netanyahu - Yair Lapid,comparison,Yamina,156,156,94,94,179,178,109,109,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Gabi Ashkenazi,standing,Yamina,84,84,0,0,147,146,54,54,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Miri Regev,comparison,Yamina,84,84,0,0,147,146,82,82,21,21,False,False,fewer than 21 posts: Miri Regev before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina,84,84,69,69,147,146,100,99,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Moshe kahalon,comparison,Yamina,84,84,12,12,147,146,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Benny Gantz - Yair Lapid,standing,Yamina,84,84,94,94,147,146,109,109,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Bezazel Smotrich - Moshe kahalon,neighbour,Yamina,36,36,12,12,57,57,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina,0,0,69,69,54,54,100,99,21,21,False,False,fewer than 21 posts: Gabi Ashkenazi before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Gabi Ashkenazi - Moshe kahalon,comparison,Yamina,0,0,12,12,54,54,16,15,21,21,False,False,"fewer than 21 posts: Gabi Ashkenazi before (0), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina,0,0,69,69,82,82,100,99,21,21,False,False,fewer than 21 posts: Miri Regev before (0)
+Yamina: Ayelet Shaked - Bezazel Smotrich,Miri Regev - Moshe kahalon,standing,Yamina,0,0,12,12,82,82,16,15,21,21,False,False,"fewer than 21 posts: Miri Regev before (0), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Moshe Bogie Ya'alon - Moshe kahalon,comparison,Yamina,69,69,12,12,100,99,16,15,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina,69,69,94,94,100,99,109,109,21,21,True,True,
+Yamina: Ayelet Shaked - Bezazel Smotrich,Moshe kahalon - Naftali Bennett,neighbour,Yamina,12,12,64,64,16,15,71,71,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Moshe kahalon - Rafi Peretz,neighbour,Yamina,12,12,0,0,16,15,39,39,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15), Rafi Peretz before (0)"
+Yamina: Ayelet Shaked - Bezazel Smotrich,Moshe kahalon - Yair Lapid,comparison,Yamina,12,12,94,94,16,15,109,109,21,21,False,False,"fewer than 21 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Benjamin Netanyahu,comparison,Yamina,0,0,156,156,15,15,179,178,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Benny Gantz,comparison,Yamina,0,0,84,84,15,15,147,146,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Moshe Bogie Ya'alon,comparison,Yamina,0,0,69,69,15,15,100,99,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Aryeh Deri - Moshe kahalon,comparison,Yamina,0,0,12,12,15,15,16,15,25,25,False,False,"fewer than 25 posts: Aryeh Deri before (0), Aryeh Deri after (15), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Benjamin Netanyahu,comparison,Yamina,45,45,156,156,63,63,179,178,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Benny Gantz,comparison,Yamina,45,45,84,84,63,63,147,146,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Moshe Bogie Ya'alon,comparison,Yamina,45,45,69,69,63,63,100,99,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Avigdor Liberman - Moshe kahalon,comparison,Yamina,45,45,12,12,63,63,16,15,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Ayelet Shaked - Benjamin Netanyahu,neighbour,Yamina,21,21,156,156,110,110,179,178,25,25,False,False,fewer than 25 posts: Ayelet Shaked before (21)
+Yamina: Bezazel Smotrich - Naftali Bennett,Ayelet Shaked - Moshe kahalon,neighbour,Yamina,21,21,12,12,110,110,16,15,25,25,False,False,"fewer than 25 posts: Ayelet Shaked before (21), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Benny Gantz,comparison,Yamina,156,156,84,84,179,178,147,146,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Bezazel Smotrich,neighbour,Yamina,156,156,36,36,179,178,57,57,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Gabi Ashkenazi,comparison,Yamina,156,156,0,0,179,178,54,54,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Miri Regev,standing,Yamina,156,156,0,0,179,178,82,82,25,25,False,False,fewer than 25 posts: Miri Regev before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Moshe Bogie Ya'alon,comparison,Yamina,156,156,69,69,179,178,100,99,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Moshe kahalon,standing,Yamina,156,156,12,12,179,178,16,15,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Naftali Bennett,neighbour,Yamina,156,156,64,64,179,178,71,71,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Rafi Peretz,neighbour,Yamina,156,156,0,0,179,178,39,39,25,25,False,False,fewer than 25 posts: Rafi Peretz before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Benjamin Netanyahu - Yair Lapid,comparison,Yamina,156,156,94,94,179,178,109,109,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Gabi Ashkenazi,standing,Yamina,84,84,0,0,147,146,54,54,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Miri Regev,comparison,Yamina,84,84,0,0,147,146,82,82,25,25,False,False,fewer than 25 posts: Miri Regev before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Moshe Bogie Ya'alon,standing,Yamina,84,84,69,69,147,146,100,99,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Moshe kahalon,comparison,Yamina,84,84,12,12,147,146,16,15,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Benny Gantz - Yair Lapid,standing,Yamina,84,84,94,94,147,146,109,109,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Bezazel Smotrich - Moshe kahalon,neighbour,Yamina,36,36,12,12,57,57,16,15,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Gabi Ashkenazi - Moshe Bogie Ya'alon,standing,Yamina,0,0,69,69,54,54,100,99,25,25,False,False,fewer than 25 posts: Gabi Ashkenazi before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Gabi Ashkenazi - Moshe kahalon,comparison,Yamina,0,0,12,12,54,54,16,15,25,25,False,False,"fewer than 25 posts: Gabi Ashkenazi before (0), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Miri Regev - Moshe Bogie Ya'alon,comparison,Yamina,0,0,69,69,82,82,100,99,25,25,False,False,fewer than 25 posts: Miri Regev before (0)
+Yamina: Bezazel Smotrich - Naftali Bennett,Miri Regev - Moshe kahalon,standing,Yamina,0,0,12,12,82,82,16,15,25,25,False,False,"fewer than 25 posts: Miri Regev before (0), Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Moshe Bogie Ya'alon - Moshe kahalon,comparison,Yamina,69,69,12,12,100,99,16,15,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Moshe Bogie Ya'alon - Yair Lapid,standing,Yamina,69,69,94,94,100,99,109,109,25,25,True,True,
+Yamina: Bezazel Smotrich - Naftali Bennett,Moshe kahalon - Naftali Bennett,neighbour,Yamina,12,12,64,64,16,15,71,71,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Moshe kahalon - Rafi Peretz,neighbour,Yamina,12,12,0,0,16,15,39,39,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15), Rafi Peretz before (0)"
+Yamina: Bezazel Smotrich - Naftali Bennett,Moshe kahalon - Yair Lapid,comparison,Yamina,12,12,94,94,16,15,109,109,25,25,False,False,"fewer than 25 posts: Moshe kahalon before (12), Moshe kahalon after (15)"

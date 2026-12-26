@@ -1,0 +1,502 @@
+check,setting,main_run_value,check_value,pair,window,start,end,size,accuracy,auc,samples,tolerance,departs
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-01-25,2019-02-21,25,0.5169999999999999,0.51128,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.513,0.5160800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.5052,0.5084,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.5017999999999999,0.5041599999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.49739999999999995,0.49376000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.49039999999999995,0.49360000000000015,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-25,2019-02-21,25,0.48979999999999996,0.48479999999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.5104,0.51376,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.483,0.47896,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.49400000000000005,0.48928000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Ayelet Shaked,before,2019-01-25,2019-02-21,25,0.48960000000000004,0.4904800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5104,0.5115200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.48339999999999994,0.48632,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.49979999999999997,0.5051199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.49199999999999994,0.49168,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5054,0.5078400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Ayelet Shaked,before,2019-01-25,2019-02-21,25,0.5018,0.5109600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5066,0.50296,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.521,0.53256,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.4968000000000001,0.48768,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.5034000000000001,0.49864,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.49159999999999987,0.46952,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.4988000000000002,0.5062400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Avigdor Liberman,before,2019-01-25,2019-02-21,25,0.51,0.51176,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.4935999999999999,0.49184000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.5052,0.50056,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.4918,0.48168000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5025999999999999,0.51,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.49099999999999994,0.49391999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Orly Levy-Abkasis - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5012000000000001,0.49512000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.5014,0.4920800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Moshe kahalon,before,2019-01-25,2019-02-21,25,0.5068,0.5013599999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.501,0.4919200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Feiglin,before,2019-01-25,2019-02-21,25,0.504,0.5050399999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.4918,0.48296000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-25,2019-02-21,25,0.49540000000000006,0.49872000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benny Gantz,before,2019-01-25,2019-02-21,25,0.5022,0.5031200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5016,0.5008,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-21,25,0.5136000000000001,0.5139199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Tamar Zandberg,before,2019-01-25,2019-02-21,25,0.5062,0.49904000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Yair Lapid,before,2019-01-25,2019-02-21,25,0.5064,0.50776,100,0.05,False
+unmasked text,mask_branding,True,False,Tamar Zandberg - Yair Lapid,before,2019-01-25,2019-02-21,25,0.49040000000000006,0.49480000000000013,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,before,2019-01-25,2019-02-21,25,0.5082000000000001,0.5060800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-25,2019-02-21,25,0.5084000000000001,0.5064000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-01-11,2019-02-21,25,0.507,0.50088,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.502,0.50216,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,before,2019-01-11,2019-02-21,25,0.5042000000000001,0.514,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benjamin Netanyahu,before,2019-01-11,2019-02-21,25,0.4988,0.49608000000000013,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.49060000000000004,0.48552,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe kahalon,before,2019-01-11,2019-02-21,25,0.5054,0.5064000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-01-11,2019-02-21,25,0.4936,0.49312,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Feiglin,before,2019-01-11,2019-02-21,25,0.4952,0.49463999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.49379999999999996,0.49688000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.4998,0.49455999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Ayelet Shaked,before,2019-01-11,2019-02-21,25,0.499,0.4930399999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.4886,0.48407999999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.4998,0.4910400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.5052,0.5001599999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe kahalon,before,2019-01-11,2019-02-21,25,0.49119999999999997,0.49384000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.4902,0.48608000000000007,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Ayelet Shaked,before,2019-01-11,2019-02-21,25,0.5018,0.49664,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.49300000000000005,0.49616000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe Feiglin,before,2019-01-11,2019-02-21,25,0.49760000000000004,0.49400000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.49019999999999997,0.48647999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.5036,0.5084,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.499,0.50544,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe kahalon,before,2019-01-11,2019-02-21,25,0.5018,0.49735999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Avigdor Liberman,before,2019-01-11,2019-02-21,25,0.5138000000000001,0.51352,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Feiglin,before,2019-01-11,2019-02-21,25,0.5021999999999999,0.49936,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.516,0.5150399999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.47940000000000005,0.47824000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.4968000000000001,0.50696,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.5027999999999999,0.49584000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Orly Levy-Abkasis - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.514,0.52056,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe kahalon,before,2019-01-11,2019-02-21,25,0.48719999999999997,0.4859199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Moshe kahalon,before,2019-01-11,2019-02-21,25,0.5045999999999999,0.5081600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.496,0.48984,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Feiglin,before,2019-01-11,2019-02-21,25,0.499,0.50232,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.49180000000000007,0.4916,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Orly Levy-Abkasis,before,2019-01-11,2019-02-21,25,0.47700000000000004,0.47568000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benny Gantz,before,2019-01-11,2019-02-21,25,0.49640000000000006,0.49967999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.48619999999999997,0.49495999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Bogie Ya'alon,before,2019-01-11,2019-02-21,25,0.4854,0.4844,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Tamar Zandberg,before,2019-01-11,2019-02-21,25,0.49219999999999997,0.4877600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Yair Lapid,before,2019-01-11,2019-02-21,25,0.46919999999999995,0.46736000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Tamar Zandberg - Yair Lapid,before,2019-01-11,2019-02-21,25,0.504,0.5016,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,before,2019-01-11,2019-02-21,25,0.4916,0.4870400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-01-11,2019-02-21,25,0.5008,0.48951999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Tamar Zandberg,before,2019-06-10,2019-07-25,18,0.48574999999999996,0.5137083333333333,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-06-10,2019-07-25,18,0.5105357142857143,0.5349583333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-06-10,2019-07-25,18,0.4825714285714286,0.484,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-10,2019-07-25,18,0.49889285714285714,0.5095833333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-10,2019-07-25,18,0.479,0.4970833333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-06-10,2019-07-25,18,0.47974999999999995,0.4854583333333333,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-06-10,2019-07-25,18,0.4927500000000001,0.5065833333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-10,2019-07-25,18,0.4856428571428571,0.499625,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Ehud Barak,before,2019-06-10,2019-07-25,18,0.4940714285714285,0.5165416666666667,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Yair Lapid,before,2019-06-10,2019-07-25,18,0.4819999999999999,0.4856250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Moshe Bogie Ya'alon,before,2019-06-10,2019-07-25,18,0.4907499999999999,0.4922916666666666,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Tamar Zandberg,before,2019-06-10,2019-07-25,18,0.49221428571428577,0.49949999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Tamar Zandberg - Yair Lapid,before,2019-06-10,2019-07-25,18,0.46710714285714283,0.47329166666666667,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Tamar Zandberg,before,2019-06-10,2019-07-25,18,0.48803571428571424,0.499,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-06-10,2019-07-25,18,0.4981785714285714,0.5011666666666666,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-10,2019-07-25,18,0.4835714285714286,0.4945833333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-10,2019-07-25,18,0.4899285714285714,0.4889166666666666,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Bezazel Smotrich,before,2019-06-14,2019-07-29,21,0.4978333333333333,0.489475,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-06-14,2019-07-29,21,0.4934444444444444,0.49724999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-06-14,2019-07-29,21,0.5014444444444445,0.508825,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,21,0.5089166666666667,0.5169999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-14,2019-07-29,21,0.492861111111111,0.49129999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-06-14,2019-07-29,21,0.4823333333333334,0.4937500000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-06-14,2019-07-29,21,0.4869444444444444,0.485675,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,21,0.5161666666666667,0.52445,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,before,2019-06-14,2019-07-29,21,0.4960555555555555,0.49692499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-06-14,2019-07-29,21,0.49047222222222225,0.48474999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,before,2019-06-14,2019-07-29,21,0.48524999999999996,0.48619999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-06-14,2019-07-29,21,0.48588888888888887,0.48482499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,21,0.48849999999999993,0.48719999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-14,2019-07-29,21,0.503638888888889,0.506,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,before,2019-06-14,2019-07-29,21,0.4933611111111111,0.48945,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Naftali Bennett,before,2019-06-14,2019-07-29,25,0.5176000000000001,0.51792,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-06-14,2019-07-29,25,0.5038,0.50256,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-06-14,2019-07-29,25,0.5136000000000001,0.5223200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,25,0.4905999999999999,0.48936,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-06-14,2019-07-29,25,0.4958000000000001,0.49360000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-06-14,2019-07-29,25,0.5007999999999999,0.49760000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-06-14,2019-07-29,25,0.495,0.49863999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,25,0.5172,0.5269600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-06-14,2019-07-29,25,0.5132000000000001,0.5124000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,before,2019-06-14,2019-07-29,25,0.4916000000000001,0.49736,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-06-14,2019-07-29,25,0.5056,0.51024,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-06-14,2019-07-29,25,0.4978,0.49512,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-06-14,2019-07-29,25,0.5016,0.50376,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Nitzan Horowitz,before,2019-11-29,2020-01-13,23,0.5042888888888889,0.5101199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-11-29,2020-01-13,23,0.5012444444444444,0.5003799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-11-29,2020-01-13,23,0.4927111111111111,0.49272,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.5009333333333332,0.49604000000000015,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,before,2019-11-29,2020-01-13,23,0.5046444444444446,0.5087799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,before,2019-11-29,2020-01-13,23,0.48551111111111106,0.49468,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.5031333333333333,0.5081600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-11-29,2020-01-13,23,0.5090444444444444,0.5249600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,before,2019-11-29,2020-01-13,23,0.49348888888888887,0.49772,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-11-29,2020-01-13,23,0.4736,0.4810000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-11-29,2020-01-13,23,0.48593333333333333,0.49587999999999993,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.4868888888888889,0.49624,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Benny Gantz,before,2019-11-29,2020-01-13,23,0.4832222222222222,0.48306000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Yair Lapid,before,2019-11-29,2020-01-13,23,0.48904444444444445,0.4966400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.49153333333333327,0.49443999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Avigdor Liberman,before,2019-11-29,2020-01-13,23,0.49764444444444433,0.5005,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,before,2019-11-29,2020-01-13,23,0.5162666666666665,0.53352,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,before,2019-11-29,2020-01-13,23,0.5014,0.51082,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.49653333333333327,0.49892,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,before,2019-11-29,2020-01-13,23,0.48955555555555547,0.4980200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,before,2019-11-29,2020-01-13,23,0.48557777777777766,0.4956400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,before,2019-11-29,2020-01-13,23,0.5059999999999999,0.50896,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-11-29,2020-01-13,23,0.48535555555555554,0.4902599999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,before,2019-11-29,2020-01-13,23,0.4954,0.4999800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,before,2019-11-29,2020-01-13,23,0.49784444444444437,0.50288,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-11-29,2020-01-13,23,0.48244444444444434,0.4889800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,23,0.5119333333333334,0.5238,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-11-29,2020-01-13,23,0.4788444444444444,0.49024000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Itzik Shmuli,before,2019-11-29,2020-01-13,23,0.4889555555555555,0.49484,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.4914444444444444,0.4952250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-11-29,2020-01-13,22,0.4971111111111112,0.50655,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4916666666666667,0.486975,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.47336111111111123,0.47387499999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,before,2019-11-29,2020-01-13,22,0.47975000000000007,0.496375,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,before,2019-11-29,2020-01-13,22,0.48513888888888884,0.48145000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.4886944444444445,0.49222499999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-11-29,2020-01-13,22,0.480361111111111,0.47435000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,before,2019-11-29,2020-01-13,22,0.4843888888888889,0.4985,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-11-29,2020-01-13,22,0.4894444444444444,0.48402500000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4987777777777778,0.504125,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.48455555555555563,0.49055000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Benny Gantz,before,2019-11-29,2020-01-13,22,0.5078333333333334,0.514275,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4887222222222223,0.4941249999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.48583333333333323,0.4926,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Avigdor Liberman,before,2019-11-29,2020-01-13,22,0.4942222222222222,0.49979999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.4981388888888889,0.5001749999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Orly Levy-Abkasis - Yair Lapid,before,2019-11-29,2020-01-13,22,0.5020277777777777,0.51,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.48919444444444443,0.5001000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.4792222222222223,0.48847500000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,before,2019-11-29,2020-01-13,22,0.5039722222222223,0.509975,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4970555555555556,0.5100750000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.4958333333333333,0.51085,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,before,2019-11-29,2020-01-13,22,0.5087222222222221,0.523625,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,before,2019-11-29,2020-01-13,22,0.48611111111111105,0.4877750000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4959166666666666,0.5102500000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-11-29,2020-01-13,22,0.5033333333333333,0.509725,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,before,2019-11-29,2020-01-13,22,0.48,0.49212500000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,before,2019-11-29,2020-01-13,22,0.4968888888888889,0.501875,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-11-29,2020-01-13,22,0.49516666666666664,0.49547500000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,22,0.4937777777777778,0.5119499999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-11-29,2020-01-13,22,0.4981666666666667,0.49839999999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.4968888888888889,0.50495,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Itzik Shmuli,before,2019-11-29,2020-01-13,22,0.4827777777777778,0.48552499999999993,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Orly Levy-Abkasis,before,2019-11-29,2020-01-13,22,0.49019444444444443,0.503525,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Nitzan Horowitz,before,2019-11-29,2020-01-13,25,0.5006,0.50688,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-11-29,2020-01-13,25,0.5196000000000001,0.53616,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-11-29,2020-01-13,25,0.49339999999999995,0.49759999999999993,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,25,0.5154,0.5291999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,before,2019-11-29,2020-01-13,25,0.49079999999999996,0.48872000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,before,2019-11-29,2020-01-13,25,0.4962,0.49040000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,25,0.5176,0.5272,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-11-29,2020-01-13,25,0.5001999999999999,0.5064799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,before,2019-11-29,2020-01-13,25,0.5025999999999999,0.50752,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-11-29,2020-01-13,25,0.5002,0.4971200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-11-29,2020-01-13,25,0.4974,0.48832000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,25,0.5062000000000001,0.51256,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,before,2019-11-29,2020-01-13,25,0.5087999999999999,0.51256,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,before,2019-11-29,2020-01-13,25,0.5031999999999999,0.51176,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,25,0.4978,0.50592,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,before,2019-11-29,2020-01-13,25,0.4882,0.4828,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,before,2019-11-29,2020-01-13,25,0.5146,0.51912,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,before,2019-11-29,2020-01-13,25,0.5036,0.50488,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,before,2019-11-29,2020-01-13,25,0.4969999999999999,0.5048,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,before,2019-11-29,2020-01-13,25,0.5083999999999999,0.51624,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,before,2019-11-29,2020-01-13,25,0.49800000000000005,0.49976,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-11-29,2020-01-13,25,0.5065999999999999,0.50944,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-11-29,2020-01-13,25,0.48519999999999996,0.49608,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-11-29,2020-01-13,25,0.4973999999999999,0.50192,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Rafi Peretz,before,2019-12-01,2020-01-15,25,0.5077999999999999,0.51688,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-12-01,2020-01-15,25,0.5144000000000001,0.5207200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-12-01,2020-01-15,25,0.49979999999999997,0.5072,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,25,0.49660000000000004,0.49544,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,before,2019-12-01,2020-01-15,25,0.4928,0.4928800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,before,2019-12-01,2020-01-15,25,0.4943999999999999,0.48512,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,25,0.4880000000000001,0.4739200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-01,2020-01-15,25,0.49520000000000003,0.49632,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,before,2019-12-01,2020-01-15,25,0.48680000000000007,0.48168,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-12-01,2020-01-15,25,0.49920000000000003,0.49616000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-12-01,2020-01-15,25,0.5166000000000001,0.52504,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,25,0.5092,0.50904,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,before,2019-12-01,2020-01-15,25,0.5207999999999999,0.5296,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Miri Regev,before,2019-12-01,2020-01-15,25,0.48480000000000006,0.47784000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-12-01,2020-01-15,25,0.5046,0.50752,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Naftali Bennett,before,2019-12-01,2020-01-15,25,0.5146000000000001,0.52032,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Rafi Peretz,before,2019-12-01,2020-01-15,25,0.49540000000000006,0.5047999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Rafi Peretz,before,2019-12-01,2020-01-15,25,0.5014,0.5075999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,before,2019-12-01,2020-01-15,25,0.4976,0.5067999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-12-01,2020-01-15,25,0.49099999999999994,0.48288,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,25,0.5102,0.51496,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-01,2020-01-15,25,0.4974,0.4972000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,before,2019-12-01,2020-01-15,25,0.48580000000000007,0.47863999999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Bezazel Smotrich,before,2019-12-01,2020-01-15,21,0.5068055555555555,0.51585,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,before,2019-12-01,2020-01-15,21,0.49125,0.49520000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,before,2019-12-01,2020-01-15,21,0.5136666666666666,0.52375,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,21,0.48886111111111114,0.48932499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,before,2019-12-01,2020-01-15,21,0.4908055555555555,0.493325,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,before,2019-12-01,2020-01-15,21,0.503,0.510675,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,21,0.5035277777777778,0.5178,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,before,2019-12-01,2020-01-15,21,0.5007222222222222,0.515,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,before,2019-12-01,2020-01-15,21,0.4855555555555556,0.48430000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,before,2019-12-01,2020-01-15,21,0.5105833333333333,0.5157,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,before,2019-12-01,2020-01-15,21,0.4905555555555555,0.49435,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,21,0.5039444444444444,0.505675,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,before,2019-12-01,2020-01-15,21,0.4766111111111111,0.48252500000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Miri Regev,before,2019-12-01,2020-01-15,21,0.4865833333333333,0.4859000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,before,2019-12-01,2020-01-15,21,0.5024444444444444,0.5172749999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Naftali Bennett,before,2019-12-01,2020-01-15,21,0.4927222222222223,0.486525,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Rafi Peretz,before,2019-12-01,2020-01-15,21,0.49324999999999997,0.5015999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Rafi Peretz,before,2019-12-01,2020-01-15,21,0.49269444444444455,0.500525,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,before,2019-12-01,2020-01-15,21,0.4829444444444444,0.49292499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Miri Regev,before,2019-12-01,2020-01-15,21,0.5064444444444445,0.5073249999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,before,2019-12-01,2020-01-15,21,0.5048611111111111,0.510475,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,before,2019-12-01,2020-01-15,21,0.49777777777777776,0.49127499999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,before,2019-12-01,2020-01-15,21,0.48444444444444446,0.4820249999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,before,2019-12-01,2020-01-15,21,0.49938888888888905,0.49500000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,before,2019-12-01,2020-01-15,21,0.49958333333333327,0.50155,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Rafi Peretz,before,2019-12-01,2020-01-15,21,0.5003333333333333,0.5044,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Rafi Peretz,before,2019-12-01,2020-01-15,25,0.502,0.50824,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Naftali Bennett,before,2019-12-01,2020-01-15,21,0.4916111111111111,0.5006499999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2019-02-21,2019-04-07,25,0.5186,0.5290399999999998,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.5058,0.50384,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,after,2019-02-21,2019-04-07,25,0.4947999999999999,0.488,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benjamin Netanyahu,after,2019-02-21,2019-04-07,25,0.5156000000000001,0.5185600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.5004000000000001,0.49920000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe kahalon,after,2019-02-21,2019-04-07,25,0.48560000000000003,0.47824000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2019-02-21,2019-04-07,25,0.5052,0.50088,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Feiglin,after,2019-02-21,2019-04-07,25,0.5212,0.52232,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.5054,0.50448,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.5100000000000001,0.5172000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Ayelet Shaked,after,2019-02-21,2019-04-07,25,0.4858,0.47775999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.49379999999999996,0.48976,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.49300000000000005,0.49376,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.49479999999999996,0.49904000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe kahalon,after,2019-02-21,2019-04-07,25,0.49800000000000005,0.49248,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.5073999999999999,0.5044,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Ayelet Shaked,after,2019-02-21,2019-04-07,25,0.512,0.5151199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.5098,0.5099199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Moshe Feiglin,after,2019-02-21,2019-04-07,25,0.502,0.508,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.505,0.49735999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.5000000000000001,0.49127999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.5052,0.506,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe kahalon,after,2019-02-21,2019-04-07,25,0.5024000000000001,0.5096799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Avigdor Liberman,after,2019-02-21,2019-04-07,25,0.511,0.51048,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Feiglin,after,2019-02-21,2019-04-07,25,0.5015999999999999,0.49584000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.49079999999999996,0.49312000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.49739999999999995,0.49215999999999993,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.5038,0.50264,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.4967999999999999,0.4784000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Orly Levy-Abkasis - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.49579999999999996,0.50456,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe kahalon,after,2019-02-21,2019-04-07,25,0.5084000000000001,0.5095999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Moshe kahalon,after,2019-02-21,2019-04-07,25,0.5092,0.5174400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe kahalon - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.4972,0.49968,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Feiglin,after,2019-02-21,2019-04-07,25,0.5056,0.5004000000000002,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.504,0.51448,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Feiglin - Orly Levy-Abkasis,after,2019-02-21,2019-04-07,25,0.5014000000000001,0.49591999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Benny Gantz,after,2019-02-21,2019-04-07,25,0.49479999999999996,0.4917600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.493,0.48944000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Moshe Bogie Ya'alon,after,2019-02-21,2019-04-07,25,0.4982000000000001,0.49640000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Tamar Zandberg,after,2019-02-21,2019-04-07,25,0.4958000000000001,0.49696000000000007,100,0.05,False
+unmasked text,mask_branding,True,False,Avi Gabbay - Yair Lapid,after,2019-02-21,2019-04-07,25,0.504,0.50592,100,0.05,False
+unmasked text,mask_branding,True,False,Tamar Zandberg - Yair Lapid,after,2019-02-21,2019-04-07,25,0.4918,0.49072000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,after,2019-02-21,2019-04-07,25,0.516,0.5218400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2019-02-21,2019-04-07,25,0.4978,0.50368,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2019-02-21,2019-04-07,25,0.4882,0.48872,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Tamar Zandberg,after,2019-07-25,2019-09-08,18,0.4721785714285714,0.47950000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2019-07-25,2019-09-08,18,0.47653571428571423,0.4942916666666667,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2019-07-25,2019-09-08,18,0.4943928571428572,0.49929166666666674,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-07-25,2019-09-08,18,0.48271428571428565,0.4997916666666668,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2019-07-25,2019-09-08,18,0.4908571428571428,0.4909583333333332,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2019-07-25,2019-09-08,18,0.49153571428571424,0.5015416666666667,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2019-07-25,2019-09-08,18,0.5101071428571429,0.516875,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-07-25,2019-09-08,18,0.49739285714285714,0.5009583333333335,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Ehud Barak,after,2019-07-25,2019-09-08,18,0.49246428571428574,0.5083749999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Yair Lapid,after,2019-07-25,2019-09-08,18,0.4850357142857142,0.49091666666666667,100,0.05,False
+unmasked text,mask_branding,True,False,Ehud Barak - Moshe Bogie Ya'alon,after,2019-07-25,2019-09-08,18,0.48989285714285713,0.5095833333333334,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Tamar Zandberg,after,2019-07-25,2019-09-08,18,0.5015714285714286,0.5222916666666666,100,0.05,False
+unmasked text,mask_branding,True,False,Tamar Zandberg - Yair Lapid,after,2019-07-25,2019-09-08,18,0.48278571428571426,0.4877500000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Tamar Zandberg,after,2019-07-25,2019-09-08,18,0.5107857142857144,0.5321250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2019-07-25,2019-09-08,18,0.49739285714285714,0.501625,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2019-07-25,2019-09-08,18,0.49725,0.5138333333333335,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2019-07-25,2019-09-08,18,0.4761071428571429,0.485875,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Bezazel Smotrich,after,2019-07-29,2019-09-12,21,0.48447222222222225,0.479525,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2019-07-29,2019-09-12,21,0.5010833333333333,0.501425,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2019-07-29,2019-09-12,21,0.49461111111111117,0.48987500000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,21,0.5050277777777779,0.512375,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2019-07-29,2019-09-12,21,0.4905,0.4996999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2019-07-29,2019-09-12,21,0.5028333333333334,0.511,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2019-07-29,2019-09-12,21,0.4895277777777778,0.48105000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,21,0.4782499999999999,0.47825,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,after,2019-07-29,2019-09-12,21,0.5091944444444444,0.5111,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,after,2019-07-29,2019-09-12,21,0.49291666666666667,0.4965,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,after,2019-07-29,2019-09-12,21,0.48194444444444445,0.48085000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2019-07-29,2019-09-12,21,0.5139722222222223,0.528975,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,21,0.49852777777777774,0.49352500000000016,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2019-07-29,2019-09-12,21,0.49361111111111117,0.4942250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,after,2019-07-29,2019-09-12,21,0.48797222222222225,0.49904999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Naftali Bennett,after,2019-07-29,2019-09-12,25,0.5014,0.49663999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2019-07-29,2019-09-12,25,0.5004,0.508,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2019-07-29,2019-09-12,25,0.49620000000000003,0.51192,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,25,0.5009999999999999,0.5063199999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2019-07-29,2019-09-12,25,0.5131999999999999,0.5173600000000002,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2019-07-29,2019-09-12,25,0.5154,0.50704,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2019-07-29,2019-09-12,25,0.49479999999999996,0.4936800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,25,0.48940000000000006,0.48016000000000014,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,after,2019-07-29,2019-09-12,25,0.5,0.50376,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,after,2019-07-29,2019-09-12,25,0.5052,0.5064,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2019-07-29,2019-09-12,25,0.4925999999999999,0.49688000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2019-07-29,2019-09-12,25,0.49379999999999996,0.49496000000000007,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2019-07-29,2019-09-12,25,0.5147999999999999,0.51856,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Nitzan Horowitz,after,2020-01-13,2020-02-27,23,0.4948444444444445,0.49764,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-27,23,0.4852666666666666,0.48896,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-27,23,0.49615555555555546,0.50286,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.5033777777777778,0.51656,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-27,23,0.4973111111111111,0.49486000000000013,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-27,23,0.4869333333333333,0.4982000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.5015111111111111,0.50532,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-27,23,0.49624444444444443,0.50222,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-27,23,0.48551111111111106,0.48234,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-27,23,0.4917111111111111,0.49862,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-27,23,0.5004444444444444,0.50742,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.49737777777777786,0.5060600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Benny Gantz,after,2020-01-13,2020-02-27,23,0.49402222222222214,0.49444000000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Yair Lapid,after,2020-01-13,2020-02-27,23,0.49982222222222217,0.5139400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.49433333333333324,0.49984,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Avigdor Liberman,after,2020-01-13,2020-02-27,23,0.49362222222222224,0.49486000000000013,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-27,23,0.4926666666666666,0.5018,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-27,23,0.4954666666666666,0.4966799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.5020444444444445,0.50688,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-27,23,0.515511111111111,0.5272800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-27,23,0.49502222222222214,0.50302,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-27,23,0.4972222222222221,0.52026,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-27,23,0.4803111111111111,0.48874,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-27,23,0.49379999999999996,0.5051,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-27,23,0.5056888888888889,0.51046,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-27,23,0.4968444444444444,0.5021000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,23,0.4849777777777778,0.49596,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-27,23,0.48497777777777784,0.48832000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Itzik Shmuli,after,2020-01-13,2020-02-27,23,0.4878666666666666,0.4918,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.49277777777777776,0.49742499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-27,22,0.4926944444444443,0.4964,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-27,22,0.513888888888889,0.523325,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.5021388888888888,0.5101,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-27,22,0.4712777777777778,0.47057499999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-27,22,0.49202777777777784,0.496325,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.49963888888888897,0.522275,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-27,22,0.5033611111111111,0.516775,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-27,22,0.5108888888888888,0.5220250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-27,22,0.4911944444444444,0.49660000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-27,22,0.4931666666666667,0.489925,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.48513888888888884,0.48940000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Benny Gantz,after,2020-01-13,2020-02-27,22,0.4818888888888888,0.48589999999999994,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Yair Lapid,after,2020-01-13,2020-02-27,22,0.499611111111111,0.5061000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.4946111111111111,0.49685,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Avigdor Liberman,after,2020-01-13,2020-02-27,22,0.49625,0.505375,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.5060277777777779,0.5144,100,0.05,False
+unmasked text,mask_branding,True,False,Orly Levy-Abkasis - Yair Lapid,after,2020-01-13,2020-02-27,22,0.48283333333333345,0.4875,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.4907222222222223,0.4882000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.4981944444444444,0.5109250000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-27,22,0.5029722222222223,0.5164999999999998,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-27,22,0.4828333333333334,0.4826499999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.4826666666666666,0.48252500000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-27,22,0.4984722222222222,0.5000500000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-27,22,0.5041111111111111,0.51435,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-27,22,0.49819444444444444,0.4966999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-27,22,0.48950000000000005,0.49615000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-27,22,0.48430555555555554,0.49185,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-27,22,0.4896666666666667,0.4997499999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-27,22,0.4993888888888889,0.503175,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,22,0.49638888888888877,0.5054750000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-27,22,0.4835000000000001,0.49595,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.472,0.477625,100,0.05,False
+unmasked text,mask_branding,True,False,Amir Peretz - Itzik Shmuli,after,2020-01-13,2020-02-27,22,0.5145555555555554,0.5281750000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Orly Levy-Abkasis,after,2020-01-13,2020-02-27,22,0.49769444444444444,0.503025,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Nitzan Horowitz,after,2020-01-13,2020-02-27,25,0.48479999999999995,0.47808,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2020-01-13,2020-02-27,25,0.4946,0.4984,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2020-01-13,2020-02-27,25,0.5078,0.5068,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,25,0.4946,0.49976000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,after,2020-01-13,2020-02-27,25,0.4926,0.4952800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,after,2020-01-13,2020-02-27,25,0.5082,0.50752,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,25,0.5057999999999999,0.5158400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-13,2020-02-27,25,0.5054,0.50424,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,after,2020-01-13,2020-02-27,25,0.49559999999999993,0.4965599999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2020-01-13,2020-02-27,25,0.5168,0.5180799999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2020-01-13,2020-02-27,25,0.5118,0.5256000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,25,0.5027999999999999,0.50344,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Itzik Shmuli,after,2020-01-13,2020-02-27,25,0.5104000000000001,0.5063200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Yair Lapid,after,2020-01-13,2020-02-27,25,0.5176,0.5252800000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Itzik Shmuli - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,25,0.5106,0.50904,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Itzik Shmuli,after,2020-01-13,2020-02-27,25,0.48160000000000003,0.47519999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Nitzan Horowitz,after,2020-01-13,2020-02-27,25,0.5024000000000001,0.504,100,0.05,False
+unmasked text,mask_branding,True,False,Nitzan Horowitz - Yair Lapid,after,2020-01-13,2020-02-27,25,0.5052000000000001,0.5014400000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Nitzan Horowitz,after,2020-01-13,2020-02-27,25,0.48619999999999997,0.48384,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Nitzan Horowitz,after,2020-01-13,2020-02-27,25,0.4929999999999999,0.48864,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,after,2020-01-13,2020-02-27,25,0.4904,0.48944000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2020-01-13,2020-02-27,25,0.511,0.51768,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-13,2020-02-27,25,0.49979999999999997,0.50408,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-13,2020-02-27,25,0.4917999999999999,0.48816000000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Rafi Peretz,after,2020-01-15,2020-02-29,25,0.49340000000000006,0.49479999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2020-01-15,2020-02-29,25,0.4888000000000001,0.48464000000000007,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2020-01-15,2020-02-29,25,0.496,0.49768,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,25,0.48960000000000004,0.48064,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,after,2020-01-15,2020-02-29,25,0.48940000000000006,0.49416,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,after,2020-01-15,2020-02-29,25,0.49300000000000005,0.49007999999999996,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,25,0.5115999999999999,0.51408,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-15,2020-02-29,25,0.5004,0.49776,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,after,2020-01-15,2020-02-29,25,0.506,0.50288,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2020-01-15,2020-02-29,25,0.4938,0.5077600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2020-01-15,2020-02-29,25,0.4905999999999999,0.49168000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,25,0.48539999999999994,0.48912,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,after,2020-01-15,2020-02-29,25,0.5074000000000001,0.51056,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Miri Regev,after,2020-01-15,2020-02-29,25,0.5002,0.5075200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,after,2020-01-15,2020-02-29,25,0.48999999999999994,0.49472,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Naftali Bennett,after,2020-01-15,2020-02-29,25,0.49080000000000007,0.48688000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Rafi Peretz,after,2020-01-15,2020-02-29,25,0.5027999999999999,0.50208,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Rafi Peretz,after,2020-01-15,2020-02-29,25,0.5115999999999999,0.5133599999999998,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,after,2020-01-15,2020-02-29,25,0.5007999999999999,0.48784,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2020-01-15,2020-02-29,25,0.5010000000000001,0.50176,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,25,0.4988000000000001,0.5044000000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-15,2020-02-29,25,0.5164,0.5167200000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,after,2020-01-15,2020-02-29,25,0.5127999999999999,0.5201600000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Bezazel Smotrich,after,2020-01-15,2020-02-29,21,0.48147222222222225,0.4741,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Benny Gantz,after,2020-01-15,2020-02-29,21,0.49486111111111114,0.48917499999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Yair Lapid,after,2020-01-15,2020-02-29,21,0.49933333333333324,0.502675,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,21,0.49430555555555555,0.4965,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Miri Regev,after,2020-01-15,2020-02-29,21,0.49975,0.509725,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Yair Lapid,after,2020-01-15,2020-02-29,21,0.47327777777777774,0.47104999999999997,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,21,0.4869166666666667,0.4894749999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benjamin Netanyahu,after,2020-01-15,2020-02-29,21,0.5080833333333333,0.505125,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Miri Regev,after,2020-01-15,2020-02-29,21,0.48916666666666664,0.4924,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Benny Gantz,after,2020-01-15,2020-02-29,21,0.4906111111111111,0.47955000000000003,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Yair Lapid,after,2020-01-15,2020-02-29,21,0.48358333333333325,0.48882499999999995,100,0.05,False
+unmasked text,mask_branding,True,False,Avigdor Liberman - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,21,0.499,0.5025,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Benjamin Netanyahu,after,2020-01-15,2020-02-29,21,0.4887222222222221,0.49502500000000005,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Miri Regev,after,2020-01-15,2020-02-29,21,0.49575,0.4882,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Naftali Bennett,after,2020-01-15,2020-02-29,21,0.4922222222222222,0.502575,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Naftali Bennett,after,2020-01-15,2020-02-29,21,0.5032222222222222,0.520075,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Rafi Peretz,after,2020-01-15,2020-02-29,21,0.48044444444444445,0.477325,100,0.05,False
+unmasked text,mask_branding,True,False,Miri Regev - Rafi Peretz,after,2020-01-15,2020-02-29,21,0.4915555555555555,0.505425,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Bezazel Smotrich,after,2020-01-15,2020-02-29,21,0.4973333333333334,0.48957500000000004,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Miri Regev,after,2020-01-15,2020-02-29,21,0.49761111111111106,0.5046750000000001,100,0.05,False
+unmasked text,mask_branding,True,False,Benjamin Netanyahu - Miri Regev,after,2020-01-15,2020-02-29,21,0.4821666666666667,0.483325,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Yair Lapid,after,2020-01-15,2020-02-29,21,0.5047222222222223,0.5078999999999999,100,0.05,False
+unmasked text,mask_branding,True,False,Benny Gantz - Moshe Bogie Ya'alon,after,2020-01-15,2020-02-29,21,0.4944722222222222,0.507275,100,0.05,False
+unmasked text,mask_branding,True,False,Moshe Bogie Ya'alon - Yair Lapid,after,2020-01-15,2020-02-29,21,0.4913333333333334,0.487175,100,0.05,False
+unmasked text,mask_branding,True,False,Ayelet Shaked - Naftali Bennett,after,2020-01-15,2020-02-29,21,0.5097222222222223,0.52085,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Rafi Peretz,after,2020-01-15,2020-02-29,21,0.4903333333333334,0.490275,100,0.05,False
+unmasked text,mask_branding,True,False,Naftali Bennett - Rafi Peretz,after,2020-01-15,2020-02-29,25,0.4888000000000001,0.48696000000000006,100,0.05,False
+unmasked text,mask_branding,True,False,Bezazel Smotrich - Naftali Bennett,after,2020-01-15,2020-02-29,21,0.4928055555555555,0.4955,100,0.05,False
